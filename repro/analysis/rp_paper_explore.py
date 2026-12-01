@@ -13,7 +13,8 @@
     4 (S) or 11 (M) for HAND), every pair of eat decisions k steps apart in an agent's buffer: the share of pairs with
     the same plant type, against a permutation baseline (each agent's own bites in random order), and the same for
     pairs whose reference bite is the agent's minority type (proxy for a toxic bite; agents with >= 2 minority bites).
-    See same_type(). One snapshot per run (its last steps), 20 runs per arm and delay; it does not know which bites
+    Also the window-weighted share over (credited slot, causal slot) pairs of HAND's and TX's own windows, and the
+    average over lags 1-10. See same_type(). One snapshot per run (its last steps), 20 runs per arm and delay; it does not know which bites
     were toxic. Also the share of EVO agents whose raw centre gene c is <= 0 (on the lower clamp).
 (3) Per-arm means of illness (onset-steps per agent-step) and population n (tx_score.stats), and illness TX/EVO directly (tx_score.stats, same window and pair rules; ratio of means, paired bootstrap as
     tx_score.boot_ratio). TX-6 is the preregistered form of this comparison at M; this adds S and the plain ratio.
@@ -36,7 +37,7 @@ TXWIN = {"S": (1.0, 1.0), "M": (4.5, 2.5)}
 def boot(v, seed=0, nd=4):
     v = np.asarray(v, float)
     v = v[~np.isnan(v)]
-    if len(v) == 0:  # e.g. HAND at S has too few minority-type pairs in its 4-slot buffer
+    if len(v) == 0:  # e.g. HAND at S: a 4-slot buffer cannot hold 2 bites of a strict minority type (undefined)
         return [float("nan")] * 3
     m = v[np.random.default_rng(seed).integers(0, len(v), (10000, len(v)))].mean(1)
     return [round(float(v.mean()), nd), round(float(np.percentile(m, 2.5)), nd), round(float(np.percentile(m, 97.5)), nd)]
@@ -141,6 +142,23 @@ if __name__ == "__main__":
                 if lag in res[0]:
                     for i_, nm in enumerate(("obs", "perm", "obs_minority", "perm_minority")):
                         S[f"same_type_{nm}_lag{lag}_{arm}[{dl}]"] = boot([r[lag][i_] for r in res])
+            # window-weighted: minority-referenced same-type share over the (credited slot j, causal slot d) pairs of
+            # this arm's own window, j != d, d uniform over the delay range, using this arm's own lag profile
+            win = {"HAND": DELAY[dl], "TX": (int(np.nonzero(tx)[0][0]), int(np.nonzero(tx)[0][-1]))}.get(arm)
+            lo_, hi_ = DELAY[dl]
+            if win is not None:
+                pr = [(j, d_) for d_ in range(lo_, hi_ + 1) for j in range(win[0], win[1] + 1) if j != d_]
+                if all(abs(j - d_) in res[0] for j, d_ in pr):
+                    for i_, nm in ((2, "obs"), (3, "perm")):
+                        S[f"window_minority_same_{nm}_{arm}[{dl}]"] = boot([np.mean([r[abs(j - d_)][i_] for j, d_ in pr])
+                                                                         for r in res])
+            lags = [g for g in range(1, 11) if g in res[0]]
+            if len(lags) == 10:
+                for i_, nm in ((2, "obs"), (3, "perm")):
+                    S[f"lagavg1-10_minority_same_{nm}_{arm}[{dl}]"] = boot([np.mean([r[g][i_] for g in lags]) for r in res])
+    nz = [endstate(f"rp{a}d{dl}{k}") for a in ("HAND", "EVO", "TX") for dl in "SM" for k in T]
+    S["buffer_eat_decisions_all"] = int(sum((e[3] > 0).sum() for e in nz))
+    S["buffer_eat_decisions_zero_cue"] = int(sum(((e[3] > 0) & (e[2] == 0)).sum() for e in nz))  # empty-cell cue check
     os.environ.setdefault("TX_DIR", D)
     import tx_score as X
     for dl in "SM":

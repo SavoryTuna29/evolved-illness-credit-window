@@ -42,8 +42,10 @@ Foraging agents carry a window centre and half-width and evolve for 100 generati
 - **Exploratory.** Evolved windows vary widely between agents; at M they were still moving earlier at generation
   100, and at S most agents sit on the window's lower bound. TX also differs from EVO in having had a good window
   from the first generation. We tested a candidate mechanism, that recent bites tend to be the same plant type as the
-  causal bite, and the data do not support it: next to a minority-type bite (a proxy for a toxic one), the bite one
-  step away is the same type less often than expected by chance. Why the early window lowers illness is open.
+  causal bite. Its strong form fails: most bites near a minority-type (likely toxic) bite are the other type, and
+  averaged over lags the share is at chance, with a strong alternating pattern. Over the transplant window's own
+  slot pairs the share is modestly above chance; over the hand window's it is at chance. Why the early window
+  lowers illness remains open.
 
 ## 1. Question
 
@@ -320,7 +322,7 @@ comes from the agents' behaviour.
 | All pairs, HAND | 0.81 (0.84) / 0.92 (0.88) / 0.83 (0.86) | 0.67 (0.74) / 0.86 (0.77) / 0.69 (0.74) |
 | All pairs, EVO | 0.86 (0.87) / 0.94 (0.89) / 0.87 (0.88) | 0.72 (0.77) / 0.88 (0.80) / 0.74 (0.78) |
 | All pairs, TX | 0.88 (0.88) / 0.95 (0.90) / 0.89 (0.89) | 0.74 (0.79) / 0.89 (0.82) / 0.75 (0.80) |
-| Minority-type reference, HAND | too few (4-slot buffer) | 0.15 (0.30) / 0.57 (0.30) / 0.16 (0.30) |
+| Minority-type reference, HAND | undefined (4-slot buffer) | 0.15 (0.30) / 0.57 (0.30) / 0.16 (0.30) |
 | Minority-type reference, EVO | 0.24 (0.27) / 0.60 (0.28) / 0.21 (0.28) | 0.19 (0.31) / 0.58 (0.31) / 0.20 (0.31) |
 | Minority-type reference, TX | 0.29 (0.25) / 0.60 (0.26) / 0.24 (0.26) | 0.19 (0.31) / 0.58 (0.31) / 0.20 (0.31) |
 
@@ -328,14 +330,33 @@ comes from the agents' behaviour.
 95% CIs in `numbers.txt`.] At M, the minority-type share at lag 5 is 0.18–0.21 against baselines of 0.30–0.31
 [X2.same_type_obs_minority_lag5_*[M], X2.same_type_perm_minority_lag5_*[M]].
 
+The table shows single lags. The windows combine lags, so we also averaged the minority-type share over the actual
+pairs of a credited slot j and a causal slot d (j ≠ d, d uniform over the delay range), each arm using its own window
+and its own lag profile, and over lags 1–10:
+
+| Minority-type reference: observed (permutation baseline) | S | M |
+|---|---|---|
+| Over the TX window's (credited, causal) slot pairs, TX agents | 0.37 (0.26) | 0.34 (0.31) |
+| Over the hand window's slot pairs, HAND agents | undefined | 0.31 (0.30) |
+| Average over lags 1–10, TX / EVO / HAND | 0.27 (0.26) / 0.29 (0.28) / undefined | 0.33 (0.31) / 0.33 (0.31) / 0.30 (0.30) |
+
+[X2.window_minority_same_obs_*, X2.window_minority_same_perm_*, X2.lagavg1-10_minority_same_obs_*,
+X2.lagavg1-10_minority_same_perm_*]
+
 **Reading.**
-- **The hypothesis is not supported.** Once each agent's type mix is allowed for, the bite 1, 3 or 5 steps from a
-  minority-type bite is the same type *less* often than chance at M in every arm (about 0.15–0.21 against 0.30), and
-  at S the picture is mixed. So the non-causal recent bites the early window credits are not, in general, the same
-  type as a toxic causal bite. In this single-cue learner, crediting them mostly dilutes the cue.
-- **A period-2 pattern.** Bites two steps apart are the same type far more often than chance (about 0.57–0.60 for
-  minority-type references), and bites at odd lags less often. We have not identified the cause; one possibility is
-  agents alternating between two cells.
+- **The strong form of the hypothesis fails.** Over the window pairs and over lags 1–10, the share of other bites
+  that match a minority-type bite is at most 0.37, so the non-causal bites the early window credits are mostly not the toxic bite's
+  type. In this single-cue learner they dilute the cue more often than they repeat it.
+- **Relative to chance the picture is mixed.** Odd lags (1, 3, 5) are below the permutation baseline at M in every
+  arm, lag 2 is far above it, and the average over lags 1–10 is close to the baseline. Over the transplant window's own slot
+  pairs the share is modestly above chance (0.34 against 0.31 at M, 0.37 against 0.26 at S), while over the hand
+  window's pairs at M it is at chance. That is consistent with a weak version of the hypothesis for the transplanted
+  window, but these are each arm's own behaviour, the effect at M is small, and nothing here shows it causes the
+  illness difference.
+- **A period-2 pattern.** Bites two steps apart are the same type far more often than chance. It is not a
+  measurement artefact of the buffer: each world step runs one think-step, which pushes exactly one eat decision
+  (`sim2.py`, `step` and `_think`), so slot = steps. Its behavioural cause is not identified; agents alternating
+  between two cells is one untested possibility.
 - **Why the early window lowers illness remains open.** Candidates we have not tested: the most recent bites say more
   about the plants the agent will meet next (the toxic type changes between blocks and every 150 steps); a different
   window changes how often and how strongly the predictor updates, and so its effective learning rate; and
@@ -343,7 +364,8 @@ comes from the agents' behaviour.
 
 **Limits of this measurement.** One snapshot per run, of the last steps before the run stopped. It does not know which
 bites were toxic; minority type is a proxy. HAND's buffer is shorter than EVO's and TX's, so HAND's values come from
-fewer pairs per agent and are not strictly like-for-like. The shares differ between arms, so they are shaped by
+fewer pairs per agent and are not strictly like-for-like. No buffered eat decision has an empty-cell (zero) cue:
+0 of 1,170,430 [X2.buffer_eat_decisions_zero_cue, X2.buffer_eat_decisions_all]. The shares differ between arms, so they are shaped by
 behaviour that the window itself affects.
 
 ## 7. Interpretation (hypotheses)
@@ -361,7 +383,8 @@ behaviour that the window itself affects.
   mutation load), at M a window still moving at generation 100, and founder history: TX had a good window from
   generation 0. We cannot apportion the gap between them (§6.3).
 - **Mechanism unknown.** The one candidate we could test with existing data, that recent bites share the causal
-  bite's plant type, is not supported (§6.4).
+  bite's plant type, fails in its strong form; a weak, above-chance version holds over the transplant window's slot
+  pairs but is not shown to matter (§6.4).
 - **Lower illness is not higher fitness here.** Neither evolved nor transplanted early windows gave larger
   populations than the matched window (§6.2).
 
@@ -394,14 +417,15 @@ transplants an evolved learning parameter as a fixed value into otherwise identi
 
 - **Mokashe & Miller (2025)** model long-delay taste aversion in spiking networks: intervening tastes compete with
   the conditioned taste for reactivation, so credit falls with the gap. Nothing is evolved. Their mechanism suggests
-  that crediting non-causal intervening events should hurt; here, for illness, it did not. Our single-cue learner is
-  not a matched test of their multi-memory account (§6.4), and we could not explain the result.
+  that crediting non-causal intervening events should hurt. Here the shifted window, which adds non-causal slots and
+  drops causal ones, did not raise illness; because it changes both at once, this does not isolate the non-causal
+  bites, and our single-cue learner is not a matched test of their multi-memory account (§6.4).
 - **Ralambomihanta et al. (2025)** show that delay-matched cascading eligibility traces beat exponential traces as
   delays grow; the kernel is set analytically to the known delay. Our hand window is the idealised version. We find
   that, for our learner, the matched window does not minimise illness.
 - **Daley, Machado & White (2024)** analyse why recency-weighted credit (as in TD(λ)) works and show that
-  non-recent credit can fail. Our early-shifted window is a recency bias that helps, in a setting with no value
-  function.
+  non-recent credit can fail. Our early-shifted window is a recency bias that lowers illness (not fitness), in a setting
+  with no value function.
 - **Maoutsa (2025)** meta-learns three-factor plasticity rules by gradient descent; the eligibility time constant is
   not learned, and there is no population evolution.
 - **Hoxha, Sperber & Palminteri (2024)** evolve reinforcement-learning parameters of bandit agents and find that

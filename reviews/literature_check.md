@@ -38,3 +38,7 @@ window settles earlier than the causal delay, and the fixed-position transplant 
 The general themes (evolved learning parameters, credit assignment over delays, interference by intervening events)
 are well studied. The search was not exhaustive: alphaXiv's index, 7 queries, top 8 hits each. Two classic sources
 cited in the paper (Garcia, Ervin & Koelling 1966; Revusky 1971) come from background knowledge, not the search.
+
+**Added after review 1** (from the reviewer's list and background knowledge, not from these searches; the two arXiv
+IDs were checked against arxiv.org): Kalat & Rozin 1973; White & White 2016 (arXiv:1607.00446); Xu, van Hasselt &
+Silver 2018 (arXiv:1805.09801); Stephens 1991; Dunlap & Stephens 2009; Todd & Miller 1991; Niv et al. 2002.
