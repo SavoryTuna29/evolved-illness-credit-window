@@ -1,4 +1,4 @@
-# Evolved illness-credit windows sit earlier than the toxin delay, and that position alone lowers illness more than the delay-matched window
+# Evolved illness-credit windows track the toxin delay but settle earlier than it, and fixing that earlier position lowers illness without enlarging populations: two pre-registered simulation experiments
 
 Paper, data, code, pre-registrations and reviews for two small, pre-registered artificial-life simulation experiments.
 

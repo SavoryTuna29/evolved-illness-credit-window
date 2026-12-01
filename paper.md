@@ -1,4 +1,4 @@
-# Evolved illness-credit windows sit earlier than the toxin delay, and that position alone lowers illness more than the delay-matched window: two pre-registered simulation experiments
+# Evolved illness-credit windows track the toxin delay but settle earlier than it, and fixing that earlier position lowers illness without enlarging populations: two pre-registered simulation experiments
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, figures, data and code)
@@ -96,7 +96,13 @@ the evolution run).
 | TX (Exp RP-TX) | fixed, not mutating | S: c 1, w 1 (slots 0..2); M: c 4.5, w 2.5 (slots 2..7) | the evolved position alone |
 
 TX is HAND with only the credited slots changed. Its window founders use a separate random generator, so world
-placement and every other random draw match HAND's for the same tag. The pre-freeze red-team checked this in the
+placement and every other random draw match HAND's for the same tag. TX's buffer is longer than HAND's (21 against 4
+or 11 slots), and that changes nothing else: in `sim2.py` the buffer length only sets the allocation (`_rw_state`) and
+the slots a window can reach; the push (`torch.cat`, once per step in `_think`) draws no random numbers; the window
+sum runs over the smallest slice covering the credited slots (`_rw_update`); and the only other reader, the one-shot
+term's safe-exposure bookkeeping, indexes slots up to `rw_hi` (the same in both arms) and is multiplied by the one-shot
+gain K, fixed at 0 in every arm here. A unit test confirms it: a 21-slot gene window pinned at the hand slots gives
+byte-identical log and diagnostics to HAND at both delays (`test_rp.py`, test 1). The pre-freeze red-team checked this in the
 code (no extra random draws; identical summation when all windows coincide), and the determinism gate (§5) checks
 that HAND itself reproduces byte for byte at the TX code.
 
