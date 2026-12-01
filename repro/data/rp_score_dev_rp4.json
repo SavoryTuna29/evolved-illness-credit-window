@@ -1,0 +1,12 @@
+{
+ "dropped_tags_nan_tox": [
+  "_rp16"
+ ],
+ "n": 19,
+ "RP-4_tox_EVO/HAND[M]": [
+  0.8961,
+  0.8505,
+  0.9452
+ ],
+ "RP-4_dev_verdict": true
+}

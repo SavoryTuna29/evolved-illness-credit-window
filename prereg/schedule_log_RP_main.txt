@@ -1,0 +1,426 @@
+23:43:31 remote pool start: 200 jobs 
+23:43:34 start rpHANDdS_rp15 cpu on amd-2 commit efa4cff8 threads=1
+23:43:34 start rpHANDdS_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:45:11 start rpWIDEdS_rp15 cpu on amd-2 commit efa4cff8 threads=1
+23:45:12 start rpWIDEdS_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:45:34 done rpWIDEdS_rp15 on amd-2 0.4 min
+23:45:36 done rpWIDEdS_rp2 on amd-1 0.4 min
+23:46:52 start rpEVOdS_rp15 cpu on amd-2 commit efa4cff8 threads=1
+23:46:53 start rpEVOdS_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:48:29 start rpEVOfardS_rp15 cpu on amd-2 commit efa4cff8 threads=1
+23:48:30 start rpEVOfardS_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:48:52 done rpEVOfardS_rp15 on amd-2 0.4 min
+23:49:04 done rpEVOfardS_rp2 on amd-1 0.6 min
+23:50:12 start rpEVOshufdS_rp15 cpu on amd-2 commit efa4cff8 threads=1
+23:50:13 start rpEVOshufdS_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:50:35 done rpEVOshufdS_rp15 on amd-2 0.4 min
+23:50:47 done rpEVOshufdS_rp2 on amd-1 0.6 min
+23:51:52 start rpHANDdM_rp15 cpu on amd-2 commit efa4cff8 threads=1
+23:51:53 start rpHANDdM_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:53:29 start rpWIDEdM_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:54:13 done rpWIDEdM_rp2 on amd-1 0.7 min
+23:55:07 start rpEVOdM_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:56:44 start rpEVOfardM_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:57:17 done rpEVOfardM_rp2 on amd-1 0.5 min
+23:58:22 start rpEVOshufdM_rp2 cpu on amd-1 commit efa4cff8  threads=1
+23:59:16 done rpEVOshufdM_rp2 on amd-1 0.9 min
+00:00:00 start rpHANDdS_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:01:36 start rpWIDEdS_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:02:10 done rpHANDdM_rp15 on amd-2 10.3 min
+00:02:12 start rpWIDEdM_rp15 cpu on amd-2 commit efa4cff8 threads=1
+00:02:36 done rpWIDEdS_rp3 on amd-1 1.0 min
+00:02:37 done rpWIDEdM_rp15 on amd-2 0.4 min
+00:03:10 start rpEVOdS_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:03:45 done rpHANDdM_rp2 on amd-1 11.9 min
+00:03:48 start rpEVOdM_rp15 cpu on amd-2 commit efa4cff8 threads=1
+00:04:43 start rpEVOfardS_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:05:37 done rpEVOfardS_rp3 on amd-1 0.9 min
+00:06:15 start rpEVOshufdS_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:07:00 done rpEVOshufdS_rp3 on amd-1 0.7 min
+00:07:45 done rpHANDdS_rp15 on amd-2 24.2 min
+00:07:47 start rpEVOfardM_rp15 cpu on amd-2 commit efa4cff8 threads=1
+00:07:48 start rpHANDdM_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:08:11 done rpEVOfardM_rp15 on amd-2 0.4 min
+00:08:38 done rpEVOdM_rp2 on amd-1 13.5 min
+00:09:28 start rpEVOshufdM_rp15 cpu on amd-2 commit efa4cff8 threads=1
+00:09:29 start rpWIDEdM_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:09:51 done rpEVOshufdM_rp15 on amd-2 0.4 min
+00:10:26 done rpWIDEdM_rp3 on amd-1 1.0 min
+00:11:01 done rpHANDdS_rp2 on amd-1 27.4 min
+00:11:03 start rpHANDdS_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:11:04 start rpEVOdM_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:11:49 done rpEVOdS_rp15 on amd-2 25.0 min
+00:12:34 done rpEVOdM_rp15 on amd-2 8.8 min
+00:12:37 start rpWIDEdS_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:12:38 start rpEVOfardM_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:13:00 done rpWIDEdS_rp16 on amd-2 0.4 min
+00:13:13 done rpEVOfardM_rp3 on amd-1 0.6 min
+00:14:19 start rpEVOdS_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:14:20 start rpEVOshufdM_rp3 cpu on amd-1 commit efa4cff8  threads=1
+00:15:15 done rpEVOshufdM_rp3 on amd-1 0.9 min
+00:16:00 start rpEVOfardS_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:16:01 start rpHANDdS_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:16:24 done rpEVOfardS_rp16 on amd-2 0.4 min
+00:16:48 done rpEVOdS_rp2 on amd-1 29.9 min
+00:17:33 start rpEVOshufdS_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:17:34 start rpWIDEdS_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:17:56 done rpEVOshufdS_rp16 on amd-2 0.4 min
+00:18:31 done rpWIDEdS_rp4 on amd-1 0.9 min
+00:19:05 start rpHANDdM_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:19:06 start rpEVOdS_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:23:04 done rpEVOdM_rp3 on amd-1 12.0 min
+00:23:06 start rpEVOfardS_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:23:52 done rpHANDdM_rp3 on amd-1 16.1 min
+00:23:54 done rpEVOfardS_rp4 on amd-1 0.8 min
+00:24:39 start rpEVOshufdS_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:25:12 done rpEVOshufdS_rp4 on amd-1 0.6 min
+00:26:18 start rpHANDdM_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:27:55 start rpWIDEdM_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:29:00 done rpWIDEdM_rp4 on amd-1 1.1 min
+00:29:34 start rpEVOdM_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:29:47 done rpHANDdM_rp16 on amd-2 10.7 min
+00:29:49 start rpWIDEdM_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:30:11 done rpWIDEdM_rp16 on amd-2 0.4 min
+00:31:28 start rpEVOdM_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:34:53 done rpHANDdS_rp3 on amd-1 34.9 min
+00:34:55 start rpEVOfardM_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:35:28 done rpEVOfardM_rp4 on amd-1 0.6 min
+00:36:03 done rpHANDdS_rp16 on amd-2 25.0 min
+00:36:06 start rpEVOfardM_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:36:30 done rpEVOdS_rp3 on amd-1 33.3 min
+00:36:31 done rpEVOfardM_rp16 on amd-2 0.4 min
+00:36:33 start rpEVOshufdM_rp4 cpu on amd-1 commit efa4cff8  threads=1
+00:37:06 done rpEVOshufdM_rp4 on amd-1 0.6 min
+00:37:40 start rpEVOshufdM_rp16 cpu on amd-2 commit efa4cff8 threads=1
+00:38:03 done rpEVOshufdM_rp16 on amd-2 0.4 min
+00:38:14 start rpHANDdS_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:39:19 start rpHANDdS_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:39:53 done rpEVOdS_rp16 on amd-2 25.6 min
+00:39:56 start rpWIDEdS_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:40:51 done rpWIDEdS_rp5 on amd-1 0.9 min
+00:40:53 start rpWIDEdS_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:41:16 done rpEVOdM_rp16 on amd-2 9.8 min
+00:41:18 done rpWIDEdS_rp17 on amd-2 0.4 min
+00:41:31 done rpHANDdM_rp4 on amd-1 15.2 min
+00:41:33 start rpEVOdS_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:42:18 done rpEVOdM_rp4 on amd-1 12.7 min
+00:42:31 start rpEVOdS_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:43:14 start rpEVOfardS_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:44:09 start rpEVOfardS_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:44:21 done rpEVOfardS_rp5 on amd-1 1.1 min
+00:44:34 done rpEVOfardS_rp17 on amd-2 0.4 min
+00:44:46 start rpEVOshufdS_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:45:30 done rpEVOshufdS_rp5 on amd-1 0.7 min
+00:45:43 start rpEVOshufdS_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:46:06 done rpEVOshufdS_rp17 on amd-2 0.4 min
+00:46:18 start rpHANDdM_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:47:23 start rpHANDdM_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:47:56 start rpWIDEdM_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:49:02 done rpWIDEdM_rp5 on amd-1 1.1 min
+00:49:35 start rpEVOdM_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:52:39 done rpHANDdS_rp4 on amd-1 36.6 min
+00:52:41 start rpEVOfardM_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:53:36 done rpEVOfardM_rp5 on amd-1 0.9 min
+00:54:01 done rpEVOdS_rp4 on amd-1 34.9 min
+00:54:13 start rpEVOshufdM_rp5 cpu on amd-1 commit efa4cff8  threads=1
+00:54:57 done rpEVOshufdM_rp5 on amd-1 0.7 min
+00:55:52 start rpHANDdS_rp6 cpu on amd-1 commit efa4cff8  threads=1
+00:57:28 start rpWIDEdS_rp6 cpu on amd-1 commit efa4cff8  threads=1
+00:58:12 done rpWIDEdS_rp6 on amd-1 0.7 min
+00:58:46 done rpHANDdM_rp17 on amd-2 11.4 min
+00:58:49 start rpWIDEdM_rp17 cpu on amd-2 commit efa4cff8 threads=1
+00:59:01 start rpEVOdS_rp6 cpu on amd-1 commit efa4cff8  threads=1
+00:59:12 done rpWIDEdM_rp17 on amd-2 0.4 min
+01:00:29 start rpEVOdM_rp17 cpu on amd-2 commit efa4cff8 threads=1
+01:02:28 done rpHANDdM_rp5 on amd-1 16.2 min
+01:02:30 start rpEVOfardS_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:03:14 done rpEVOfardS_rp6 on amd-1 0.7 min
+01:04:08 start rpEVOshufdS_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:04:32 done rpHANDdS_rp17 on amd-2 25.2 min
+01:04:35 start rpEVOfardM_rp17 cpu on amd-2 commit efa4cff8 threads=1
+01:04:47 done rpEVOshufdS_rp6 on amd-1 0.6 min
+01:05:00 done rpEVOdM_rp5 on amd-1 15.4 min
+01:05:02 done rpEVOfardM_rp17 on amd-2 0.5 min
+01:05:46 start rpHANDdM_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:06:08 start rpEVOshufdM_rp17 cpu on amd-2 commit efa4cff8 threads=1
+01:06:21 done rpEVOdS_rp17 on amd-2 23.8 min
+01:06:34 done rpEVOshufdM_rp17 on amd-2 0.4 min
+01:07:18 start rpWIDEdM_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:07:41 start rpHANDdS_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:08:14 done rpWIDEdM_rp6 on amd-1 0.9 min
+01:08:27 done rpEVOdM_rp17 on amd-2 8.0 min
+01:08:51 start rpEVOdM_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:09:13 start rpWIDEdS_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:09:35 done rpWIDEdS_rp18 on amd-2 0.4 min
+01:10:51 start rpEVOdS_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:11:16 done rpHANDdS_rp5 on amd-1 33.0 min
+01:11:18 start rpEVOfardM_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:12:02 done rpEVOfardM_rp6 on amd-1 0.7 min
+01:12:26 start rpEVOfardS_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:12:48 done rpEVOfardS_rp18 on amd-2 0.4 min
+01:12:50 start rpEVOshufdM_rp6 cpu on amd-1 commit efa4cff8  threads=1
+01:13:44 done rpEVOshufdM_rp6 on amd-1 0.9 min
+01:14:07 start rpEVOshufdS_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:14:30 done rpEVOshufdS_rp18 on amd-2 0.4 min
+01:14:32 start rpHANDdS_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:15:28 done rpEVOdS_rp5 on amd-1 33.9 min
+01:15:41 start rpHANDdM_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:16:13 start rpWIDEdS_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:16:58 done rpWIDEdS_rp7 on amd-1 0.7 min
+01:17:52 start rpEVOdS_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:18:16 done rpHANDdM_rp6 on amd-1 12.5 min
+01:18:50 done rpEVOdM_rp6 on amd-1 10.0 min
+01:19:24 start rpEVOfardS_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:19:57 done rpEVOfardS_rp7 on amd-1 0.6 min
+01:21:02 start rpEVOshufdS_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:21:35 done rpEVOshufdS_rp7 on amd-1 0.6 min
+01:22:40 start rpHANDdM_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:24:17 start rpWIDEdM_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:24:29 done rpHANDdM_rp18 on amd-2 8.8 min
+01:24:31 start rpWIDEdM_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:25:05 done rpWIDEdM_rp7 on amd-1 0.8 min
+01:25:06 done rpWIDEdM_rp18 on amd-2 0.6 min
+01:25:50 start rpEVOdM_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:26:13 start rpEVOdM_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:30:29 done rpEVOdS_rp6 on amd-1 31.5 min
+01:30:31 start rpEVOfardM_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:31:06 done rpHANDdS_rp6 on amd-1 35.2 min
+01:31:18 done rpEVOfardM_rp7 on amd-1 0.8 min
+01:32:02 start rpEVOshufdM_rp7 cpu on amd-1 commit efa4cff8  threads=1
+01:32:24 done rpEVOshufdM_rp7 on amd-1 0.4 min
+01:33:30 done rpEVOdM_rp18 on amd-2 7.3 min
+01:33:33 start rpEVOfardM_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:33:34 start rpHANDdS_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:33:56 done rpEVOfardM_rp18 on amd-2 0.4 min
+01:34:22 done rpHANDdS_rp18 on amd-2 26.7 min
+01:35:06 start rpEVOshufdM_rp18 cpu on amd-2 commit efa4cff8 threads=1
+01:35:07 start rpWIDEdS_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:35:30 done rpEVOshufdM_rp18 on amd-2 0.4 min
+01:35:43 done rpHANDdM_rp7 on amd-1 13.1 min
+01:35:56 done rpWIDEdS_rp8 on amd-1 0.8 min
+01:36:30 done rpEVOdS_rp18 on amd-2 25.6 min
+01:36:43 start rpHANDdS_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:36:44 start rpEVOdS_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:38:20 start rpWIDEdS_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:38:21 start rpEVOfardS_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:38:44 done rpEVOdM_rp7 on amd-1 12.9 min
+01:38:45 done rpWIDEdS_rp19 on amd-2 0.4 min
+01:39:09 done rpEVOfardS_rp8 on amd-1 0.8 min
+01:39:53 start rpEVOdS_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:39:54 start rpEVOshufdS_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:40:27 done rpEVOshufdS_rp8 on amd-1 0.5 min
+01:41:33 start rpEVOfardS_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:41:34 start rpHANDdM_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:42:06 done rpEVOfardS_rp19 on amd-2 0.6 min
+01:43:12 start rpEVOshufdS_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:43:14 start rpWIDEdM_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:43:36 done rpEVOshufdS_rp19 on amd-2 0.4 min
+01:43:59 done rpWIDEdM_rp8 on amd-1 0.8 min
+01:44:54 start rpHANDdM_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:44:56 start rpEVOdM_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:45:30 done rpHANDdS_rp7 on amd-1 31.0 min
+01:46:36 start rpEVOfardM_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:47:09 done rpEVOfardM_rp8 on amd-1 0.6 min
+01:48:14 start rpEVOshufdM_rp8 cpu on amd-1 commit efa4cff8  threads=1
+01:48:59 done rpEVOdS_rp7 on amd-1 31.1 min
+01:49:02 done rpEVOshufdM_rp8 on amd-1 0.8 min
+01:49:45 start rpHANDdS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+01:51:22 start rpWIDEdS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+01:52:05 done rpWIDEdS_rp9 on amd-1 0.7 min
+01:53:00 start rpEVOdS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+01:54:58 done rpHANDdM_rp19 on amd-2 10.1 min
+01:55:00 start rpWIDEdM_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:55:22 done rpWIDEdM_rp19 on amd-2 0.4 min
+01:56:39 start rpEVOdM_rp19 cpu on amd-2 commit efa4cff8 threads=1
+01:57:02 done rpHANDdM_rp8 on amd-1 15.5 min
+01:57:05 done rpEVOdM_rp8 on amd-1 12.2 min
+01:57:07 start rpEVOfardS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+01:57:40 done rpEVOfardS_rp9 on amd-1 0.6 min
+01:58:45 start rpEVOshufdS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+01:59:18 done rpEVOshufdS_rp9 on amd-1 0.5 min
+01:59:41 done rpHANDdS_rp19 on amd-2 23.0 min
+01:59:44 start rpEVOfardM_rp19 cpu on amd-2 commit efa4cff8 threads=1
+02:00:06 done rpEVOfardM_rp19 on amd-2 0.4 min
+02:00:18 start rpHANDdM_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:01:23 start rpEVOshufdM_rp19 cpu on amd-2 commit efa4cff8 threads=1
+02:01:45 done rpEVOshufdM_rp19 on amd-2 0.4 min
+02:01:58 start rpWIDEdM_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:02:42 done rpWIDEdM_rp9 on amd-1 0.7 min
+02:03:05 start rpHANDdS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:03:28 done rpEVOdM_rp19 on amd-2 6.8 min
+02:03:29 start rpEVOdM_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:04:25 done rpEVOdS_rp19 on amd-2 24.5 min
+02:04:37 start rpWIDEdS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:05:20 done rpWIDEdS_rp20 on amd-2 0.7 min
+02:06:16 start rpEVOdS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:07:12 done rpHANDdS_rp8 on amd-1 33.6 min
+02:07:14 start rpEVOfardM_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:07:48 start rpEVOfardS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:08:00 done rpEVOfardM_rp9 on amd-1 0.8 min
+02:08:12 done rpEVOfardS_rp20 on amd-2 0.4 min
+02:08:36 done rpEVOdS_rp8 on amd-1 31.9 min
+02:08:49 start rpEVOshufdM_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:09:22 start rpEVOshufdS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:09:34 done rpEVOshufdM_rp9 on amd-1 0.8 min
+02:09:46 done rpEVOshufdS_rp20 on amd-2 0.4 min
+02:10:30 start rpHANDdS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:11:03 start rpHANDdM_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:12:08 start rpWIDEdS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:12:52 done rpWIDEdS_rp10 on amd-1 0.7 min
+02:13:46 start rpEVOdS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:16:38 done rpHANDdM_rp9 on amd-1 16.3 min
+02:16:40 start rpEVOfardS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:16:53 done rpEVOdM_rp9 on amd-1 13.4 min
+02:17:16 done rpEVOfardS_rp10 on amd-1 0.6 min
+02:18:21 start rpEVOshufdS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:19:05 done rpEVOshufdS_rp10 on amd-1 0.7 min
+[scheduler crash (incident 1): KeyError in a host guard; traceback removed]
+02:20:32 skip (already complete): [list of finished runs removed]
+02:20:32 remote pool start: 66 jobs 
+02:20:34 start rpHANDdS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:20:38 start rpHANDdS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:22:14 start rpEVOdS_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:22:14 start rpEVOdS_rp9 cpu on amd-1 commit efa4cff8  threads=1
+02:23:52 start rpHANDdM_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:23:53 start rpHANDdS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:25:28 start rpEVOdS_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:27:05 start rpHANDdM_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:28:42 start rpWIDEdM_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:30:20 done rpWIDEdM_rp10 on amd-1 1.6 min
+02:30:22 start rpEVOdM_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:34:38 done rpHANDdM_rp20 on amd-2 10.8 min
+02:34:42 start rpWIDEdM_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:35:25 done rpWIDEdM_rp20 on amd-2 0.7 min
+02:36:20 start rpEVOdM_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:43:59 done rpEVOdM_rp20 on amd-2 7.7 min
+02:44:02 start rpEVOfardM_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:44:24 done rpEVOfardM_rp20 on amd-2 0.4 min
+02:44:38 done rpHANDdM_rp10 on amd-1 17.6 min
+02:44:40 start rpEVOfardM_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:45:14 done rpEVOfardM_rp10 on amd-1 0.6 min
+02:45:37 start rpEVOshufdM_rp20 cpu on amd-2 commit efa4cff8 threads=1
+02:45:51 done rpEVOdM_rp10 on amd-1 15.5 min
+02:46:03 done rpEVOshufdM_rp20 on amd-2 0.4 min
+02:46:15 start rpEVOshufdM_rp10 cpu on amd-1 commit efa4cff8  threads=1
+02:46:29 done rpHANDdS_rp20 on amd-2 25.9 min
+02:46:52 done rpEVOshufdM_rp10 on amd-1 0.6 min
+02:47:15 start rpHANDdS_rp21 cpu on amd-2 commit efa4cff8 threads=1
+02:47:49 start rpHANDdS_rp11 cpu on amd-1 commit efa4cff8  threads=1
+02:48:44 done rpEVOdS_rp20 on amd-2 26.5 min
+02:48:57 start rpWIDEdS_rp21 cpu on amd-2 commit efa4cff8 threads=1
+02:49:20 done rpWIDEdS_rp21 on amd-2 0.4 min
+02:49:22 start rpWIDEdS_rp11 cpu on amd-1 commit efa4cff8  threads=1
+02:50:07 done rpWIDEdS_rp11 on amd-1 0.8 min
+02:50:30 start rpEVOdS_rp21 cpu on amd-2 commit efa4cff8 threads=1
+02:51:04 start rpEVOdS_rp11 cpu on amd-1 commit efa4cff8  threads=1
+02:52:09 start rpEVOfardS_rp21 cpu on amd-2 commit efa4cff8 threads=1
+02:52:41 done rpEVOfardS_rp21 on amd-2 0.5 min
+02:53:47 start rpEVOshufdS_rp21 cpu on amd-2 commit efa4cff8 threads=1
+02:54:09 done rpEVOshufdS_rp21 on amd-2 0.4 min
+02:55:26 start rpHANDdM_rp21 cpu on amd-2 commit efa4cff8 threads=1
+02:55:40 done rpHANDdS_rp9 on amd-1 35.0 min
+02:55:42 start rpEVOfardS_rp11 cpu on amd-1 commit efa4cff8  threads=1
+02:56:26 done rpEVOfardS_rp11 on amd-1 0.7 min
+02:57:21 start rpEVOshufdS_rp11 cpu on amd-1 commit efa4cff8  threads=1
+02:58:05 done rpEVOshufdS_rp11 on amd-1 0.7 min
+02:58:30 done rpEVOdS_rp9 on amd-1 36.3 min
+02:58:53 start rpHANDdM_rp11 cpu on amd-1 commit efa4cff8  threads=1
+03:00:30 start rpWIDEdM_rp11 cpu on amd-1 commit efa4cff8  threads=1
+03:01:05 done rpEVOdS_rp10 on amd-1 35.6 min
+03:01:17 done rpWIDEdM_rp11 on amd-1 0.8 min
+03:02:01 start rpEVOdM_rp11 cpu on amd-1 commit efa4cff8  threads=1
+03:02:57 done rpHANDdS_rp10 on amd-1 39.1 min
+03:03:41 start rpEVOfardM_rp11 cpu on amd-1 commit efa4cff8  threads=1
+03:04:14 done rpEVOfardM_rp11 on amd-1 0.5 min
+03:05:20 done rpHANDdM_rp21 on amd-2 9.9 min
+03:05:23 start rpWIDEdM_rp21 cpu on amd-2 commit efa4cff8 threads=1
+03:05:24 start rpEVOshufdM_rp11 cpu on amd-1 commit efa4cff8  threads=1
+03:05:46 done rpWIDEdM_rp21 on amd-2 0.4 min
+03:05:58 done rpEVOshufdM_rp11 on amd-1 0.6 min
+03:07:04 start rpEVOdM_rp21 cpu on amd-2 commit efa4cff8 threads=1
+03:07:05 start rpHANDdS_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:08:41 start rpWIDEdS_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:09:35 done rpWIDEdS_rp12 on amd-1 0.9 min
+03:10:20 start rpEVOdS_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:11:57 done rpHANDdM_rp11 on amd-1 13.1 min
+03:11:59 start rpEVOfardS_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:12:54 done rpEVOfardS_rp12 on amd-1 0.9 min
+03:13:18 done rpHANDdS_rp21 on amd-2 26.0 min
+03:13:21 start rpEVOfardM_rp21 cpu on amd-2 commit efa4cff8 threads=1
+03:13:33 start rpEVOshufdS_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:13:44 done rpEVOfardM_rp21 on amd-2 0.4 min
+03:14:07 done rpEVOshufdS_rp12 on amd-1 0.6 min
+03:14:42 done rpEVOdM_rp11 on amd-1 12.7 min
+03:14:55 start rpEVOshufdM_rp21 cpu on amd-2 commit efa4cff8 threads=1
+03:15:06 start rpHANDdM_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:15:18 done rpEVOshufdM_rp21 on amd-2 0.4 min
+03:15:53 done rpEVOdS_rp21 on amd-2 25.4 min
+03:15:55 done rpEVOdM_rp21 on amd-2 8.9 min
+03:16:39 start rpWIDEdM_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:17:34 done rpWIDEdM_rp12 on amd-1 0.9 min
+03:18:18 start rpEVOdM_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:23:08 done rpHANDdS_rp11 on amd-1 35.3 min
+03:23:10 start rpEVOfardM_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:23:54 done rpEVOfardM_rp12 on amd-1 0.7 min
+03:24:48 start rpEVOshufdM_rp12 cpu on amd-1 commit efa4cff8  threads=1
+03:25:43 done rpEVOshufdM_rp12 on amd-1 0.9 min
+03:26:19 done rpEVOdS_rp11 on amd-1 35.3 min
+03:26:20 start rpHANDdS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:27:57 start rpWIDEdS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:28:31 done rpWIDEdS_rp13 on amd-1 0.6 min
+03:28:55 done rpHANDdM_rp12 on amd-1 13.8 min
+03:29:29 start rpEVOdS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:31:05 start rpEVOfardS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:31:38 done rpEVOfardS_rp13 on amd-1 0.6 min
+03:32:13 done rpEVOdM_rp12 on amd-1 13.9 min
+03:32:47 start rpEVOshufdS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:33:20 done rpEVOshufdS_rp13 on amd-1 0.6 min
+03:34:25 start rpHANDdM_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:36:01 start rpWIDEdM_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:37:06 done rpWIDEdM_rp13 on amd-1 1.1 min
+03:37:40 start rpEVOdM_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:41:04 done rpHANDdS_rp12 on amd-1 34.0 min
+03:41:06 start rpEVOfardM_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:41:39 done rpEVOfardM_rp13 on amd-1 0.6 min
+03:42:44 start rpEVOshufdM_rp13 cpu on amd-1 commit efa4cff8  threads=1
+03:43:17 done rpEVOshufdM_rp13 on amd-1 0.6 min
+03:44:22 start rpHANDdS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:47:08 done rpEVOdS_rp12 on amd-1 36.8 min
+03:47:09 start rpWIDEdS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:47:53 done rpWIDEdS_rp14 on amd-1 0.7 min
+03:48:49 done rpHANDdM_rp13 on amd-1 14.4 min
+03:48:50 start rpEVOdS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:49:03 done rpEVOdM_rp13 on amd-1 11.4 min
+03:50:30 start rpEVOfardS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:51:25 done rpEVOfardS_rp14 on amd-1 0.9 min
+03:52:08 start rpEVOshufdS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:52:42 done rpEVOshufdS_rp14 on amd-1 0.6 min
+03:53:47 start rpHANDdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:55:23 start rpWIDEdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:56:18 done rpWIDEdM_rp14 on amd-1 0.9 min
+03:57:02 start rpEVOdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:58:52 FAILED rpHANDdS_rp13 on amd-1 rc 255 [error detail removed]
+03:58:52 FAILED rpEVOdS_rp13 on amd-1 rc 255 [error detail removed]
+03:58:52 FAILED rpHANDdS_rp14 on amd-1 rc 255 [error detail removed]
+03:58:52 FAILED rpEVOdS_rp14 on amd-1 rc 255 [error detail removed]
+03:58:52 FAILED rpEVOdM_rp14 on amd-1 rc 255 [error detail removed]
+03:59:09 start rpEVOfardM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+03:59:19 FAILED rpHANDdM_rp14 on amd-1 rc 255 [error detail removed]
+04:00:01 done rpEVOfardM_rp14 on amd-1 0.9 min
+04:00:41 start rpEVOshufdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+04:00:51 FAILED rpEVOshufdM_rp14 on amd-1 rc 1 [error detail removed]
+04:02:14 start rpHANDdS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+04:03:47 start rpEVOdS_rp13 cpu on amd-1 commit efa4cff8  threads=1
+04:05:24 start rpHANDdS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+04:06:57 start rpEVOdS_rp14 cpu on amd-1 commit efa4cff8  threads=1
+04:08:39 start rpEVOdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+04:10:17 start rpHANDdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+04:22:42 done rpEVOdM_rp14 on amd-1 14.1 min
+04:22:45 start rpEVOshufdM_rp14 cpu on amd-1 commit efa4cff8  threads=1
+04:23:28 done rpEVOshufdM_rp14 on amd-1 0.7 min
+04:28:59 done rpHANDdM_rp14 on amd-1 18.7 min
+04:34:52 done rpHANDdS_rp13 on amd-1 32.6 min
+04:36:41 done rpEVOdS_rp13 on amd-1 32.9 min
+04:37:37 done rpHANDdS_rp14 on amd-1 32.2 min
+04:40:28 done rpEVOdS_rp14 on amd-1 33.5 min
+04:40:39 ACCOUNT submitted 66 | completed 66 {'amd-1': 49, 'amd-2': 17} | failed 0 | missing 0

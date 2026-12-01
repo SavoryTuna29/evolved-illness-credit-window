@@ -1,0 +1,432 @@
+# Evolved illness-credit windows sit earlier than the toxin delay, and that position alone lowers illness more than the delay-matched window: two pre-registered simulation experiments
+
+**Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
+**License:** CC BY 4.0 (text, figures, data and code)
+**Version:** v1, 2026-12-01
+
+> **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
+> Both experiments were **pre-registered**: predictions, probabilities and scoring scripts were frozen and hashed
+> before the runs they score were queued (files in `prereg/`; the exact order of events, including what was seen
+> before the second experiment was designed, is in §3). The paper was **red-teamed** by an independent Claude agent
+> acting as a reviewer (`reviews/`). It has **not been peer-reviewed**. This is a **small-scale simulation study**: one
+> artificial-life model, one learner, two delays, 20 seeds per cell. Statements about mechanism are **hypotheses**.
+> AI reviewers can be fooled by convincing but unsound AI-written papers (Jiang et al. 2026), so every number here is
+> printed by `repro/reproduce_numbers.py` from the shipped raw run outputs. Bracketed labels such as
+> [TX.ill_TX/HAND[M]] name that script's output keys. If the text and the script disagree, the script is right.
+> Anthropic was not involved in this work and does not endorse it; 'Claude' names the model used.
+
+## Abstract
+
+An animal that learns which food made it ill must credit bites eaten some time before the illness. In a previous
+study (paper 1) we set that credit window by hand to the toxin's delay range. Here the window is a heritable trait.
+Foraging agents carry a window centre and half-width and evolve for 100 generations under two toxin delays, 1–3 steps
+(S) and 5–10 steps (M), 20 seeds each, with the toxin's energy cost paid at the bite.
+
+- **Experiment RP (pre-registered; 5 hits, 1 miss, 1 not met as frozen, 2 unscorable).** The evolved window tracks
+  the delay: its centre ends 4.55 slots later at M than at S [RP.RP-1_c_end_EVO_M-S] and it is wider at M. But it
+  does not reach the delay range: it sits 2–3 slots earlier, crediting buffer slots 0..2 at S (causal slots 1..3)
+  and 2..7 at M (causal 5..10), so the prediction that it would reach the hand window's centre missed. Populations
+  that started with one shared window, or with windows far from the delay, or whose illness signal was shuffled,
+  went extinct in every seed.
+- **Unplanned observation.** Evolved populations had fewer illness onsets than the hand-matched learner
+  (EVO/HAND 0.896 at M, a disclosed deviation; the frozen test of this ratio returned missing data).
+- **Experiment RP-TX (pre-registered after that observation; 8 of 9 predictions hit).** We fixed the evolved
+  position in every agent (no window evolution) and compared it with the hand window on the same seeds. Illness
+  onsets fell by 17% at M (ratio 0.826 [0.793, 0.859]) and 12% at S (0.880 [0.855, 0.907]), with encounter rates
+  unchanged and a lower toxic share of bites. The fixed window recovered 1.60 [1.25, 2.21] times the evolved
+  populations' own gain: it also beat the evolving populations themselves.
+- **Not a fitness gain.** Less illness did not give larger populations. Transplant populations were 5% smaller than
+  hand-window populations at S and not detectably different at M (the pre-registered prediction of a smaller
+  population at M missed); evolved populations were 8% and 14% smaller.
+- **Exploratory.** Evolved windows vary widely between agents and, at M, were still moving earlier at generation
+  100. Consecutive eat decisions are mostly on the same plant type (67–95% against 50% by chance), so the non-causal
+  recent bites the early window credits are mostly the same type as the causal bite. This explains why the early
+  window is not harmful, as an overshadowing account would predict, but not why it is better: by the same measure the
+  hand window matches the causal bite slightly better.
+
+## 1. Question
+
+Animals learn to avoid foods that make them ill even when illness follows eating by minutes or hours (Garcia, Ervin
+& Koelling 1966). A learner that does this must decide which earlier bites to blame. In paper 1 our agents used a
+Rescorla–Wagner predictor of illness that blamed exactly the bites eaten within the toxin's delay range, set by hand.
+A real lineage has to evolve such a window without being told the delay. We asked:
+
+1. Does selection place a heritable credit window at the delay, starting from standing variation (Exp RP)?
+2. After Exp RP showed that it settles earlier than the delay and that evolved populations have less illness than
+   the hand-matched learner: does the evolved position, transplanted alone into otherwise identical agents, lower
+   illness (Exp RP-TX)?
+
+## 2. Model
+
+Everything not listed here is as in paper 1 (shipped in `repro/sim/`; `sim2.py` is the world and agents, `j2live.py`
+the evolution run).
+
+- **World.** One 128 × 128 world per run. Each cell holds one of two plant types, drawn independently per cell. The
+  world is divided into 32 × 32 blocks; in each block one type is nutritious and the other toxic, and the assignment
+  is redrawn every 150 steps. Agents sense the type of the plant they stand on as a ±1 cue.
+- **Toxin.** A toxic bite costs energy at once (paper 1's "cost at the bite" condition, C2), and its illness signal
+  arrives after a delay drawn uniformly from 1–3 steps (S) or 5–10 steps (M).
+- **Learner.** K = 0 (no one-shot term), so the window is the only credit mechanism. On every step whose window holds at least one
+  bite, the agent updates a two-sided Rescorla–Wagner predictor of illness (target: illness signal now, or none) from
+  the mean cue of the bites in its window. A window buffer holds the last 21 eat decisions; slot i holds the decision taken i steps before the
+  illness signal is read, so slot = delay. The hand window credits slots 1..3 at S and 5..10 at M.
+- **Window genes (Exp RP).** Each agent carries a centre c (clamped to [0, 20]) and half-width w (clamped to
+  [0, 10]) and credits slots i with |i − c| ≤ w. Both mutate with sd 0.5 per generation in evolving arms. The window
+  costs nothing.
+- **Runs.** 100 generations, one world, seeds `_rp2`–`_rp21` (seed = crc32 of a fixed string and the tag, the same for
+  every arm of a tag, so arms of a tag share world placement and RNG streams). All runs of a tag ran on one machine;
+  the two machines form one determinism class (identical CPU runs give byte-identical outputs).
+
+### Arms
+
+| Arm | Window | Founders: c, w | Role |
+|---|---|---|---|
+| HAND | slots = the delay range | n/a | delay-matched reference |
+| WIDE | gene window, not mutating | 10, 10 (all slots) | survival reference |
+| EVO | evolvable | c ~ U[0, 20], w ~ U[0, 5] | main arm |
+| EVOfar | evolvable | c ~ U[12, 20], w ~ U[0, 2] | variation that excludes the M range |
+| EVOshuf | evolvable, illness signal shuffled across agents | as EVO | drift null |
+| TX (Exp RP-TX) | fixed, not mutating | S: c 1, w 1 (slots 0..2); M: c 4.5, w 2.5 (slots 2..7) | the evolved position alone |
+
+TX is HAND with only the credited slots changed. Its window founders use a separate random generator, so world
+placement and every other random draw match HAND's for the same tag. The pre-freeze red-team checked this in the
+code (no extra random draws; identical summation when all windows coincide), and the determinism gate (§5) checks
+that HAND itself reproduces byte for byte at the TX code.
+
+### Measures
+
+- **Illness** is measured as **onset-steps**: agent-steps on which an illness signal arrives, per agent-step. Two
+  toxic bites that come due on the same step count once, so onset-steps undercount toxic bites by roughly the onset
+  rate itself (about 6% at S and 9% at M). The undercount is larger in the arm with more onsets, so it biases
+  TX/HAND and EVO/HAND ratios toward 1, which is conservative for a reduction. (The Exp RP pre-registration wrongly
+  said each toxic bite causes exactly one onset; §8.)
+- Exp RP's frozen scorer reads illness from log rows whose 200-step interval starts inside the last 5 generations;
+  Exp RP-TX's frozen scorer counts rows whose interval ends inside them, so HAND values differ slightly between the
+  two (for example 0.0564 and 0.0558 at S) [RP.tox_HAND[S], TX.ill_HAND[S]].
+- **Statistics.** Per-seed values, paired by seed tag; means or ratios of means with a 95% percentile bootstrap over
+  tags (10,000 resamples, seed 0).
+
+## 3. Order of events
+
+The two experiments were not designed together, and the second was designed after the first had been scored. All
+times are 2026-11-30 to 2026-12-01, local time, from the commit history and the scheduler logs (`prereg/`).
+
+1. **Design-stage finding (before Exp RP was frozen; disclosed in its pre-registration §5).** With one shared window
+   for all founders, EVO, EVOfar and WIDE all collapsed within about 5–10 generations. Founders were changed to carry
+   standing variation. Seeds used in those smoke runs are not used again.
+2. **Exp RP frozen** at 23:34:42: pre-registration SHA-256 `9962fc0b…6752`, scorer `05d00907…cf77` (full hashes in
+   `prereg/README.md`).
+3. **Pilot** (premise check, 4 runs, started 23:35): HAND had 0.388 and 0.371 times WIDE's illness rate, passing
+   the ≤ 0.9 rule [P._rpp0, P._rpp1].
+4. **Main block** (200 runs, started 23:43, finished by 4:40). Two incidents (§8) killed 14 runs; all were rerun
+   from the start and only clean reruns were scored.
+5. **Scored** with the frozen scorer at about 4:42 (§4). RP-2 missed: the windows settled 2–3 slots earlier than
+   the delay. Illness was lower in EVO than in HAND. Neither the early position nor the illness advantage had been
+   predicted (RP-4 predicted only that EVO would be no more than 1.2 times HAND).
+6. **Exploratory analysis of the Exp RP logs** (intake, population, delay structure; `analysis/rp_explore.py`),
+   committed 4:46, labelled exploratory (§6.1).
+7. **Exp RP-TX designed because of steps 5–6**, red-teamed by an independent reviewer before freezing (3 major and
+   6 minor findings, all addressed; `reviews/prereg_redteam_TX.md`), and **frozen** at 4:55:58: pre-registration
+   `dda5e4a1…c9ce8c`, scorer `4a6b76ce…4f13`. Its predictions were written knowing the Exp RP results, including
+   HAND's illness values, which it reuses as the comparator.
+8. **TX runs** (3 gate reruns, then 40 TX runs) started at 4:56:16 and finished at 7:10; scored at about 7:11.
+9. **After scoring, for this paper** (exploratory, §6.2–6.4): window spread, plant type of consecutive bites, and
+   TX against EVO directly (`analysis/rp_paper_explore.py`).
+
+So Exp RP-TX is a planned test of a new intervention, not an independent replication of the Exp RP finding: it was
+motivated by the same data and shares its HAND runs and seeds.
+
+## 4. Exp RP: selection moves the window with the delay, but not to it
+
+All predictions as frozen (`frozen_scorers/rp_score.py`):
+
+| ID | Prediction | P | Result | Verdict |
+|---|---|---|---|---|
+| RP-0 | HAND survives (n_end ≥ 50) in ≥ 18/20 seeds at S and M | 0.85 | 20/20, 20/20 [RP.survivors_HAND[S], RP.survivors_HAND[M]] | hit |
+| RP-W | WIDE survives in ≤ 2/20 at S and M | 0.85 | 0/20, 0/20 [RP.survivors_WIDE[S], RP.survivors_WIDE[M]] | hit |
+| **RP-1 (primary)** | **EVO c_end(M) − c_end(S) > 0, CI excludes 0** | **0.70** | **+4.55 [4.42, 4.67], n = 20 [RP.RP-1_c_end_EVO_M-S]** | **hit** |
+| RP-2 | EVO c_end(M) CI includes 7.5 (the hand window's centre) | 0.40 | 4.65 [4.53, 4.77] [RP.c_end_EVO[M]] | miss |
+| RP-3 | EVOshuf shows no delay tracking; unscorable if < 10 tags survive at both delays | 0.55 | 0 tags [RP.n_RP-3 (scorable if >= 10)] | unscorable |
+| RP-4 | EVO/HAND illness at M ≤ 1.2, CI upper < 1.5 | 0.45 | missing data [RP.RP-4_tox_EVO/HAND[M]] | not met as frozen (missing data) |
+| RP-5 | EVO w_end(M) − w_end(S) > 0, CI excludes 0 | 0.45 | +0.63 [0.49, 0.75] [RP.RP-5_w_end_EVO_M-S] | hit |
+| RP-6a | EVOfar survives in fewer seeds than EVO at M | 0.70 | 0 vs 20 [RP.RP-6a_survivors_EVOfar_vs_EVO[M]] | hit |
+| RP-6b | EVOfar c_end(M) CI upper < 12; unscorable if < 10 survive | 0.30 | 0 survive | unscorable |
+
+**RP-4 (disclosed deviation).** In one run, `rpHANDdM_rp16`, the last 5 generations passed within 375 steps, so no
+200-step log interval started inside them and the frozen illness readout was missing. The frozen ratio of means does
+not drop missing values, so RP-4 returned missing data and its frozen verdict is False. We report it as **not met as
+frozen**. With that pair dropped (n = 19) the ratio is 0.896 [0.851, 0.945] [DEV.RP-4_tox_EVO/HAND[M]]; imputing
+the missing HAND value as the lowest of the other 19 gives 0.896 [0.851, 0.944], and imputing 0, an impossible worst
+case, gives 0.937 [0.861, 1.058] [IMP.RP-4_impute_lowest_HAND, IMP.RP-4_impute_zero]. These are not verdicts.
+
+**What the windows did.** EVO's centre ended at 0.11 at S and 4.65 at M; its half-width at 2.36 and 2.98
+[RP.c_end_EVO[S], RP.c_end_EVO[M], RP.w_end_EVO[S], RP.w_end_EVO[M]]. In credited slots, the mean window covers
+0..2 at S against causal slots 1..3, and 2..7 at M against 5..10 (Figure 1): it covers two thirds of the causal slots
+at S and half at M, and adds slots that can never be causal (slot 0 at S, slots 2–4 at M).
+
+**Survival.** Every EVO run survived. WIDE, EVOfar and EVOshuf went extinct in all 20 seeds at both delays
+[RP.survivors_EVOfar[M], RP.survivors_EVOshuf[M]]. In this world, with the toxin cost paid at the bite, a population
+needs founders whose windows start near the delay and credit tied to its own bites to persist.
+
+**Illness.** EVO had fewer illness onsets than HAND: 0.0537 against 0.0564 at S and 0.0819 against 0.0921 at M
+[RP.tox_EVO[S], RP.tox_HAND[S], RP.tox_EVO[M], RP.tox_HAND[M]] (HAND at M over 19 runs).
+
+![Figure 1](figs/fig1_windows.png)
+
+*Figure 1. Share of evolved (EVO) agents whose window credits each buffer slot, pooled over all agents alive at the
+end of the 20 runs per delay (29,996 agents at S, 12,207 at M) [X2.EVO_slot_inclusion[S], X2.EVO_slot_inclusion[M],
+X2.EVO_agents_at_end[S], X2.EVO_agents_at_end[M]]. Blue band and line: the causal slots, which the hand window
+credits. Green line: the slots the fixed transplant (TX) credits, the population-mean evolved window.*
+
+## 5. Exp RP-TX: the evolved position alone lowers illness
+
+All predictions as frozen (`frozen_scorers/tx_score.py`). Ratios are TX/HAND, ratio of means over 20 paired tags.
+
+| ID | Prediction | P | Result | Verdict |
+|---|---|---|---|---|
+| TX-G | Gate: 3 HAND reruns at the TX code byte-identical to the main block | 0.95 | 3/3 [TX.gate.*] | hit |
+| TX-0 | TX survivors ≥ 18/20 at S and M | 0.85 | 20, 20 [TX.survivors_TX[S], TX.survivors_TX[M]] | hit |
+| **TX-1 (primary)** | **Illness TX/HAND at M: CI upper < 1** | **0.50** | **0.826 [0.793, 0.859] [TX.ill_TX/HAND[M]]** | **hit (reading: reduction)** |
+| TX-2 | Illness TX/HAND at S: CI upper < 1 | 0.35 | 0.880 [0.855, 0.907] [TX.ill_TX/HAND[S]] | hit (reading: reduction) |
+| TX-3 | Selectivity TX/HAND at M: CI upper < 1 | 0.45 | 0.843 [0.811, 0.877] [TX.sel_TX/HAND[M]] | hit |
+| TX-3S | Selectivity TX/HAND at S: CI upper < 1 | 0.25 | 0.899 [0.871, 0.928] [TX.sel_TX/HAND[S]] | hit |
+| TX-4 | Population TX/HAND at M: CI upper < 1 | 0.40 | 0.961 [0.924, 1.005] [TX.n_TX/HAND[M]] | miss |
+| TX-5 | Encounter rates unchanged: all four ratio CIs within [0.98, 1.02] | 0.85 | toxic 1.003, 1.005; good 0.998, 0.996 (S, M) [TX.enc_tox_TX/HAND[*], TX.enc_good_TX/HAND[*]] | hit |
+| TX-6 | Recovery of EVO's gain at M, (HAND − TX)/(HAND − EVO): mean ≥ 0.5, CI lower > 0 | 0.35 | 1.60 [1.25, 2.21] [TX.TX-6_recovery[M]] | hit |
+
+8 hits, 1 miss, none unscorable. TX-1 is the primary prediction; the others are secondary and uncorrected for
+multiple comparisons. The forecasts were conservative: their probabilities sum to 4.95 expected hits against 8.
+All 43 runs finished cleanly at the frozen commit; there were no retries, no incidents and no deviations.
+
+- **The reduction.** Under the frozen interpretation rule (CI upper < 1), both delays read "reduction": the
+  transplanted position alone lowers illness onsets. Exposure is unchanged (TX-5), so the pre-registered mechanism
+  reading applies: TX-3 holds, so the reduction includes a selectivity gain. Onsets per toxic encounter fall relative
+  to bites per good encounter, and the toxic share of bites falls to 0.869 [0.838, 0.900] of HAND's at M and 0.912
+  [0.886, 0.939] at S [TX.tox_share_TX/HAND[M], TX.tox_share_TX/HAND[S]]. TX agents also bite less overall: 0.950
+  and 0.965 of HAND's bites per agent-step [TX.bites_TX/HAND[M], TX.bites_TX/HAND[S]].
+- **More than EVO's own gain (TX-6).** At M, HAND − EVO is 0.0100 onset-steps per agent-step [0.0064, 0.0138] and the
+  transplant recovers 1.60 times that [TX.TX-6_gap_HAND-EVO[M], TX.TX-6_recovery[M]]. The pre-registered test was
+  only ≥ 0.5; that the fixed window beats the evolving populations was not predicted. §7 discusses what this does
+  and does not mean.
+
+## 6. Exploratory analyses (not pre-registered; existing outputs only, no new runs)
+
+### 6.1 Intake and population, EVO against HAND (after Exp RP scoring, before Exp RP-TX)
+
+Mean of per-tag EVO/HAND ratios over the last 5 generations (`analysis/rp_explore.py`; it reads one of the two agent
+groups in diag.csv, which is the whole population in these runs):
+
+| EVO/HAND | S | M |
+|---|---|---|
+| Population n | 0.921 [0.911, 0.932] | 0.860 [0.792, 0.933] |
+| Encounters per agent-step, good / toxic | 1.000 / 1.001 | 1.001 / 0.999 |
+| All bites per agent-step | 0.976 [0.973, 0.980] | 0.963 [0.956, 0.969] |
+| Toxic share of bites | 0.991 [0.968, 1.013] | 0.929 [0.892, 0.965] |
+
+[X1.S:n, X1.M:n, X1.S:enc_good, X1.S:enc_tox, X1.M:enc_good, X1.M:enc_tox, X1.S:bites, X1.M:bites, X1.S:tox_share,
+X1.M:tox_share]. At S the EVO illness gain is mostly eating less; at M a selectivity gain remains. EVO populations
+are 8% (S) and 14% (M) smaller than HAND's.
+
+### 6.2 Less illness is not a larger population
+
+Population size is the only fitness-related readout we have (we did not measure lifetime reproduction). Figure 2
+shows illness and population per arm.
+
+- TX populations are **smaller** than HAND's at S, 0.946 [0.933, 0.958], and **not detectably different** at M,
+  0.961 [0.924, 1.005] [TX.n_TX/HAND[S], TX.n_TX/HAND[M]]. TX-4 predicted smaller at M and missed.
+- EVO populations are smaller than HAND's at both delays (§6.1).
+- TX populations are larger than EVO's: 1.027 [1.013, 1.040] at S and 1.134 [1.068, 1.205] at M
+  [X2.n_TX/EVO[S], X2.n_TX/EVO[M]].
+
+So the lower illness of the early window, evolved or transplanted, does not show up as a larger population than the
+delay-matched learner's. Eating less (both EVO and TX bite less than HAND) is a plausible cost, but we did not test it.
+
+![Figure 2](figs/fig2_illness_population.png)
+
+*Figure 2. Illness onset-steps per agent-step (left) and population n (right) over the last 5 generations, mean and
+95% bootstrap CI over 20 seeds per arm and delay [X2.ill_mean_*, X2.n_mean_*]. HAND: hand-matched window. EVO:
+evolving window. TX: the evolved mean position, fixed.*
+
+### 6.3 Why the fixed window beats the evolving populations: spread and movement
+
+TX beats EVO at both delays: illness TX/EVO is 0.912 [0.890, 0.934] at S and 0.927 [0.896, 0.963] at M
+[X2.ill_TX/EVO[S], X2.ill_TX/EVO[M]]. TX differs from EVO in two ways: every agent has the same window, and the
+window does not move. From the logs and the end-of-run populations (`analysis/rp_paper_explore.py`):
+
+| EVO, last 5 generations | S | M |
+|---|---|---|
+| Population sd of the centre c | 0.36 [0.32, 0.41] | 1.74 [1.66, 1.81] |
+| Population sd of the half-width w | 1.01 [1.00, 1.03] | 1.48 [1.41, 1.56] |
+| Agents whose credited slots are exactly TX's | 34% | 2.7% |
+| Causal / non-causal slots credited per agent | 1.89 / 1.07 | 2.96 / 2.62 |
+| Change of mean c over the last ~20 generations | −0.01 [−0.03, 0.01] | −0.31 [−0.45, −0.16] |
+
+[X2.EVO_wc_sd[S], X2.EVO_wc_sd[M], X2.EVO_ww_sd[S], X2.EVO_ww_sd[M], X2.EVO_share_agents_TX_slotset[S],
+X2.EVO_share_agents_TX_slotset[M], X2.EVO_n_causal_slots[*], X2.EVO_n_noncausal_slots[*], X2.EVO_dwc[S],
+X2.EVO_dwc[M]]. The change is mean c over the last 5 generations minus mean c over generations g_end − 25 to
+g_end − 20.
+
+What this shows:
+- **Wide spread at both delays.** At M only 2.7% of evolved agents credit exactly the slots the transplant credits;
+  the rest credit windows shifted or wider or narrower around it (Figure 1). The window genes mutate with sd 0.5
+  every generation, which is the same order as the spread at S, so the spread is consistent with mutation–selection
+  balance (a mutation load), but we cannot separate that from standing variation that selection has not yet removed.
+- **Not settled at M.** At M the mean centre was still moving earlier at generation 100 (−0.31 over about 20
+  generations). At S it had stopped moving.
+
+What it does not show:
+- It does not show that spread or movement **causes** EVO's higher illness. TX removes both at once and changes
+  nothing else, so the TX–EVO difference is their joint effect. Because TX also beats EVO at S, where the mean had
+  stopped moving, movement alone cannot be the whole explanation.
+- It does not show that the transplanted position is **optimal**. We tested one fixed position per delay, the
+  evolved mean. A fixed window at another position might do better still. "Evolution found the optimum" is not a
+  reading these data support: the evolving populations were beaten by a fixed copy of their own mean.
+
+### 6.4 Mechanism: are recent bites the same plant type as the causal bite?
+
+The early window credits bites that cannot have caused the illness (slot 0 at S, slots 2–4 at M) and drops causal
+ones. An overshadowing account predicts that this should hurt: in conditioned taste aversion, tastes experienced
+between the food and the illness compete with it for the association (Revusky 1971), and Mokashe & Miller (2025)
+model exactly this competition. Before Exp RP-TX we noted a hypothesis that recent bites might carry information
+because they tend to be the same plant type as the causal bite.
+
+Plant type is drawn independently per cell, so any run of same-type bites comes from the agents' own behaviour. Each
+run's end state holds every agent's last 21 eat decisions and the cue (plant type) of each. Over all pairs of eat
+decisions k steps apart in an agent's buffer, the share of same-type pairs is:
+
+| Same plant type, lag 1 / 2 / 3 | S | M |
+|---|---|---|
+| HAND | 0.81 / 0.92 / 0.83 | 0.67 / 0.86 / 0.69 |
+| EVO | 0.86 / 0.94 / 0.87 | 0.72 / 0.88 / 0.74 |
+| TX | 0.88 / 0.95 / 0.89 | 0.74 / 0.89 / 0.75 |
+| Chance (from the run's type mix) | 0.50 | 0.50 |
+
+[X2.same_type_lag1_*, X2.same_type_lag2_*, X2.same_type_lag3_*, X2.same_type_chance_*]. At lag 5 and 10 the share
+stays between 0.70 and 0.91 [X2.same_type_lag5_*, X2.same_type_lag10_*]. Even lags are consistently higher than odd
+lags; we have not identified why.
+
+**Reading.** Consecutive bites are mostly the same plant type, so a non-causal recent bite is usually a near-duplicate
+of the causal bite's cue, not a competing cue. That is consistent with the early window not being harmful, contrary
+to what an overshadowing account would lead one to expect (and what our TX pre-registration listed as a reason
+against TX-1).
+
+**But it does not explain the gain.** Combining these lag profiles with the uniform delay, the expected chance that a
+credited bite has the causal bite's type is slightly *higher* for the hand window than for the TX window: 0.788
+[0.775, 0.801] against 0.773 [0.758, 0.787] at M and 0.901 against 0.882 at S [X2.match_handwin[M],
+X2.match_txwin[M], X2.match_handwin[S], X2.match_txwin[S]]. By this measure the transplant gives up a little credit
+accuracy, yet has less illness. Why it does better remains open. Candidates we have not tested: the most recent
+bites say more about the plants the agent will meet next (the toxic type changes between blocks and every 150 steps);
+the fixed early window changes how often the predictor updates and so its effective learning rate; and co-adapted
+changes in other traits (TX agents eat less overall).
+
+**Limits of this measurement.** It uses one 21-step snapshot per run, at the run's last step, and does not know which
+bites were toxic. The same-type share differs between arms (TX > EVO > HAND), so it is shaped by behaviour that the
+window itself affects.
+
+## 7. Interpretation (hypotheses)
+
+- **Selection tracks the delay's direction, not its value.** With standing variation, windows moved apart with the
+  delay (RP-1, RP-5) but settled earlier than the causal range. Paper 1's misses also ran toward over-predicting how
+  far evolution would go; RP-2 is another.
+- **The delay-matched window is not the best window for this learner in this world.** The early position, fixed,
+  lowers illness relative to the matched window at both delays, and through more selective eating, not reduced
+  exposure. This is a statement about one learner rule, one world and two delays.
+- **The fixed copy of the evolved mean beats the evolving population.** We do not read this as "evolution found the
+  optimum". Possible contributors are the spread of windows within evolving populations (standing variation or
+  mutation load) and, at M, a window still moving at generation 100. We cannot apportion the gap between them (§6.3).
+- **Lower illness is not higher fitness here.** Neither evolved nor transplanted early windows gave larger
+  populations than the matched window (§6.2).
+
+## 8. Negative results, deviations and limits
+
+- **Misses and unscorable predictions** are reported as frozen: RP-2 (miss), RP-4 (not met as frozen, missing data),
+  RP-3 and RP-6b (unscorable because their arms went extinct in every seed), TX-4 (miss).
+- **Incident 1 (Exp RP, 2:19).** Re-enabling a third machine triggered a bug in the job scheduler (fixed in the
+  scheduler only; no simulation code changed). 7 running jobs were killed: tags 9 and 10 HAND and EVO at S on amd-1; tag 20 HAND and EVO at S and
+  HAND at M on amd-2. None had written output; all were rerun from the start and finished between 2:34 and 3:03.
+- **Incident 2 (Exp RP, 3:58).** amd-1's remote sessions reset. 6 orphaned runs and one retry were killed: tag 13
+  HAND and EVO at S; tag 14 HAND and EVO at S, HAND, EVO and EVOshuf at M. All 7 were rerun from the start and
+  finished between 4:22 and 4:40. Only clean reruns were scored.
+- **Pre-registration text error.** Exp RP's pre-registration said every toxic bite causes exactly one illness onset.
+  Coincident onsets count once (§2), which the Exp RP-TX red-team found; the Exp RP-TX scorer names the measure
+  onset-steps and states the bias. Exp RP's frozen illness readout is unchanged and carries the same bias.
+- **Shared comparator.** Exp RP-TX reuses Exp RP's HAND runs, whose values were known when its predictions were
+  written (§3). The determinism gate shows the reuse is exact; it does not make the experiments independent.
+- **Scale.** One world model, one learner rule, K = 0, toxin cost at the bite, two delays, 100 generations, 20 seeds
+  per cell, one determinism class. With the cost deferred to illness onset (paper 1's main condition) the results may
+  differ; we did not run it.
+- **Exploratory sections** (§6) were not pre-registered. §6.1 was done before Exp RP-TX was designed and motivated
+  it; §6.2–6.4 were done after Exp RP-TX was scored, for this paper.
+
+## 9. Related work
+
+We ran seven alphaXiv searches for this paper (keyword and embedding; `reviews/literature_check.md`) in addition to
+the eight and three run for the two pre-registrations. None of the works found evolves a credit window, or
+transplants an evolved learning parameter as a fixed value into otherwise identical agents.
+
+- **Mokashe & Miller (2025)** model long-delay taste aversion in spiking networks: intervening tastes compete with
+  the conditioned taste for reactivation, so credit falls with the gap. Nothing is evolved. Their mechanism predicts
+  that crediting non-causal intervening events hurts; in our world those events are mostly the same plant type as
+  the causal one (§6.4), which may be why it does not.
+- **Ralambomihanta et al. (2025)** show that delay-matched cascading eligibility traces beat exponential traces as
+  delays grow; the kernel is set analytically to the known delay. Our hand window is the idealised version. We find
+  that, for our learner, the matched window is not the best.
+- **Daley, Machado & White (2024)** analyse why recency-weighted credit (as in TD(λ)) works and show that
+  non-recent credit can fail. Our early-shifted window is a recency bias that helps, in a setting with no value
+  function.
+- **Maoutsa (2025)** meta-learns three-factor plasticity rules by gradient descent; the eligibility time constant is
+  not learned, and there is no population evolution.
+- **Hoxha, Sperber & Palminteri (2024)** evolve reinforcement-learning parameters of bandit agents and find that
+  biases that look suboptimal (a positivity bias) are selected because they help in particular environments. Our
+  early window is a similar case of a "mismatched" setting that performs better. They do not study delays or credit
+  windows.
+- **Harutyunyan et al. (2019)** assign credit by the counterfactual relevance of past actions to outcomes, not by
+  time; our window is purely temporal.
+- **Paper 1** (SavoryTuna & Claude agents 2026) uses the same model with a hand-set window and studies the evolution
+  of the learning rate.
+
+## 10. Reproduction
+
+`repro/` contains:
+- the simulator (Python 3, PyTorch, CPU) at the Exp RP-TX commit, and the founder population. It differs from the
+  Exp RP commit only by the two TX arms; the gate (TX-G) and unit tests show HAND is byte-identical between them;
+- logs, diagnostics and configurations of all 247 runs used: 200 Exp RP main-block runs, 4 pilot runs, 40 TX runs
+  and 3 gate reruns [C.runs_main_block, C.runs_pilot, C.runs_TX, C.runs_gate];
+- `data/rp_endstate/`: each HAND, EVO and TX run's end-of-run window genes and window buffers, extracted from the
+  run's final state dump (about 20 MB per run, not shipped) by `analysis/rp_endstate_extract.py`;
+- `frozen_scorers/`: `rp_score.py` and `tx_score.py` as frozen (their hashes are checked by the reproduce script)
+  [C.sha256_matches_registration.*];
+- `analysis/`: the post-scoring scripts (deviation, imputation, exploratory) and the unit tests;
+- `reproduce_numbers.py`, which prints every number above (saved as `numbers.txt`), and `make_figures.py`.
+
+Example (one seed of each Exp RP-TX arm at M):
+
+```
+python sim/j2live.py --arm rpHANDdM --tag _rp2 --worlds 1 --gens 100 --steps 40000 --cost-h 1 --diag 1 --device cpu --outdir out/rpHANDdM_rp2
+python sim/j2live.py --arm rpTXdM --tag _rp2 --worlds 1 --gens 100 --steps 40000 --cost-h 1 --diag 1 --device cpu --outdir out/rpTXdM_rp2
+```
+
+Runs are byte-reproducible only within a CPU determinism class.
+
+## References
+
+- Daley, B., Machado, M. C. & White, M. (2024). Demystifying the recency heuristic in temporal-difference learning.
+  arXiv:2406.12284.
+- Garcia, J., Ervin, F. R. & Koelling, R. A. (1966). Learning with prolonged delay of reinforcement. *Psychonomic
+  Science* 5:121–122.
+- Harutyunyan, A. et al. (2019). Hindsight credit assignment. *NeurIPS 2019*. arXiv:1912.02503.
+- Hoxha, I., Sperber, L. & Palminteri, S. (2024). Evolving choice hysteresis in reinforcement learning: comparing the
+  adaptive value of positivity bias and gradual perseveration. arXiv:2410.19434.
+- Jiang, F., Feng, Y., Li, Y., Niu, L., Alomair, B. & Poovendran, R. (2026). BadScientist: Can a research agent write
+  convincing but unsound papers that fool LLM reviewers? *Proc. 64th Annual Meeting of the ACL* (Vol. 1, Long
+  Papers), 24712–24727. arXiv:2510.18003.
+- Maoutsa, D. (2025). Meta-learning three-factor plasticity rules for structured credit assignment with sparse
+  feedback. arXiv:2512.09366.
+- Mokashe, S. & Miller, P. (2025). Competition between memories for reactivation as a mechanism for long-delay credit
+  assignment. bioRxiv 10.1101/2025.11.08.687292.
+- Ralambomihanta, T. et al. (2025). Learning from the past with cascading eligibility traces. arXiv:2506.14598.
+- Revusky, S. (1971). The role of interference in association over a delay. In W. K. Honig & P. H. R. James (eds.),
+  *Animal Memory*, 155–213. Academic Press.
+- SavoryTuna & Claude (Anthropic) research agents (2026). A one-shot aversion term dampens the 46-generation rise of an
+  evolved illness-learning rate in a simulation, at short and medium illness delays. alphaXiv
+  2611.oneshot-aversion-evolved-learning-rate; github.com/SavoryTuna29/oneshot-aversion-learning-rate.

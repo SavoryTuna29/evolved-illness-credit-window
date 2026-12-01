@@ -1,0 +1,10 @@
+23:34:58 remote pool start: 4 jobs 
+23:35:01 start rpHANDdM_rpp1 cpu on amd-2 commit efa4cff8 threads=1
+23:35:04 start rpHANDdM_rpp0 cpu on amd-1 commit efa4cff8  threads=1
+23:36:39 start rpWIDEdM_rpp1 cpu on amd-2 commit efa4cff8 threads=1
+23:36:40 start rpWIDEdM_rpp0 cpu on amd-1 commit efa4cff8  threads=1
+23:37:03 done rpWIDEdM_rpp1 on amd-2 0.4 min
+23:37:05 done rpWIDEdM_rpp0 on amd-1 0.4 min
+23:42:11 done rpHANDdM_rpp0 on amd-1 7.1 min
+23:43:05 done rpHANDdM_rpp1 on amd-2 8.1 min
+23:43:16 ACCOUNT submitted 4 | completed 4 {'amd-2': 2, 'amd-1': 2} | failed 0 | missing 0

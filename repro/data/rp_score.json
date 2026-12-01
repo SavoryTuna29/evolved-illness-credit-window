@@ -1,0 +1,190 @@
+{
+ "survivors_HAND[S]": "20/20",
+ "tox_HAND[S]": [
+  0.0564,
+  0.0547,
+  0.0581
+ ],
+ "survivors_WIDE[S]": "0/20",
+ "tox_WIDE[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "c_end_WIDE[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "w_end_WIDE[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "survivors_EVO[S]": "20/20",
+ "tox_EVO[S]": [
+  0.0537,
+  0.0528,
+  0.0546
+ ],
+ "c_end_EVO[S]": [
+  0.1072,
+  0.0836,
+  0.1318
+ ],
+ "w_end_EVO[S]": [
+  2.3559,
+  2.3254,
+  2.3888
+ ],
+ "survivors_EVOfar[S]": "0/20",
+ "tox_EVOfar[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "c_end_EVOfar[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "w_end_EVOfar[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "survivors_EVOshuf[S]": "0/20",
+ "tox_EVOshuf[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "c_end_EVOshuf[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "w_end_EVOshuf[S]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "survivors_HAND[M]": "20/20",
+ "tox_HAND[M]": [
+  0.0921,
+  0.089,
+  0.0949
+ ],
+ "survivors_WIDE[M]": "0/20",
+ "tox_WIDE[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "c_end_WIDE[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "w_end_WIDE[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "survivors_EVO[M]": "20/20",
+ "tox_EVO[M]": [
+  0.0819,
+  0.0787,
+  0.0853
+ ],
+ "c_end_EVO[M]": [
+  4.6537,
+  4.5307,
+  4.7735
+ ],
+ "w_end_EVO[M]": [
+  2.9811,
+  2.8585,
+  3.099
+ ],
+ "survivors_EVOfar[M]": "0/20",
+ "tox_EVOfar[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "c_end_EVOfar[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "w_end_EVOfar[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "survivors_EVOshuf[M]": "0/20",
+ "tox_EVOshuf[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "c_end_EVOshuf[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "w_end_EVOshuf[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "RP-1_c_end_EVO_M-S": [
+  4.5465,
+  4.4224,
+  4.6704
+ ],
+ "n_RP-1": 20,
+ "RP-2_c_end_EVO[M]_CI_includes_7.5": false,
+ "n_RP-3 (scorable if >= 10)": 0,
+ "RP-3_c_end_EVOshuf_M-S": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "RP-3_abs_mean_EVO_vs_EVOshuf": [
+  4.5465,
+  NaN
+ ],
+ "RP-4_tox_EVO/HAND[M]": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "n_RP-4": 20,
+ "RP-5_w_end_EVO_M-S": [
+  0.6252,
+  0.4919,
+  0.7502
+ ],
+ "RP-6a_survivors_EVOfar_vs_EVO[M]": [
+  0,
+  20
+ ],
+ "RP-6b_c_end_EVOfar[M] (scorable if >= 10 survivors)": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "verdicts": {
+  "RP-0": true,
+  "RP-W": true,
+  "RP-1": true,
+  "RP-2": false,
+  "RP-3": "unscorable",
+  "RP-4": false,
+  "RP-5": true,
+  "RP-6a": true,
+  "RP-6b": "unscorable"
+ }
+}

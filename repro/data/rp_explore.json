@@ -1,0 +1,215 @@
+{
+ "S:n": {
+  "HAND": 1679.51833,
+  "EVO": 1547.03333,
+  "ratio_EVO_HAND": [
+   0.9213,
+   0.9106,
+   0.9318
+  ]
+ },
+ "S:enc_good": {
+  "HAND": 0.54053,
+  "EVO": 0.54029,
+  "ratio_EVO_HAND": [
+   0.9996,
+   0.9968,
+   1.0023
+  ]
+ },
+ "S:enc_tox": {
+  "HAND": 0.45947,
+  "EVO": 0.45971,
+  "ratio_EVO_HAND": [
+   1.0005,
+   0.9973,
+   1.0039
+  ]
+ },
+ "S:bite_good": {
+  "HAND": 0.51777,
+  "EVO": 0.50614,
+  "ratio_EVO_HAND": [
+   0.9776,
+   0.9737,
+   0.9813
+  ]
+ },
+ "S:bite_tox": {
+  "HAND": 0.05577,
+  "EVO": 0.05384,
+  "ratio_EVO_HAND": [
+   0.9674,
+   0.9445,
+   0.9892
+  ]
+ },
+ "S:bites": {
+  "HAND": 0.57353,
+  "EVO": 0.55998,
+  "ratio_EVO_HAND": [
+   0.9764,
+   0.9733,
+   0.9796
+  ]
+ },
+ "S:p_bite_good": {
+  "HAND": 0.95789,
+  "EVO": 0.93677,
+  "ratio_EVO_HAND": [
+   0.978,
+   0.9762,
+   0.9797
+  ]
+ },
+ "S:p_bite_tox": {
+  "HAND": 0.12138,
+  "EVO": 0.11711,
+  "ratio_EVO_HAND": [
+   0.9669,
+   0.9444,
+   0.9883
+  ]
+ },
+ "S:tox_share": {
+  "HAND": 0.09723,
+  "EVO": 0.09615,
+  "ratio_EVO_HAND": [
+   0.9908,
+   0.9676,
+   1.013
+  ]
+ },
+ "S:min_rows": 3,
+ "M:n": {
+  "HAND": 762.34083,
+  "EVO": 646.00833,
+  "ratio_EVO_HAND": [
+   0.8597,
+   0.7919,
+   0.9329
+  ]
+ },
+ "M:enc_good": {
+  "HAND": 0.56478,
+  "EVO": 0.56518,
+  "ratio_EVO_HAND": [
+   1.0008,
+   0.9957,
+   1.0058
+  ]
+ },
+ "M:enc_tox": {
+  "HAND": 0.43522,
+  "EVO": 0.43482,
+  "ratio_EVO_HAND": [
+   0.9992,
+   0.9927,
+   1.0059
+  ]
+ },
+ "M:bite_good": {
+  "HAND": 0.53385,
+  "EVO": 0.5204,
+  "ratio_EVO_HAND": [
+   0.975,
+   0.9676,
+   0.9822
+  ]
+ },
+ "M:bite_tox": {
+  "HAND": 0.09178,
+  "EVO": 0.08175,
+  "ratio_EVO_HAND": [
+   0.8941,
+   0.8561,
+   0.932
+  ]
+ },
+ "M:bites": {
+  "HAND": 0.62563,
+  "EVO": 0.60215,
+  "ratio_EVO_HAND": [
+   0.9626,
+   0.9563,
+   0.9688
+  ]
+ },
+ "M:p_bite_good": {
+  "HAND": 0.9452,
+  "EVO": 0.92076,
+  "ratio_EVO_HAND": [
+   0.9742,
+   0.9704,
+   0.9779
+  ]
+ },
+ "M:p_bite_tox": {
+  "HAND": 0.21083,
+  "EVO": 0.18802,
+  "ratio_EVO_HAND": [
+   0.8948,
+   0.8579,
+   0.932
+  ]
+ },
+ "M:tox_share": {
+  "HAND": 0.14669,
+  "EVO": 0.13572,
+  "ratio_EVO_HAND": [
+   0.9285,
+   0.8915,
+   0.9654
+  ]
+ },
+ "M:min_rows": 1,
+ "S:window_slots": {
+  "evolved": [
+   0,
+   1,
+   2
+  ],
+  "causal": [
+   1,
+   2,
+   3
+  ],
+  "causal_covered": [
+   1,
+   2
+  ],
+  "noncausal_covered": [
+   0
+  ],
+  "share_of_onsets_creditable": 0.667
+ },
+ "M:window_slots": {
+  "evolved": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "causal": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "causal_covered": [
+   5,
+   6,
+   7
+  ],
+  "noncausal_covered": [
+   2,
+   3,
+   4
+  ],
+  "share_of_onsets_creditable": 0.5
+ }
+}

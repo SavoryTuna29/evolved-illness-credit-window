@@ -1,0 +1,170 @@
+{
+ "gate": {
+  "rpHANDdM_rp2_txrepro": true,
+  "rpHANDdM_rp15_txrepro": true,
+  "rpHANDdS_rp2_txrepro": true
+ },
+ "survivors_TX[S]": 20,
+ "survivors_HAND[S]": 20,
+ "pairs[S]": [
+  "_rp2",
+  "_rp3",
+  "_rp4",
+  "_rp5",
+  "_rp6",
+  "_rp7",
+  "_rp8",
+  "_rp9",
+  "_rp10",
+  "_rp11",
+  "_rp12",
+  "_rp13",
+  "_rp14",
+  "_rp15",
+  "_rp16",
+  "_rp17",
+  "_rp18",
+  "_rp19",
+  "_rp20",
+  "_rp21"
+ ],
+ "ill_TX/HAND[S]": [
+  0.8804,
+  0.8551,
+  0.9069
+ ],
+ "n_pairs_ill[S]": 20,
+ "sel_TX/HAND[S]": [
+  0.8988,
+  0.8713,
+  0.9282
+ ],
+ "n_pairs_sel[S]": 20,
+ "tox_share_TX/HAND[S]": [
+  0.912,
+  0.8863,
+  0.9388
+ ],
+ "n_pairs_tox_share[S]": 20,
+ "enc_tox_TX/HAND[S]": [
+  1.0028,
+  0.9989,
+  1.0065
+ ],
+ "n_pairs_enc_tox[S]": 20,
+ "enc_good_TX/HAND[S]": [
+  0.9977,
+  0.9945,
+  1.0009
+ ],
+ "n_pairs_enc_good[S]": 20,
+ "n_TX/HAND[S]": [
+  0.9456,
+  0.9334,
+  0.9581
+ ],
+ "n_pairs_n[S]": 20,
+ "bites_TX/HAND[S]": [
+  0.9654,
+  0.9624,
+  0.9687
+ ],
+ "n_pairs_bites[S]": 20,
+ "ill_TX[S]": 0.0491,
+ "ill_HAND[S]": 0.05577,
+ "survivors_TX[M]": 20,
+ "survivors_HAND[M]": 20,
+ "pairs[M]": [
+  "_rp2",
+  "_rp3",
+  "_rp4",
+  "_rp5",
+  "_rp6",
+  "_rp7",
+  "_rp8",
+  "_rp9",
+  "_rp10",
+  "_rp11",
+  "_rp12",
+  "_rp13",
+  "_rp14",
+  "_rp15",
+  "_rp16",
+  "_rp17",
+  "_rp18",
+  "_rp19",
+  "_rp20",
+  "_rp21"
+ ],
+ "ill_TX/HAND[M]": [
+  0.8256,
+  0.7929,
+  0.8588
+ ],
+ "n_pairs_ill[M]": 20,
+ "sel_TX/HAND[M]": [
+  0.8434,
+  0.8106,
+  0.8768
+ ],
+ "n_pairs_sel[M]": 20,
+ "tox_share_TX/HAND[M]": [
+  0.8689,
+  0.8381,
+  0.9
+ ],
+ "n_pairs_tox_share[M]": 20,
+ "enc_tox_TX/HAND[M]": [
+  1.0046,
+  0.9993,
+  1.0102
+ ],
+ "n_pairs_enc_tox[M]": 20,
+ "enc_good_TX/HAND[M]": [
+  0.9964,
+  0.9922,
+  1.0006
+ ],
+ "n_pairs_enc_good[M]": 20,
+ "n_TX/HAND[M]": [
+  0.961,
+  0.9235,
+  1.0047
+ ],
+ "n_pairs_n[M]": 20,
+ "bites_TX/HAND[M]": [
+  0.9498,
+  0.944,
+  0.9558
+ ],
+ "n_pairs_bites[M]": 20,
+ "ill_TX[M]": 0.07577,
+ "ill_HAND[M]": 0.09178,
+ "TX-6_recovery[M]": [
+  1.5954,
+  1.2508,
+  2.207
+ ],
+ "TX-6_note": "",
+ "TX-6_gap_HAND-EVO[M]": [
+  0.01004,
+  0.00642,
+  0.01378
+ ],
+ "n_TX-6": 20,
+ "readings": {
+  "TX-1": "reduction",
+  "TX-2": "reduction"
+ },
+ "verdicts": {
+  "TX-G": true,
+  "TX-0": true,
+  "TX-1": true,
+  "TX-2": true,
+  "TX-3": true,
+  "TX-3S": true,
+  "TX-4": false,
+  "TX-5": true,
+  "TX-6": true
+ }
+}

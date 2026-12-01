@@ -1,0 +1,88 @@
+04:56:12 remote pool start: 43 jobs 
+04:56:16 start rpHANDdM_rp15_txrepro cpu on amd-2 commit c36b92cf threads=1
+04:56:19 start rpHANDdM_rp2_txrepro cpu on amd-1 commit c36b92cf  threads=1
+04:57:55 start rpTXdS_rp15 cpu on amd-2 commit c36b92cf threads=1
+04:57:56 start rpHANDdS_rp2_txrepro cpu on amd-1 commit c36b92cf  threads=1
+04:59:33 start rpTXdM_rp15 cpu on amd-2 commit c36b92cf threads=1
+04:59:34 start rpTXdS_rp2 cpu on amd-1 commit c36b92cf  threads=1
+05:01:10 start rpTXdM_rp2 cpu on amd-1 commit c36b92cf  threads=1
+05:02:48 start rpTXdS_rp3 cpu on amd-1 commit c36b92cf  threads=1
+05:04:23 start rpTXdM_rp3 cpu on amd-1 commit c36b92cf  threads=1
+05:05:50 done rpHANDdM_rp15_txrepro on amd-2 9.6 min
+05:05:53 start rpTXdS_rp16 cpu on amd-2 commit c36b92cf threads=1
+05:06:17 done rpHANDdM_rp2_txrepro on amd-1 10.0 min
+05:06:19 start rpTXdS_rp4 cpu on amd-1 commit c36b92cf  threads=1
+05:10:13 done rpTXdM_rp15 on amd-2 10.7 min
+05:10:15 start rpTXdM_rp16 cpu on amd-2 commit c36b92cf threads=1
+05:16:20 done rpTXdM_rp2 on amd-1 15.2 min
+05:16:22 start rpTXdM_rp4 cpu on amd-1 commit c36b92cf  threads=1
+05:18:42 done rpTXdM_rp16 on amd-2 8.4 min
+05:18:44 start rpTXdS_rp17 cpu on amd-2 commit c36b92cf threads=1
+05:21:27 done rpTXdM_rp3 on amd-1 17.1 min
+05:21:29 start rpTXdS_rp5 cpu on amd-1 commit c36b92cf  threads=1
+05:23:07 done rpTXdS_rp15 on amd-2 25.2 min
+05:23:09 start rpTXdM_rp17 cpu on amd-2 commit c36b92cf threads=1
+05:30:49 done rpTXdS_rp16 on amd-2 24.9 min
+05:30:52 start rpTXdS_rp18 cpu on amd-2 commit c36b92cf threads=1
+05:32:21 done rpHANDdS_rp2_txrepro on amd-1 34.4 min
+05:32:23 start rpTXdM_rp5 cpu on amd-1 commit c36b92cf  threads=1
+05:33:17 done rpTXdM_rp17 on amd-2 10.1 min
+05:33:21 start rpTXdM_rp18 cpu on amd-2 commit c36b92cf threads=1
+05:33:34 done rpTXdM_rp4 on amd-1 17.2 min
+05:33:57 start rpTXdS_rp6 cpu on amd-1 commit c36b92cf  threads=1
+05:36:39 done rpTXdS_rp2 on amd-1 37.1 min
+05:36:42 start rpTXdM_rp6 cpu on amd-1 commit c36b92cf  threads=1
+05:41:24 done rpTXdS_rp3 on amd-1 38.6 min
+05:41:26 start rpTXdS_rp7 cpu on amd-1 commit c36b92cf  threads=1
+05:42:43 done rpTXdM_rp18 on amd-2 9.4 min
+05:42:46 start rpTXdS_rp19 cpu on amd-2 commit c36b92cf threads=1
+05:44:24 done rpTXdS_rp4 on amd-1 38.1 min
+05:44:27 start rpTXdM_rp7 cpu on amd-1 commit c36b92cf  threads=1
+05:45:01 done rpTXdS_rp17 on amd-2 26.3 min
+05:45:03 start rpTXdM_rp19 cpu on amd-2 commit c36b92cf threads=1
+05:49:21 done rpTXdM_rp5 on amd-1 17.0 min
+05:49:23 start rpTXdS_rp8 cpu on amd-1 commit c36b92cf  threads=1
+05:50:39 done rpTXdM_rp6 on amd-1 14.0 min
+05:51:03 start rpTXdM_rp8 cpu on amd-1 commit c36b92cf  threads=1
+05:53:22 done rpTXdM_rp19 on amd-2 8.3 min
+05:53:25 start rpTXdS_rp20 cpu on amd-2 commit c36b92cf threads=1
+05:56:27 done rpTXdS_rp18 on amd-2 25.6 min
+05:56:30 start rpTXdM_rp20 cpu on amd-2 commit c36b92cf threads=1
+05:57:48 done rpTXdS_rp5 on amd-1 36.3 min
+05:57:49 start rpTXdS_rp9 cpu on amd-1 commit c36b92cf  threads=1
+05:58:55 done rpTXdM_rp7 on amd-1 14.5 min
+05:59:29 start rpTXdM_rp9 cpu on amd-1 commit c36b92cf  threads=1
+06:06:02 done rpTXdM_rp8 on amd-1 15.0 min
+06:06:04 start rpTXdS_rp10 cpu on amd-1 commit c36b92cf  threads=1
+06:06:28 done rpTXdM_rp20 on amd-2 10.0 min
+06:06:31 start rpTXdS_rp21 cpu on amd-2 commit c36b92cf threads=1
+06:07:27 done rpTXdS_rp19 on amd-2 24.7 min
+06:08:12 start rpTXdM_rp21 cpu on amd-2 commit c36b92cf threads=1
+06:10:33 done rpTXdS_rp6 on amd-1 36.6 min
+06:10:34 start rpTXdM_rp10 cpu on amd-1 commit c36b92cf  threads=1
+06:15:13 done rpTXdM_rp9 on amd-1 15.7 min
+06:15:15 start rpTXdS_rp11 cpu on amd-1 commit c36b92cf  threads=1
+06:17:23 done rpTXdM_rp21 on amd-2 9.2 min
+06:17:39 done rpTXdS_rp20 on amd-2 24.2 min
+06:19:29 done rpTXdS_rp7 on amd-1 38.1 min
+06:19:31 start rpTXdM_rp11 cpu on amd-1 commit c36b92cf  threads=1
+06:23:16 done rpTXdS_rp8 on amd-1 33.9 min
+06:23:17 start rpTXdS_rp12 cpu on amd-1 commit c36b92cf  threads=1
+06:25:59 done rpTXdM_rp10 on amd-1 15.4 min
+06:26:00 start rpTXdM_rp12 cpu on amd-1 commit c36b92cf  threads=1
+06:28:51 done rpTXdS_rp21 on amd-2 22.3 min
+06:35:15 done rpTXdM_rp11 on amd-1 15.7 min
+06:35:17 start rpTXdS_rp13 cpu on amd-1 commit c36b92cf  threads=1
+06:35:31 done rpTXdS_rp9 on amd-1 37.7 min
+06:36:57 start rpTXdM_rp13 cpu on amd-1 commit c36b92cf  threads=1
+06:42:27 done rpTXdM_rp12 on amd-1 16.5 min
+06:42:29 start rpTXdS_rp14 cpu on amd-1 commit c36b92cf  threads=1
+06:43:57 done rpTXdS_rp10 on amd-1 37.9 min
+06:44:09 start rpTXdM_rp14 cpu on amd-1 commit c36b92cf  threads=1
+06:50:53 done rpTXdM_rp13 on amd-1 13.9 min
+06:54:27 done rpTXdS_rp11 on amd-1 39.2 min
+06:57:19 done rpTXdM_rp14 on amd-1 13.2 min
+06:58:15 done rpTXdS_rp12 on amd-1 35.0 min
+07:06:43 done rpTXdS_rp13 on amd-1 31.4 min
+07:10:36 done rpTXdS_rp14 on amd-1 28.1 min
+07:10:46 ACCOUNT submitted 43 | completed 43 {'amd-2': 15, 'amd-1': 28} | failed 0 | missing 0

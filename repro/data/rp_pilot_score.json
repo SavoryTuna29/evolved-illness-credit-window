@@ -1,0 +1,21 @@
+{
+ "_rpp0": {
+  "tox_HAND": 0.09036,
+  "tox_WIDE": 0.23274,
+  "ratio_HAND_over_WIDE": 0.388,
+  "n_end": [
+   563,
+   0
+  ]
+ },
+ "_rpp1": {
+  "tox_HAND": 0.09589,
+  "tox_WIDE": 0.25817,
+  "ratio_HAND_over_WIDE": 0.371,
+  "n_end": [
+   560,
+   0
+  ]
+ },
+ "premise_pass (HAND/WIDE <= 0.9 in both seeds)": true
+}
