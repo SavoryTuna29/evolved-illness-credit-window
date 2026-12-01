@@ -9,13 +9,12 @@
     clamps; the share of agents whose set is exactly the TX set (0..2 at S, 2..7 at M), the share crediting each slot,
     and the mean number of causal (inside the delay range) and non-causal slots credited.
 (2) Plant type of consecutive bites (point 3: the "recent bites are the same plant type" hypothesis)
-    From the end-of-run window buffer (rwq sign = plant type, rwm = eat decision), every pair of eat decisions k steps
-    apart in an agent's buffer: share of pairs with the same plant type, against the chance level p^2 + (1-p)^2 from the
-    run's own type mix. One snapshot per run (the last 21 steps), 20 runs per arm and delay.
-    Also the expected type match between a credited bite and the causal bite, for the hand window and the TX window at
-    each delay: delay d uniform over the delay range, credited slot j uniform over the window's slots that hold a bite;
-    match(j, d) = same-type share at lag |j - d| (1 at lag 0). This uses only bites with a stored eat decision; it does
-    not know which bites were toxic.
+    From the end-of-run window buffer (rwq sign = plant type, rwm = eat decision; 21 slots for EVO / TX, rw_hi + 1 =
+    4 (S) or 11 (M) for HAND), every pair of eat decisions k steps apart in an agent's buffer: the share of pairs with
+    the same plant type, against a permutation baseline (each agent's own bites in random order), and the same for
+    pairs whose reference bite is the agent's minority type (proxy for a toxic bite; agents with >= 2 minority bites).
+    See same_type(). One snapshot per run (its last steps), 20 runs per arm and delay; it does not know which bites
+    were toxic. Also the share of EVO agents whose raw centre gene c is <= 0 (on the lower clamp).
 (3) Per-arm means of illness (onset-steps per agent-step) and population n (tx_score.stats), and illness TX/EVO directly (tx_score.stats, same window and pair rules; ratio of means, paired bootstrap as
     tx_score.boot_ratio). TX-6 is the preregistered form of this comparison at M; this adds S and the plain ratio.
 Statistics: means over runs (tags) with a 95% percentile bootstrap over tags (10,000 resamples, numpy rng seed 0).
@@ -32,12 +31,13 @@ E = os.environ.get("RP_END") or os.path.join(HERE, "runs", "rp_endstate")
 T = [f"_rp{k}" for k in range(2, 22)]
 DELAY = {"S": (1, 3), "M": (5, 10)}
 TXWIN = {"S": (1.0, 1.0), "M": (4.5, 2.5)}
-HANDWIN = {"S": (1, 3), "M": (5, 10)}
 
 
 def boot(v, seed=0, nd=4):
     v = np.asarray(v, float)
     v = v[~np.isnan(v)]
+    if len(v) == 0:  # e.g. HAND at S has too few minority-type pairs in its 4-slot buffer
+        return [float("nan")] * 3
     m = v[np.random.default_rng(seed).integers(0, len(v), (10000, len(v)))].mean(1)
     return [round(float(v.mean()), nd), round(float(np.percentile(m, 2.5)), nd), round(float(np.percentile(m, 97.5)), nd)]
 
@@ -78,25 +78,35 @@ def slots(c, w):
 
 
 def same_type(run):
+    """Per run, for each lag k: (observed same-type share over bite pairs k apart, the share expected if each agent's
+    bites were randomly reordered (permutation baseline; keeps each agent's own type mix), and the same two numbers for
+    pairs whose reference bite is of the agent's minority type within its buffer (a proxy for a toxic bite: agents eat
+    mostly the currently nutritious type; the toxic share of bites is about 0.10-0.15 in these runs))."""
     _, _, q, m = endstate(run)
     s = np.sign(q)
-    p0 = (s[m > 0] > 0).mean()
-    ag = {}
-    for k in range(1, 21):
-        if k >= s.shape[1]:
-            ag[k] = float("nan")
-            continue
-        both = (m[:, :-k] > 0) & (m[:, k:] > 0)
+    b = m > 0
+    B = b.sum(1)
+    n0 = ((s > 0) & b).sum(1)
+    mino = np.where(n0 < B - n0, 1.0, np.where(n0 > B - n0, -1.0, 0.0))  # minority type sign; 0 = tie / none
+    n_min = np.minimum(n0, B - n0)
+    perm_same = np.where(B > 1, (n0 * (n0 - 1) + (B - n0) * (B - n0 - 1)) / np.maximum(B * (B - 1), 1), np.nan)
+    perm_min = np.where(B > 1, (n_min - 1) / np.maximum(B - 1, 1), np.nan)
+    out = {}
+    for k in range(1, s.shape[1]):
+        both = b[:, :-k] & b[:, k:]
         same = (s[:, :-k] == s[:, k:]) & both
-        ag[k] = same.sum() / both.sum() if both.sum() else float("nan")
-    return ag, p0 ** 2 + (1 - p0) ** 2
-
-
-def expected_match(ag, win, dl):
-    lo, hi = DELAY[dl]
-    js = range(win[0], win[1] + 1)
-    vals = [1.0 if j == d else ag[abs(j - d)] for d in range(lo, hi + 1) for j in js]
-    return float(np.mean(vals))
+        w = both.sum(1)
+        obs = same.sum() / both.sum() if both.sum() else np.nan
+        base = np.nansum(w * perm_same) / w.sum() if w.sum() else np.nan
+        ra = both & (s[:, :-k] == mino[:, None])  # reference = earlier-index bite, minority type
+        rb = both & (s[:, k:] == mino[:, None])  # reference = later-index bite, minority type
+        nref = ra.sum(1) + rb.sum(1)
+        hit = (ra & (s[:, k:] == mino[:, None])).sum(1) + (rb & (s[:, :-k] == mino[:, None])).sum(1)
+        ok = (mino != 0) & (n_min >= 2)
+        obs_m = hit[ok].sum() / nref[ok].sum() if nref[ok].sum() else np.nan
+        base_m = (nref[ok] * perm_min[ok]).sum() / nref[ok].sum() if nref[ok].sum() else np.nan
+        out[k] = (obs, base, obs_m, base_m)
+    return out
 
 
 if __name__ == "__main__":
@@ -123,18 +133,14 @@ if __name__ == "__main__":
         S[f"EVO_n_noncausal_slots[{dl}]"] = boot(n_non)
         S[f"EVO_slot_inclusion[{dl}]"] = [round(float(x), 3) for x in np.mean(per_slot, 0)]
         S[f"EVO_agents_at_end[{dl}]"] = int(np.sum(n_ag))
+        c_all = np.concatenate([endstate(f"rpEVOd{dl}{k}")[0] for k in T])
+        S[f"EVO_share_c_at_floor[{dl}]"] = round(float((c_all <= 0).mean()), 4)  # raw c <= 0: clamped to 0 when used
         for arm in ("HAND", "EVO", "TX"):
             res = [same_type(f"rp{arm}d{dl}{k}") for k in T]
             for lag in (1, 2, 3, 5, 10):
-                if not np.isnan(res[0][0][lag]):
-                    S[f"same_type_lag{lag}_{arm}[{dl}]"] = boot([r[0][lag] for r in res])
-            S[f"same_type_chance_{arm}[{dl}]"] = boot([r[1] for r in res])
-            S[f"same_type_profile_{arm}[{dl}]"] = [round(float(np.mean([r[0][g] for r in res])), 4) for g in range(1, 21)
-                                                 if not np.isnan(res[0][0][g])]
-            if arm == "HAND":
-                S[f"match_handwin[{dl}]"] = boot([expected_match(r[0], HANDWIN[dl], dl) for r in res])
-                txs = np.nonzero(tx)[0]
-                S[f"match_txwin[{dl}]"] = boot([expected_match(r[0], (int(txs[0]), int(txs[-1])), dl) for r in res])
+                if lag in res[0]:
+                    for i_, nm in enumerate(("obs", "perm", "obs_minority", "perm_minority")):
+                        S[f"same_type_{nm}_lag{lag}_{arm}[{dl}]"] = boot([r[lag][i_] for r in res])
     os.environ.setdefault("TX_DIR", D)
     import tx_score as X
     for dl in "SM":
