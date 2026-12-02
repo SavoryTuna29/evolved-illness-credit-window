@@ -4,7 +4,8 @@ Authors: Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonym
 Companion to `../paper.md`. Everything here is CC BY 4.0 (see `../LICENSE`).
 
 ## Contents
-- `sim/`: the simulator at the Exp RP-TX commit. `j2live.py` is the evolution run (arms `rp*`), `sim2.py` the world and
+- `sim/`: the simulator at the addendum commit (fed822f); its `j2live.py` is the Exp RP-TX version plus 7 lines
+  defining the addendum arms. `j2live.py` is the evolution run (arms `rp*`), `sim2.py` the world and
   agent model; the remaining files are its dependencies. `sim/archive/` holds the founder population.
 - `data/j2live/<run>/`: `log.csv` (population means every 200 steps, including the window genes `wc`, `wc_sd`, `ww`,
   `ww_sd` and the illness onset-step rate `ill`), `diag.csv` (encounters and bites per plant type every 200 steps) and

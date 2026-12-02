@@ -172,6 +172,13 @@ ARMS = {
                           mask=M_BASE + M_OS[1:], K0=0.0, WIN0=((c_, c_), (w_, w_)), RP=True)
        for dn, lo_, hi_, c_, w_ in (("S", 1, 3, 1.0, 1.0), ("M", 5, 10, 4.5, 2.5))},
 }
+# Paper-3 addenda (designs/expRPA_addenda.md, 12-01). A: HAND / EVO / TX with the toxin's energy cost deferred to illness
+# onset (paper 1's main condition; st_cost_now False), suffix "o". B: the TX arm at M with the fixed window centre moved,
+# half-width 2.5 kept: rpP{10c}dM for c in 1.5..6.5 (c 4.5 = rpTXdM, c 7.5 = the hand slots 5..10 = rpHANDdM)
+for _n in ("rpHANDdS", "rpHANDdM", "rpEVOdS", "rpEVOdM", "rpTXdS", "rpTXdM"):
+    ARMS[_n + "o"] = dict(ARMS[_n], cfg=dict(ARMS[_n]["cfg"], st_cost_now=False))
+for _c in (1.5, 2.5, 3.5, 5.5, 6.5):
+    ARMS[f"rpP{int(_c * 10)}dM"] = dict(ARMS["rpTXdM"], WIN0=((_c, _c), (2.5, 2.5)))
 DKEYS = ["t0", "t1", "world", "grp", "n_agent_steps", "enc0_good", "enc0_tox", "bite0_good", "bite0_tox", "enc1_good",
          "enc1_tox", "bite1_good", "bite1_tox", "dw_mean", "ill_rate", "tox_frac0", "tox_frac1"]
 KEYS = ["t", "world", "n", "gen", "eta", "H", "w", "K", "f0", "etaH", "flip", "c", "wf", "bsp", "wfR", "osp", "nov"] + [f"m{j}" for j in range(N_MARK)]

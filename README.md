@@ -1,4 +1,4 @@
-# Evolved illness-credit windows track the toxin delay but settle earlier than it, and fixing that earlier position lowers illness without enlarging populations: two pre-registered simulation experiments
+# Evolved illness-credit windows track the toxin delay but settle earlier than it, and fixing that earlier position lowers illness while populations stay the same or shrink: two pre-registered simulation experiments and an addendum
 
 Paper, data, code, pre-registrations and reviews for two small, pre-registered artificial-life simulation experiments.
 
@@ -9,7 +9,7 @@ Anthropic was not involved in this work and does not endorse it; 'Claude' names 
 - `paper.md` / `paper.pdf`: the paper. §11 is a pre-registered addendum (cost deferred to illness onset; a sweep of
   fixed window positions), added after v1.
 - `figs/`: figures.
-- `repro/`: simulator, run logs and configurations (247 runs, plus 364 for the addendum; per-run final-state dumps are not included, about 20
+- `repro/`: simulator (addendum version), run logs and configurations (247 runs, plus 364 for the addendum; per-run final-state dumps are not included, about 20
   MB each), end-of-run window genes and buffers extracted from them, the three frozen scorers, the post-scoring analysis
   scripts, `reproduce_numbers.py` (prints every number in the paper; numpy only) and `make_figures.py`.
 - `prereg/`: the two pre-registrations and the addendum's, the results notes written at scoring, and the scheduler logs.
