@@ -2,7 +2,7 @@
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, figures, data and code)
-**Version:** v1, 2026-12-01
+**Version:** v1, 2026-12-01; addendum (§11) 2026-12-01. Sections 1–10 are unchanged from v1 apart from pointers to §11.
 
 > **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
 > Both experiments were **pre-registered**: predictions, probabilities and scoring scripts were frozen and hashed
@@ -46,6 +46,13 @@ Foraging agents carry a window centre and half-width and evolve for 100 generati
   averaged over lags the share is at chance, with a strong alternating pattern. Over the transplant window's own
   slot pairs the share is modestly above chance; over the hand window's it is at chance. Why the early window
   lowers illness remains open.
+- **Addendum (§11; pre-registered after v1, 11 of 19 predictions hit).** (A) With the toxin cost deferred to illness
+  onset, the main results carry over: the evolved window again settles earlier than the delay and moves with it, and
+  the fixed early window again lowers illness, by 9% at M and 10% at S, with encounters unchanged. Its population is
+  now 6% *smaller* at M, not unchanged. (B) A sweep of fixed window positions at M (w 2.5) puts the illness minimum
+  at centre 3.5, one slot earlier than the transplanted position 4.5, in both determinism classes. In the class the
+  primary test used, 3.5 and 5.5 are not distinguishable from 4.5, while later positions are clearly worse. The
+  transplant's 17% illness reduction replicates in a second determinism class on new seeds.
 
 ## 1. Question
 
@@ -411,7 +418,7 @@ behaviour that the window itself affects.
   written (§3). The determinism gate shows the reuse is exact; it does not make the experiments independent.
 - **Scale.** One world model, one learner rule, K = 0, toxin cost at the bite, two delays, 100 generations, 20 seeds
   per cell, one determinism class. With the cost deferred to illness onset (paper 1's main condition) the results may
-  differ; we did not run it.
+  differ; we did not run it. (The addendum, §11, runs it.)
 - **Exploratory sections** (§6) were not pre-registered. §6.1 was done before Exp RP-TX was designed and motivated
   it; §6.2–6.4 were done after Exp RP-TX was scored, for this paper.
 
@@ -461,7 +468,11 @@ transplants an evolved learning parameter as a fixed value into otherwise identi
 - `frozen_scorers/`: `rp_score.py` and `tx_score.py` as frozen (their hashes are checked by the reproduce script)
   [C.sha256_matches_registration.*];
 - `analysis/`: the post-scoring scripts (deviation, imputation, exploratory) and the unit tests;
-- `reproduce_numbers.py`, which prints every number above (saved as `numbers.txt`), and `make_figures.py`.
+- `reproduce_numbers.py`, which prints every number above (saved as `numbers.txt`), and `make_figures.py`;
+- for the addendum (§11): 364 more runs (120 A, 100 B on the first class, 140 B on the second, 4 gate reruns)
+  [C.runs_addendum_A, C.runs_addendum_B_amd, C.runs_addendum_B_intel, C.runs_addendum_gate], the frozen scorer
+  `frozen_scorers/rpa_score.py` [C.sha256_matches_registration.rpa_score.py] and its unit tests
+  (`analysis/test_rpa.py`).
 
 Example (one seed of each Exp RP-TX arm at M):
 
@@ -471,6 +482,125 @@ python sim/j2live.py --arm rpTXdM --tag _rp2 --worlds 1 --gens 100 --steps 40000
 ```
 
 Runs are byte-reproducible only within a CPU determinism class.
+
+## 11. Addendum (2026-12-01): cost deferred to illness onset, and a sweep of fixed window positions
+
+v1 named two gaps: the results were obtained with the toxin cost paid at the bite only (§8), and only one fixed window
+position had been tested (§6.3, §7). Both were pre-registered as addenda A and B
+(`prereg/expRPA_addenda.md`, frozen with its scorer at commit fed822f, 2026-12-01 2:30:26 pm; the first addendum run
+started 23 seconds later, `prereg/schedule_log_addenda.txt`). An independent agent red-teamed the design before the
+freeze (`prereg/expRPA_redteam.md`; 4 major points fixed). Every number below is printed by `reproduce_numbers.py` with
+the prefix `A.`. Adding these runs leaves all 330 earlier numbers unchanged.
+
+**Runs.** 364 runs, all finished cleanly; none failed or was retried (`prereg/schedule_log_addenda.txt`).
+- **Determinism classes.** A and the main B block ran on amd-1 and amd-2, the class of §§4–5, using tags 2–21 on the
+  same tag-to-machine mapping. The B replication ran on intel-1, a second CPU class, using new tags 22–41. Its runs
+  are compared only with each other.
+- **Commits.** Jobs started at three commits (fed822f, a92c080, 843572d). Between them `sim2.py` and `j2live.py`
+  are byte-identical (same git blobs); the later commits changed only another study's documents.
+- **Gate (A-G).** 4 main-block runs (HAND at S and M, TX and EVO at M) rerun at the addendum commit gave byte-identical
+  logs and diagnostics [A.gate.rpHANDdM_rp2_rparepro, A.gate.rpHANDdS_rp2_rparepro, A.gate.rpTXdM_rp15_rparepro,
+  A.gate.rpEVOdM_rp2_rparepro]. That includes the EVO path, so the reused main-block runs are valid comparators.
+- **Scorer naming.** In the scorer's keys, `AMD` is the amd-1/amd-2 class and `msi` the intel-1 class.
+
+### 11.1 A: toxin cost deferred to illness onset (arms HANDo, EVOo, TXo; first class, 20 tags)
+
+The arms are HAND, EVO and TX of §§4–5, with the energy cost of a toxic bite paid when illness begins, as in paper 1's
+main condition. The learner and the window are unchanged.
+
+| Label | Prediction | P | Result | |
+|---|---|---|---|---|
+| A-G | gate: four reruns byte-identical | 0.95 | 4 of 4 | hit |
+| A-0 | ≥ 18/20 survive, each arm, S and M | 0.85 | 20/20 in all six cells [A.survivors_HANDo[M], …] | hit |
+| **A-1** | **illness TXo/HANDo at M, CI upper < 1** | **0.60** | 0.909 [0.885, 0.931] [A.ill_TXo/HANDo[M]] | **hit** (reduction) |
+| A-1x | TXo/HANDo encounter ratios within [0.98, 1.02] | 0.80 | toxic 0.998 [0.995, 1.001], good 1.002 [0.999, 1.005] at M; similar at S [A.enc_tox_TXo/HANDo[M], A.enc_good_TXo/HANDo[M], A.enc_tox_TXo/HANDo[S], A.enc_good_TXo/HANDo[S]] | hit |
+| A-2 | illness TXo/HANDo at S, CI upper < 1 | 0.50 | 0.904 [0.881, 0.927] [A.ill_TXo/HANDo[S]] | hit (reduction) |
+| A-3 | EVOo centre at M, CI upper < 7.5 | 0.75 | 5.31 [5.13, 5.49] [A.c_end_EVOo[M]] | hit |
+| A-4 | EVOo centre M − S, CI lower > 0 | 0.85 | 5.20 [5.01, 5.37] [A.c_end_EVOo_M-S] | hit |
+| A-5 | EVOo − EVO centre at M within [−1, 1] | 0.45 | +0.66 [+0.43, +0.88] [A.c_end_EVOo-EVO[M]] | hit |
+| A-6 | population TXo/HANDo at M, CI lower > 1 | 0.20 | 0.941 [0.914, 0.972] [A.n_TXo/HANDo[M]] | miss (opposite side) |
+| A-7 | illness EVOo/HANDo at M, CI upper < 1 | 0.50 | 1.023 [0.994, 1.053] [A.ill_EVOo/HANDo[M]] | miss |
+
+Readings, by the pre-registered rules:
+- **Both headline results of v1 hold under deferred cost.**
+  - The evolved window settles earlier than the delay and moves with it (A-3, A-4).
+  - The fixed early window lowers illness at both delays (A-1, A-2). Encounter rates are unchanged (A-1x), and the
+    illness-per-encounter ratio falls too (`sel` 0.938 [0.913, 0.962] at M [A.sel_TXo/HANDo[M]]). So, as in v1, the
+    reduction is in selectivity, not exposure.
+  - The reduction is smaller than with cost at the bite (9–10% against 12–17%).
+- **The centre shift is under one slot.** Deferred cost moves the evolved centre at M later by 0.66 slot at
+  generation 100 (A-5). That is inside the ±1 band, but its CI excludes 0. EVO at M was not settled at generation 100
+  (§6.3), so this is a difference at generation 100, not between equilibria.
+- **Less illness is again not more fitness, and here it comes with fewer agents.** v1's "not a fitness gain" result
+  becomes, under deferred cost, a 6% smaller population at M (A-6 missed on the opposite side) and 8% smaller at S
+  (0.924 [0.912, 0.935] [A.n_TXo/HANDo[S]]).
+- **Evolving windows do not lower illness here.** Unlike v1's unplanned EVO/HAND observation, EVOo did not have less
+  illness than HANDo at M (A-7). Their populations were 11% smaller (0.891 [0.866, 0.918] [A.n_EVOo/HANDo[M]]).
+- **Descriptive (not predicted).** Deferring the cost raised illness against cost at the bite: HANDo/HAND 1.59 at M
+  and 1.20 at S [A.ill_HANDo/HAND[M], A.ill_HANDo/HAND[S]]. Toxic encounters also rose at M (1.059
+  [A.enc_tox_HANDo/HAND[M]]), and populations were larger (1.61 at M [A.n_HANDo/HAND[M]]). Per-agent rates
+  therefore mix a learning change with a density change; the A-1x check controls this only within the deferred-cost
+  arms.
+
+### 11.2 B: a sweep of fixed window positions at M (w 2.5, cost at the bite)
+
+Fixed-window centres 1.5 to 7.5 in one-slot steps, all with half-width 2.5. The arms at 4.5 and 7.5 are TX and HAND,
+reused from the main block in the first class and rerun in the intel-1 class. B-1 asks whether the illness minimum
+falls within one slot of the evolved mean centre (4.65), that is at 4.5 or 5.5.
+
+| Label | Prediction | P | Result | |
+|---|---|---|---|---|
+| B-0 | ≥ 18/20 survive at 3.5, 5.5, 6.5 | 0.70 | 20/20 each [A.survivors_AMD] | hit |
+| B-0b | ≥ 18/20 survive at 2.5 | 0.40 | 18/20 | hit |
+| B-0c | ≥ 18/20 survive at 1.5 | 0.10 | 4/20 (dropped from the sweep) | miss |
+| **B-1** | **`ill` argmin ∈ {4.5, 5.5}, ≥ 80% of bootstrap argmins there** | **0.35** | argmin 3.5; 12% of bootstrap argmins in {4.5, 5.5}, 87% at 3.5 [A.argmin_ill_AMD, A.argmin_ill_near_share_AMD, A.argmin_ill_boot_AMD] | **miss** |
+| B-1s | B-1's rule on `sel` | 0.30 | argmin 3.5; 24% in the set [A.argmin_sel_AMD, A.argmin_sel_near_share_AMD] | miss |
+| B-2 | illness P5.5/TX, CI lower > 1 | 0.45 | 1.016 [0.982, 1.049] [A.ill_P5.5/TX_AMD] | miss |
+| B-3 | illness P3.5/TX, CI lower > 1 | 0.30 | 0.981 [0.958, 1.007] [A.ill_P3.5/TX_AMD] | miss |
+| B-R1 | intel-1: illness TX/HAND, CI upper < 1 | 0.80 | 0.797 [0.757, 0.835] [A.ill_P4.5/HAND_msi] | hit |
+| B-R2 | intel-1: B-1's rule | 0.35 | argmin 3.5; 3% in the set [A.argmin_ill_msi, A.argmin_ill_near_share_msi] | miss |
+
+Mean illness (onset-steps per agent-step) by centre, over the tags where every position survived (18 first class,
+17 intel-1) [A.ill_mean_AMD, A.ill_mean_msi]:
+
+| Centre | 2.5 | 3.5 | 4.5 (TX) | 5.5 | 6.5 | 7.5 (HAND) |
+|---|---|---|---|---|---|---|
+| first class | 0.0795 | **0.0747** | 0.0763 | 0.0767 | 0.0888 | 0.0916 |
+| intel-1 | 0.0793 | **0.0738** | 0.0764 | 0.0778 | 0.0853 | 0.0955 |
+| mean population, first class [A.n_mean_AMD] | 660 | 714 | 729 | 777 | 671 | 764 |
+| mean population, intel-1 [A.n_mean_msi] | 668 | 735 | 743 | 776 | 681 | 732 |
+
+Readings, by the pre-registered rules:
+- **B-1 fails with the argmin at 3.5.** By the frozen rule, the best fixed window (at w 2.5) sits earlier than the
+  evolved mean centre. B-1s agrees, so the minimum is not flagged as an intake or density artefact. The intel-1 class
+  gives the same argmin, with 97% of bootstrap argmins at 3.5.
+- **The minimum is shallow on the early side and steep on the late side.**
+  - In the first class, neither neighbour of 4.5 differs from it detectably: B-2 and B-3 both missed, with CIs
+    including 1.
+  - In intel-1, 3.5 is below 4.5 (0.967 [0.941, 0.995] [A.ill_P3.5/TX_msi]; descriptive, as B-3 is scored in the
+    first class only).
+  - Later positions are clearly worse: 6.5/TX 1.17 [1.12, 1.23] and 7.5/TX 1.21 [1.16, 1.26] [A.ill_P6.5/TX_AMD,
+    A.ill_P7.5/TX_AMD].
+  - The earliest positions are not viable: centre 1.5, with no causal slot inside the window, survived in 4 of 20
+    seeds (8 of 20 in intel-1), and 2.5 in 18 of 20.
+- **What this means for v1.**
+  - The fixed copy of the evolved mean (4.5) was near, but not at, the illness minimum. One slot earlier did as well
+    or slightly better.
+  - The evolved centre was still falling at generation 100 (§6.3), so the result is consistent with evolution moving
+    toward an earlier optimum. It does not show that.
+  - Illness and population peak at different positions. Population was highest at 5.5 in both classes, but no
+    population contrast was pre-registered, and v1 already found that lower illness does not mean larger populations.
+- **TX-1 replicates (B-R1).** In a second determinism class, on 20 new seeds, the transplant lowers illness against
+  the hand window by 20% (v1: 17%).
+
+**Tally.** 11 of 19 predictions hit, against 10.2 expected from the stated probabilities. The primary A prediction
+(A-1) hit; the primary B prediction (B-1) missed.
+
+**Limits.**
+- B holds the half-width at 2.5, so it says nothing about the best width or about position at the evolved
+  half-width (2.98).
+- A and B each change one thing relative to v1; their combination (a sweep under deferred cost) was not run.
+- The intel-1 class has a single machine, and its runs are compared only within the class.
 
 ## References
 

@@ -1,0 +1,732 @@
+## amd scheduler
+14:30:51 start rpTXdM_rp15_rparepro cpu on amd-2 commit fed822f8 threads=1
+14:30:53 start rpHANDdM_rp2_rparepro cpu on amd-1 commit fed822f8  threads=1
+14:32:29 start rpHANDdSo_rp15 cpu on amd-2 commit fed822f8 threads=1
+14:32:30 start rpHANDdS_rp2_rparepro cpu on amd-1 commit fed822f8  threads=1
+14:34:07 start rpEVOdSo_rp15 cpu on amd-2 commit fed822f8 threads=1
+14:34:08 start rpEVOdM_rp2_rparepro cpu on amd-1 commit fed822f8  threads=1
+14:35:44 start rpHANDdSo_rp2 cpu on amd-1 commit fed822f8  threads=1
+14:37:20 start rpEVOdSo_rp2 cpu on amd-1 commit fed822f8  threads=1
+14:38:56 start rpTXdSo_rp2 cpu on amd-1 commit fed822f8  threads=1
+14:41:05 done rpTXdM_rp15_rparepro on amd-2 10.2 min
+14:41:07 start rpTXdSo_rp15 cpu on amd-2 commit fed822f8 threads=1
+14:41:41 done rpHANDdM_rp2_rparepro on amd-1 10.8 min
+14:41:44 start rpHANDdSo_rp3 cpu on amd-1 commit fed822f8  threads=1
+14:48:28 done rpEVOdM_rp2_rparepro on amd-1 14.3 min
+14:48:30 start rpEVOdSo_rp3 cpu on amd-1 commit fed822f8  threads=1
+14:59:50 done rpEVOdSo_rp15 on amd-2 25.7 min
+14:59:53 start rpHANDdSo_rp16 cpu on amd-2 commit fed822f8 threads=1
+15:00:27 done rpHANDdSo_rp15 on amd-2 28.0 min
+15:01:32 start rpEVOdSo_rp16 cpu on amd-2 commit fed822f8 threads=1
+15:08:07 done rpTXdSo_rp15 on amd-2 27.0 min
+15:08:10 start rpTXdSo_rp16 cpu on amd-2 commit fed822f8 threads=1
+15:08:34 done rpHANDdS_rp2_rparepro on amd-1 36.1 min
+15:08:37 start rpTXdSo_rp3 cpu on amd-1 commit fed822f8  threads=1
+15:14:20 done rpHANDdSo_rp2 on amd-1 38.6 min
+15:14:22 start rpHANDdSo_rp4 cpu on amd-1 commit fed822f8  threads=1
+15:17:26 done rpEVOdSo_rp2 on amd-1 40.1 min
+15:17:28 start rpEVOdSo_rp4 cpu on amd-1 commit fed822f8  threads=1
+15:20:31 done rpTXdSo_rp2 on amd-1 41.6 min
+15:20:33 start rpTXdSo_rp4 cpu on amd-1 commit fed822f8  threads=1
+15:24:51 done rpHANDdSo_rp3 on amd-1 43.1 min
+15:24:53 start rpHANDdSo_rp5 cpu on amd-1 commit fed822f8  threads=1
+15:27:45 done rpHANDdSo_rp16 on amd-2 27.9 min
+15:27:48 start rpHANDdSo_rp17 cpu on amd-2 commit fed822f8 threads=1
+15:28:22 done rpEVOdSo_rp16 on amd-2 26.8 min
+15:29:28 start rpEVOdSo_rp17 cpu on amd-2 commit fed822f8 threads=1
+15:29:53 done rpEVOdSo_rp3 on amd-1 41.4 min
+15:29:55 start rpEVOdSo_rp5 cpu on amd-1 commit fed822f8  threads=1
+15:35:59 done rpTXdSo_rp16 on amd-2 27.8 min
+15:36:01 start rpTXdSo_rp17 cpu on amd-2 commit fed822f8 threads=1
+15:50:04 done rpTXdSo_rp3 on amd-1 41.5 min
+15:50:06 start rpTXdSo_rp5 cpu on amd-1 commit fed822f8  threads=1
+15:54:34 done rpHANDdSo_rp17 on amd-2 26.8 min
+15:54:36 start rpHANDdSo_rp18 cpu on amd-2 commit fed822f8 threads=1
+15:55:22 done rpEVOdSo_rp17 on amd-2 25.9 min
+15:55:36 done rpEVOdSo_rp4 on amd-1 38.1 min
+15:55:38 start rpHANDdSo_rp6 cpu on amd-1 commit fed822f8  threads=1
+15:56:11 start rpEVOdSo_rp18 cpu on amd-2 commit fed822f8 threads=1
+15:58:07 done rpHANDdSo_rp4 on amd-1 43.7 min
+15:58:10 start rpEVOdSo_rp6 cpu on amd-1 commit fed822f8  threads=1
+16:01:35 done rpTXdSo_rp4 on amd-1 41.0 min
+16:01:37 start rpTXdSo_rp6 cpu on amd-1 commit fed822f8  threads=1
+16:02:11 done rpTXdSo_rp17 on amd-2 26.2 min
+16:02:19 start rpTXdSo_rp18 cpu on amd-2 commit fed822f8 threads=1
+16:07:30 done rpHANDdSo_rp5 on amd-1 42.6 min
+16:07:32 start rpHANDdSo_rp7 cpu on amd-1 commit fed822f8  threads=1
+16:12:24 done rpEVOdSo_rp5 on amd-1 42.5 min
+16:12:25 start rpEVOdSo_rp7 cpu on amd-1 commit fed822f8  threads=1
+16:20:39 done rpHANDdSo_rp18 on amd-2 26.0 min
+16:20:41 start rpHANDdSo_rp19 cpu on amd-2 commit fed822f8 threads=1
+16:22:20 done rpEVOdSo_rp18 on amd-2 26.1 min
+16:22:22 start rpEVOdSo_rp19 cpu on amd-2 commit fed822f8 threads=1
+16:29:13 done rpTXdSo_rp18 on amd-2 26.9 min
+16:29:15 start rpTXdSo_rp19 cpu on amd-2 commit fed822f8 threads=1
+16:33:52 done rpTXdSo_rp5 on amd-1 43.8 min
+16:33:55 start rpTXdSo_rp7 cpu on amd-1 commit fed822f8  threads=1
+16:39:02 done rpEVOdSo_rp6 on amd-1 40.9 min
+16:39:03 start rpHANDdSo_rp8 cpu on amd-1 commit fed822f8  threads=1
+16:39:18 done rpHANDdSo_rp6 on amd-1 43.7 min
+16:40:45 start rpEVOdSo_rp8 cpu on amd-1 commit fed822f8  threads=1
+16:43:05 done rpTXdSo_rp6 on amd-1 41.5 min
+16:43:07 start rpTXdSo_rp8 cpu on amd-1 commit fed822f8  threads=1
+16:46:26 done rpEVOdSo_rp19 on amd-2 24.1 min
+16:46:28 start rpHANDdSo_rp20 cpu on amd-2 commit fed822f8 threads=1
+16:47:23 done rpHANDdSo_rp19 on amd-2 26.7 min
+16:47:48 done rpHANDdSo_rp7 on amd-1 40.3 min
+16:47:50 start rpHANDdSo_rp9 cpu on amd-1 commit fed822f8  threads=1
+16:48:03 start rpEVOdSo_rp20 cpu on amd-2 commit fed822f8 threads=1
+16:51:16 done rpEVOdSo_rp7 on amd-1 38.8 min
+16:51:18 start rpEVOdSo_rp9 cpu on amd-1 commit fed822f8  threads=1
+16:56:21 done rpTXdSo_rp19 on amd-2 27.1 min
+16:56:23 start rpTXdSo_rp20 cpu on amd-2 commit fed822f8 threads=1
+17:11:09 done rpEVOdSo_rp20 on amd-2 23.1 min
+17:11:11 start rpHANDdSo_rp21 cpu on amd-2 commit fed822f8 threads=1
+17:12:18 done rpHANDdSo_rp20 on amd-2 25.8 min
+17:12:52 start rpEVOdSo_rp21 cpu on amd-2 commit fed822f8 threads=1
+17:18:33 done rpTXdSo_rp7 on amd-1 44.6 min
+17:18:35 start rpTXdSo_rp9 cpu on amd-1 commit fed822f8  threads=1
+17:19:20 done rpEVOdSo_rp8 on amd-1 38.6 min
+17:20:06 done rpHANDdSo_rp8 on amd-1 41.0 min
+17:20:08 start rpHANDdSo_rp10 cpu on amd-1 commit fed822f8  threads=1
+17:21:04 done rpTXdSo_rp20 on amd-2 24.7 min
+17:21:06 start rpTXdSo_rp21 cpu on amd-2 commit fed822f8 threads=1
+17:21:50 start rpEVOdSo_rp10 cpu on amd-1 commit fed822f8  threads=1
+17:26:38 done rpTXdSo_rp8 on amd-1 43.5 min
+17:26:40 start rpTXdSo_rp10 cpu on amd-1 commit fed822f8  threads=1
+17:28:30 done rpEVOdSo_rp9 on amd-1 37.2 min
+17:28:31 start rpHANDdSo_rp11 cpu on amd-1 commit fed822f8  threads=1
+17:34:56 done rpHANDdSo_rp9 on amd-1 47.1 min
+17:34:58 start rpEVOdSo_rp11 cpu on amd-1 commit fed822f8  threads=1
+17:38:42 done rpHANDdSo_rp21 on amd-2 27.5 min
+17:38:46 done rpEVOdSo_rp21 on amd-2 25.9 min
+17:38:48 start rpHANDdMo_rp15 cpu on amd-2 commit fed822f8 threads=1
+17:40:26 start rpEVOdMo_rp15 cpu on amd-2 commit fed822f8 threads=1
+17:45:03 done rpTXdSo_rp21 on amd-2 23.9 min
+17:45:05 start rpTXdMo_rp15 cpu on amd-2 commit fed822f8 threads=1
+17:52:32 done rpHANDdMo_rp15 on amd-2 13.7 min
+17:52:34 start rpHANDdMo_rp16 cpu on amd-2 commit fed822f8 threads=1
+17:52:47 done rpEVOdMo_rp15 on amd-2 12.4 min
+17:54:14 start rpEVOdMo_rp16 cpu on amd-2 commit fed822f8 threads=1
+17:57:05 done rpTXdMo_rp15 on amd-2 12.0 min
+17:57:09 start rpTXdMo_rp16 cpu on amd-2 commit fed822f8 threads=1
+18:02:50 done rpTXdSo_rp9 on amd-1 44.3 min
+18:02:54 done rpHANDdSo_rp10 on amd-1 42.8 min
+18:02:55 start rpTXdSo_rp11 cpu on amd-1 commit fed822f8  threads=1
+18:03:41 done rpEVOdSo_rp10 on amd-1 41.9 min
+18:04:35 start rpHANDdSo_rp12 cpu on amd-1 commit fed822f8  threads=1
+18:05:29 done rpHANDdMo_rp16 on amd-2 12.9 min
+18:05:32 start rpHANDdMo_rp17 cpu on amd-2 commit fed822f8 threads=1
+18:06:16 start rpEVOdSo_rp12 cpu on amd-1 commit fed822f8  threads=1
+18:07:11 done rpEVOdMo_rp16 on amd-2 12.9 min
+18:07:13 start rpEVOdMo_rp17 cpu on amd-2 commit fed822f8 threads=1
+18:10:37 done rpTXdMo_rp16 on amd-2 13.5 min
+18:10:39 start rpTXdMo_rp17 cpu on amd-2 commit fed822f8 threads=1
+18:10:53 done rpTXdSo_rp10 on amd-1 44.2 min
+18:10:55 start rpTXdSo_rp12 cpu on amd-1 commit fed822f8  threads=1
+18:13:16 done rpHANDdSo_rp11 on amd-1 44.7 min
+18:13:18 start rpHANDdSo_rp13 cpu on amd-1 commit fed822f8  threads=1
+18:18:07 done rpEVOdSo_rp11 on amd-1 43.2 min
+18:18:09 start rpEVOdSo_rp13 cpu on amd-1 commit fed822f8  threads=1
+18:18:54 done rpEVOdMo_rp17 on amd-2 11.7 min
+18:18:56 start rpHANDdMo_rp18 cpu on amd-2 commit fed822f8 threads=1
+18:19:19 done rpHANDdMo_rp17 on amd-2 13.8 min
+18:20:35 start rpEVOdMo_rp18 cpu on amd-2 commit fed822f8 threads=1
+18:23:48 done rpTXdMo_rp17 on amd-2 13.1 min
+18:23:50 start rpTXdMo_rp18 cpu on amd-2 commit fed822f8 threads=1
+18:31:49 done rpEVOdMo_rp18 on amd-2 11.2 min
+18:31:51 start rpHANDdMo_rp19 cpu on amd-2 commit fed822f8 threads=1
+18:32:25 done rpHANDdMo_rp18 on amd-2 13.5 min
+18:33:30 start rpEVOdMo_rp19 cpu on amd-2 commit fed822f8 threads=1
+18:39:12 done rpTXdMo_rp18 on amd-2 15.4 min
+18:39:15 start rpTXdMo_rp19 cpu on amd-2 commit fed822f8 threads=1
+18:44:45 done rpEVOdMo_rp19 on amd-2 11.2 min
+18:44:48 start rpHANDdMo_rp20 cpu on amd-2 commit fed822f8 threads=1
+18:45:44 done rpTXdSo_rp11 on amd-1 42.8 min
+18:45:46 start rpTXdSo_rp13 cpu on amd-1 commit fed822f8  threads=1
+18:47:02 done rpHANDdMo_rp19 on amd-2 15.2 min
+18:47:04 start rpEVOdMo_rp20 cpu on amd-2 commit fed822f8 threads=1
+18:48:01 done rpHANDdSo_rp12 on amd-1 43.4 min
+18:48:02 start rpHANDdSo_rp14 cpu on amd-1 commit fed822f8  threads=1
+18:48:37 done rpEVOdSo_rp12 on amd-1 42.4 min
+18:49:42 start rpEVOdSo_rp14 cpu on amd-1 commit fed822f8  threads=1
+18:52:02 done rpTXdMo_rp19 on amd-2 12.8 min
+18:52:05 start rpTXdMo_rp20 cpu on amd-2 commit fed822f8 threads=1
+18:53:44 done rpTXdSo_rp12 on amd-1 42.8 min
+18:53:46 start rpTXdSo_rp14 cpu on amd-1 commit fed822f8  threads=1
+18:58:02 done rpHANDdMo_rp20 on amd-2 13.2 min
+18:58:05 start rpHANDdMo_rp21 cpu on amd-2 commit fed822f8 threads=1
+18:59:01 done rpHANDdSo_rp13 on amd-1 45.7 min
+18:59:05 done rpEVOdSo_rp13 on amd-1 40.9 min
+18:59:07 start rpHANDdMo_rp2 cpu on amd-1 commit fed822f8  threads=1
+18:59:40 done rpEVOdMo_rp20 on amd-2 12.6 min
+18:59:43 start rpEVOdMo_rp21 cpu on amd-2 commit fed822f8 threads=1
+19:00:48 start rpEVOdMo_rp2 cpu on amd-1 commit fed822f8  threads=1
+19:06:07 done rpTXdMo_rp20 on amd-2 14.0 min
+19:06:10 start rpTXdMo_rp21 cpu on amd-2 commit fed822f8 threads=1
+19:11:51 done rpHANDdMo_rp21 on amd-2 13.8 min
+19:11:53 done rpEVOdMo_rp21 on amd-2 12.2 min
+19:11:55 start rpP15dM_rp15 cpu on amd-2 commit fed822f8 threads=1
+19:12:28 done rpP15dM_rp15 on amd-2 0.5 min
+19:13:35 start rpP25dM_rp15 cpu on amd-2 commit fed822f8 threads=1
+19:14:18 done rpP25dM_rp15 on amd-2 0.7 min
+19:15:13 start rpP35dM_rp15 cpu on amd-2 commit fed822f8 threads=1
+19:16:51 start rpP55dM_rp15 cpu on amd-2 commit fed822f8 threads=1
+19:18:49 done rpTXdMo_rp21 on amd-2 12.6 min
+19:18:52 start rpP65dM_rp15 cpu on amd-2 commit fed822f8 threads=1
+19:24:12 done rpHANDdMo_rp2 on amd-1 25.1 min
+19:24:15 done rpEVOdMo_rp2 on amd-1 23.4 min
+19:24:16 start rpTXdMo_rp2 cpu on amd-1 commit fed822f8  threads=1
+19:24:50 done rpP35dM_rp15 on amd-2 9.6 min
+19:24:53 start rpP15dM_rp16 cpu on amd-2 commit fed822f8 threads=1
+19:25:36 done rpP55dM_rp15 on amd-2 8.8 min
+19:25:49 done rpP15dM_rp16 on amd-2 0.9 min
+19:25:51 start rpHANDdMo_rp3 cpu on amd-1 commit fed822f8  threads=1
+19:26:34 start rpP25dM_rp16 cpu on amd-2 commit fed822f8 threads=1
+19:27:40 done rpP65dM_rp15 on amd-2 8.8 min
+19:28:14 start rpP35dM_rp16 cpu on amd-2 commit fed822f8 threads=1
+19:29:21 done rpTXdSo_rp13 on amd-1 43.6 min
+19:29:23 start rpEVOdMo_rp3 cpu on amd-1 commit fed822f8  threads=1
+19:29:56 start rpP55dM_rp16 cpu on amd-2 commit fed822f8 threads=1
+19:32:05 done rpP25dM_rp16 on amd-2 5.5 min
+19:32:07 start rpP65dM_rp16 cpu on amd-2 commit fed822f8 threads=1
+19:36:14 done rpEVOdSo_rp14 on amd-1 46.5 min
+19:36:15 start rpTXdMo_rp3 cpu on amd-1 commit fed822f8  threads=1
+19:36:29 done rpHANDdSo_rp14 on amd-1 48.4 min
+19:37:56 start rpHANDdMo_rp4 cpu on amd-1 commit fed822f8  threads=1
+19:38:08 done rpP35dM_rp16 on amd-2 9.9 min
+19:38:10 start rpP15dM_rp17 cpu on amd-2 commit fed822f8 threads=1
+19:38:56 done rpTXdSo_rp14 on amd-1 45.2 min
+19:39:08 done rpP15dM_rp17 on amd-2 1.0 min
+19:39:31 start rpEVOdMo_rp4 cpu on amd-1 commit fed822f8  threads=1
+19:39:43 start rpP25dM_rp17 cpu on amd-2 commit fed822f8 threads=1
+19:40:17 done rpP55dM_rp16 on amd-2 10.3 min
+19:41:22 start rpP35dM_rp17 cpu on amd-2 commit fed822f8 threads=1
+19:42:49 done rpP65dM_rp16 on amd-2 10.7 min
+19:43:01 start rpP55dM_rp17 cpu on amd-2 commit fed822f8 threads=1
+19:46:36 done rpTXdMo_rp2 on amd-1 22.3 min
+19:46:38 start rpTXdMo_rp4 cpu on amd-1 commit fed822f8  threads=1
+19:49:09 done rpEVOdMo_rp3 on amd-1 19.8 min
+19:49:10 start rpHANDdMo_rp5 cpu on amd-1 commit fed822f8  threads=1
+19:49:23 done rpHANDdMo_rp3 on amd-1 23.5 min
+19:50:29 done rpP25dM_rp17 on amd-2 10.8 min
+19:50:31 start rpP65dM_rp17 cpu on amd-2 commit fed822f8 threads=1
+19:50:44 start rpEVOdMo_rp5 cpu on amd-1 commit fed822f8  threads=1
+19:51:38 done rpP35dM_rp17 on amd-2 10.3 min
+19:52:11 start rpP15dM_rp18 cpu on amd-2 commit fed822f8 threads=1
+19:53:16 done rpP15dM_rp18 on amd-2 1.1 min
+19:53:49 start rpP25dM_rp18 cpu on amd-2 commit fed822f8 threads=1
+19:54:13 done rpP55dM_rp17 on amd-2 11.2 min
+19:55:28 start rpP35dM_rp18 cpu on amd-2 commit fed822f8 threads=1
+19:56:55 done rpHANDdMo_rp4 on amd-1 19.0 min
+19:57:01 start rpTXdMo_rp5 cpu on amd-1 commit a92c0806  threads=1
+19:57:46 done rpTXdMo_rp3 on amd-1 21.5 min
+19:58:40 start rpHANDdMo_rp6 cpu on amd-1 commit a92c0806  threads=1
+19:59:24 done rpEVOdMo_rp4 on amd-1 19.9 min
+20:00:19 start rpEVOdMo_rp6 cpu on amd-1 commit a92c0806  threads=1
+20:00:42 done rpP65dM_rp17 on amd-2 10.2 min
+20:00:46 start rpP55dM_rp18 cpu on amd-2 commit a92c0806 threads=1
+20:03:46 done rpP25dM_rp18 on amd-2 9.9 min
+20:03:49 start rpP65dM_rp18 cpu on amd-2 commit a92c0806 threads=1
+20:05:04 done rpP35dM_rp18 on amd-2 9.6 min
+20:05:27 start rpP15dM_rp19 cpu on amd-2 commit a92c0806 threads=1
+20:05:49 done rpP15dM_rp19 on amd-2 0.4 min
+20:07:06 start rpP25dM_rp19 cpu on amd-2 commit a92c0806 threads=1
+20:07:19 done rpTXdMo_rp4 on amd-1 20.7 min
+20:07:20 start rpTXdMo_rp6 cpu on amd-1 commit a92c0806  threads=1
+20:10:22 done rpEVOdMo_rp5 on amd-1 19.6 min
+20:10:24 start rpHANDdMo_rp7 cpu on amd-1 commit a92c0806  threads=1
+20:10:36 done rpP55dM_rp18 on amd-2 9.8 min
+20:10:38 start rpP35dM_rp19 cpu on amd-2 commit a92c0806 threads=1
+20:11:55 done rpHANDdMo_rp5 on amd-1 22.7 min
+20:11:56 start rpEVOdMo_rp7 cpu on amd-1 commit a92c0806  threads=1
+20:13:11 done rpP65dM_rp18 on amd-2 9.4 min
+20:13:13 start rpP55dM_rp19 cpu on amd-2 commit a92c0806 threads=1
+20:16:04 done rpP25dM_rp19 on amd-2 9.0 min
+20:16:07 start rpP65dM_rp19 cpu on amd-2 commit a92c0806 threads=1
+20:17:34 done rpHANDdMo_rp6 on amd-1 18.9 min
+20:17:37 done rpEVOdMo_rp6 on amd-1 17.3 min
+20:17:38 start rpTXdMo_rp7 cpu on amd-1 commit a92c0806  threads=1
+20:19:16 done rpTXdMo_rp5 on amd-1 22.3 min
+20:19:18 start rpHANDdMo_rp8 cpu on amd-1 commit a92c0806  threads=1
+20:19:40 done rpP35dM_rp19 on amd-2 9.0 min
+20:19:43 start rpP15dM_rp20 cpu on amd-2 commit a92c0806 threads=1
+20:20:58 start rpEVOdMo_rp8 cpu on amd-1 commit a92c0806  threads=1
+20:21:20 done rpP15dM_rp20 on amd-2 1.6 min
+20:21:22 start rpP25dM_rp20 cpu on amd-2 commit a92c0806 threads=1
+20:23:09 done rpP55dM_rp19 on amd-2 9.9 min
+20:23:12 start rpP35dM_rp20 cpu on amd-2 commit a92c0806 threads=1
+20:23:47 done rpTXdMo_rp6 on amd-1 16.4 min
+20:23:48 start rpTXdMo_rp8 cpu on amd-1 commit a92c0806  threads=1
+20:25:57 done rpP65dM_rp19 on amd-2 9.8 min
+20:25:59 start rpP55dM_rp20 cpu on amd-2 commit a92c0806 threads=1
+20:27:14 done rpP25dM_rp20 on amd-2 5.9 min
+20:27:37 start rpP65dM_rp20 cpu on amd-2 commit a92c0806 threads=1
+20:30:09 done rpHANDdMo_rp7 on amd-1 19.8 min
+20:30:11 start rpHANDdMo_rp9 cpu on amd-1 commit a92c0806  threads=1
+20:30:34 done rpEVOdMo_rp7 on amd-1 18.6 min
+20:31:50 done rpP35dM_rp20 on amd-2 8.6 min
+20:31:52 start rpP15dM_rp21 cpu on amd-2 commit a92c0806 threads=1
+20:31:54 start rpEVOdMo_rp9 cpu on amd-1 commit a92c0806  threads=1
+20:32:16 done rpP15dM_rp21 on amd-2 0.4 min
+20:33:32 start rpP25dM_rp21 cpu on amd-2 commit a92c0806 threads=1
+20:36:35 done rpTXdMo_rp7 on amd-1 19.0 min
+20:36:38 done rpP55dM_rp20 on amd-2 10.6 min
+20:36:46 start rpP35dM_rp21 cpu on amd-2 commit a92c0806 threads=1
+20:36:47 start rpTXdMo_rp9 cpu on amd-1 commit a92c0806  threads=1
+20:36:59 done rpP65dM_rp20 on amd-2 9.4 min
+20:38:26 start rpP55dM_rp21 cpu on amd-2 commit a92c0806 threads=1
+20:40:25 done rpHANDdMo_rp8 on amd-1 21.1 min
+20:40:27 start rpHANDdMo_rp10 cpu on amd-1 commit a92c0806  threads=1
+20:40:50 done rpEVOdMo_rp8 on amd-1 19.9 min
+20:42:07 start rpEVOdMo_rp10 cpu on amd-1 commit a92c0806  threads=1
+20:42:39 done rpP25dM_rp21 on amd-2 9.1 min
+20:42:42 start rpP65dM_rp21 cpu on amd-2 commit a92c0806 threads=1
+20:43:58 done rpTXdMo_rp8 on amd-1 20.2 min
+20:44:00 start rpTXdMo_rp10 cpu on amd-1 commit a92c0806  threads=1
+20:45:58 done rpP35dM_rp21 on amd-2 9.2 min
+20:49:01 done rpP55dM_rp21 on amd-2 10.6 min
+20:49:47 done rpEVOdMo_rp9 on amd-1 17.9 min
+20:49:48 start rpHANDdMo_rp11 cpu on amd-1 commit a92c0806  threads=1
+20:50:21 done rpP65dM_rp21 on amd-2 7.7 min
+20:52:10 done rpHANDdMo_rp9 on amd-1 22.0 min
+20:52:12 start rpEVOdMo_rp11 cpu on amd-1 commit a92c0806  threads=1
+20:58:02 done rpTXdMo_rp9 on amd-1 21.2 min
+20:58:07 start rpTXdMo_rp11 cpu on amd-1 commit 843572d0  threads=1
+20:59:55 done rpEVOdMo_rp10 on amd-1 17.8 min
+20:59:56 start rpHANDdMo_rp12 cpu on amd-1 commit 843572d0  threads=1
+21:01:44 done rpHANDdMo_rp10 on amd-1 21.3 min
+21:01:46 start rpEVOdMo_rp12 cpu on amd-1 commit 843572d0  threads=1
+21:04:16 done rpTXdMo_rp10 on amd-1 20.3 min
+21:04:17 start rpTXdMo_rp12 cpu on amd-1 commit 843572d0  threads=1
+21:10:39 done rpHANDdMo_rp11 on amd-1 20.8 min
+21:10:41 start rpHANDdMo_rp13 cpu on amd-1 commit 843572d0  threads=1
+21:13:01 done rpEVOdMo_rp11 on amd-1 20.8 min
+21:13:02 start rpEVOdMo_rp13 cpu on amd-1 commit 843572d0  threads=1
+21:15:53 done rpTXdMo_rp11 on amd-1 17.8 min
+21:15:55 start rpTXdMo_rp13 cpu on amd-1 commit 843572d0  threads=1
+21:19:28 done rpEVOdMo_rp12 on amd-1 17.7 min
+21:19:29 start rpHANDdMo_rp14 cpu on amd-1 commit 843572d0  threads=1
+21:22:21 done rpHANDdMo_rp12 on amd-1 22.4 min
+21:22:22 start rpEVOdMo_rp14 cpu on amd-1 commit 843572d0  threads=1
+21:25:55 done rpTXdMo_rp12 on amd-1 21.6 min
+21:25:57 start rpTXdMo_rp14 cpu on amd-1 commit 843572d0  threads=1
+21:30:34 done rpEVOdMo_rp13 on amd-1 17.5 min
+21:30:36 start rpP15dM_rp2 cpu on amd-1 commit 843572d0  threads=1
+21:31:52 done rpHANDdMo_rp13 on amd-1 21.2 min
+21:31:54 done rpP15dM_rp2 on amd-1 1.3 min
+21:32:16 start rpP25dM_rp2 cpu on amd-1 commit 843572d0  threads=1
+21:33:52 start rpP35dM_rp2 cpu on amd-1 commit 843572d0  threads=1
+21:34:47 done rpTXdMo_rp13 on amd-1 18.9 min
+21:35:31 start rpP55dM_rp2 cpu on amd-1 commit 843572d0  threads=1
+21:39:46 done rpEVOdMo_rp14 on amd-1 17.4 min
+21:39:48 start rpP65dM_rp2 cpu on amd-1 commit 843572d0  threads=1
+21:40:01 done rpHANDdMo_rp14 on amd-1 20.5 min
+21:41:27 start rpP15dM_rp3 cpu on amd-1 commit 843572d0  threads=1
+21:43:25 done rpP25dM_rp2 on amd-1 11.1 min
+21:43:27 start rpP25dM_rp3 cpu on amd-1 commit 843572d0  threads=1
+21:45:25 done rpTXdMo_rp14 on amd-1 19.5 min
+21:45:27 start rpP35dM_rp3 cpu on amd-1 commit 843572d0  threads=1
+21:46:21 done rpP35dM_rp2 on amd-1 12.5 min
+21:47:05 start rpP55dM_rp3 cpu on amd-1 commit 843572d0  threads=1
+21:49:55 done rpP55dM_rp2 on amd-1 14.4 min
+21:49:58 start rpP65dM_rp3 cpu on amd-1 commit 843572d0  threads=1
+21:52:05 done rpP65dM_rp2 on amd-1 12.3 min
+21:52:07 start rpP15dM_rp4 cpu on amd-1 commit 843572d0  threads=1
+21:52:30 done rpP15dM_rp3 on amd-1 11.1 min
+21:52:53 done rpP15dM_rp4 on amd-1 0.8 min
+21:53:38 done rpP25dM_rp3 on amd-1 10.2 min
+21:53:39 start rpP25dM_rp4 cpu on amd-1 commit 843572d0  threads=1
+21:55:14 start rpP35dM_rp4 cpu on amd-1 commit 843572d0  threads=1
+21:56:50 start rpP55dM_rp4 cpu on amd-1 commit 843572d0  threads=1
+21:59:20 done rpP35dM_rp3 on amd-1 13.9 min
+21:59:21 start rpP65dM_rp4 cpu on amd-1 commit 843572d0  threads=1
+22:00:58 done rpP65dM_rp3 on amd-1 11.0 min
+22:01:00 start rpP15dM_rp5 cpu on amd-1 commit 843572d0  threads=1
+22:01:23 done rpP55dM_rp3 on amd-1 14.3 min
+22:02:38 start rpP25dM_rp5 cpu on amd-1 commit 843572d0  threads=1
+22:04:26 done rpP25dM_rp4 on amd-1 10.8 min
+22:04:27 start rpP35dM_rp5 cpu on amd-1 commit 843572d0  threads=1
+22:07:39 done rpP35dM_rp4 on amd-1 12.4 min
+22:07:40 start rpP55dM_rp5 cpu on amd-1 commit 843572d0  threads=1
+22:10:00 done rpP55dM_rp4 on amd-1 13.2 min
+22:10:01 start rpP65dM_rp5 cpu on amd-1 commit 843572d0  threads=1
+22:11:07 done rpP65dM_rp4 on amd-1 11.8 min
+22:11:40 start rpP15dM_rp6 cpu on amd-1 commit 843572d0  threads=1
+22:13:29 done rpP15dM_rp5 on amd-1 12.5 min
+22:13:30 start rpP25dM_rp6 cpu on amd-1 commit 843572d0  threads=1
+22:14:25 done rpP25dM_rp5 on amd-1 11.8 min
+22:15:09 start rpP35dM_rp6 cpu on amd-1 commit 843572d0  threads=1
+22:19:02 done rpP35dM_rp5 on amd-1 14.6 min
+22:19:04 start rpP55dM_rp6 cpu on amd-1 commit 843572d0  threads=1
+22:20:41 done rpP15dM_rp6 on amd-1 9.0 min
+22:20:42 start rpP65dM_rp6 cpu on amd-1 commit 843572d0  threads=1
+22:22:40 done rpP55dM_rp5 on amd-1 15.0 min
+22:22:42 start rpP15dM_rp7 cpu on amd-1 commit 843572d0  threads=1
+22:23:25 done rpP65dM_rp5 on amd-1 13.4 min
+22:23:28 done rpP25dM_rp6 on amd-1 10.0 min
+22:23:51 done rpP15dM_rp7 on amd-1 1.2 min
+22:24:13 start rpP25dM_rp7 cpu on amd-1 commit 843572d0  threads=1
+22:25:19 done rpP35dM_rp6 on amd-1 10.2 min
+22:25:52 start rpP35dM_rp7 cpu on amd-1 commit 843572d0  threads=1
+22:27:27 start rpP55dM_rp7 cpu on amd-1 commit 843572d0  threads=1
+22:29:03 start rpP65dM_rp7 cpu on amd-1 commit 843572d0  threads=1
+22:29:27 done rpP55dM_rp6 on amd-1 10.4 min
+22:30:42 start rpP15dM_rp8 cpu on amd-1 commit 843572d0  threads=1
+22:31:16 done rpP65dM_rp6 on amd-1 10.6 min
+22:31:49 done rpP15dM_rp8 on amd-1 1.1 min
+22:32:22 start rpP25dM_rp8 cpu on amd-1 commit 843572d0  threads=1
+22:33:57 start rpP35dM_rp8 cpu on amd-1 commit 843572d0  threads=1
+22:34:52 done rpP25dM_rp7 on amd-1 10.6 min
+22:35:36 start rpP55dM_rp8 cpu on amd-1 commit 843572d0  threads=1
+22:37:13 done rpP35dM_rp7 on amd-1 11.4 min
+22:37:14 start rpP65dM_rp8 cpu on amd-1 commit 843572d0  threads=1
+22:39:55 done rpP65dM_rp7 on amd-1 10.9 min
+22:39:56 start rpP15dM_rp9 cpu on amd-1 commit 843572d0  threads=1
+22:40:40 done rpP15dM_rp9 on amd-1 0.7 min
+22:41:34 start rpP25dM_rp9 cpu on amd-1 commit 843572d0  threads=1
+22:42:30 done rpP55dM_rp7 on amd-1 15.0 min
+22:42:32 done rpP25dM_rp9 on amd-1 1.0 min
+22:43:05 start rpP35dM_rp9 cpu on amd-1 commit 843572d0  threads=1
+22:43:28 done rpP25dM_rp8 on amd-1 11.1 min
+22:44:43 start rpP55dM_rp9 cpu on amd-1 commit 843572d0  threads=1
+22:46:19 start rpP65dM_rp9 cpu on amd-1 commit 843572d0  threads=1
+22:47:13 done rpP35dM_rp8 on amd-1 13.3 min
+22:47:57 start rpP15dM_rp10 cpu on amd-1 commit 843572d0  threads=1
+22:49:34 done rpP65dM_rp8 on amd-1 12.3 min
+22:49:36 start rpP25dM_rp10 cpu on amd-1 commit 843572d0  threads=1
+22:51:02 done rpP55dM_rp8 on amd-1 15.4 min
+22:51:14 start rpP35dM_rp10 cpu on amd-1 commit 843572d0  threads=1
+22:57:03 done rpP35dM_rp9 on amd-1 14.0 min
+22:57:05 start rpP55dM_rp10 cpu on amd-1 commit 843572d0  threads=1
+22:59:02 done rpP15dM_rp10 on amd-1 11.1 min
+22:59:04 start rpP65dM_rp10 cpu on amd-1 commit 843572d0  threads=1
+22:59:17 done rpP65dM_rp9 on amd-1 13.0 min
+22:59:41 done rpP55dM_rp9 on amd-1 15.0 min
+23:00:35 start rpP15dM_rp11 cpu on amd-1 commit 843572d0  threads=1
+23:01:29 done rpP15dM_rp11 on amd-1 0.9 min
+23:01:52 done rpP25dM_rp10 on amd-1 12.3 min
+23:02:15 start rpP25dM_rp11 cpu on amd-1 commit 843572d0  threads=1
+23:03:30 done rpP35dM_rp10 on amd-1 12.3 min
+23:03:53 start rpP35dM_rp11 cpu on amd-1 commit 843572d0  threads=1
+23:05:28 start rpP55dM_rp11 cpu on amd-1 commit 843572d0  threads=1
+23:07:04 start rpP65dM_rp11 cpu on amd-1 commit 843572d0  threads=1
+23:09:54 done rpP55dM_rp10 on amd-1 12.8 min
+23:09:56 start rpP15dM_rp12 cpu on amd-1 commit 843572d0  threads=1
+23:11:11 done rpP15dM_rp12 on amd-1 1.3 min
+23:11:34 start rpP25dM_rp12 cpu on amd-1 commit 843572d0  threads=1
+23:11:47 done rpP65dM_rp10 on amd-1 12.7 min
+23:13:12 start rpP35dM_rp12 cpu on amd-1 commit 843572d0  threads=1
+23:15:20 done rpP25dM_rp11 on amd-1 13.1 min
+23:15:22 start rpP55dM_rp12 cpu on amd-1 commit 843572d0  threads=1
+23:15:46 done rpP35dM_rp11 on amd-1 11.9 min
+23:17:01 start rpP65dM_rp12 cpu on amd-1 commit 843572d0  threads=1
+23:18:39 done rpP55dM_rp11 on amd-1 13.2 min
+23:18:41 start rpP15dM_rp13 cpu on amd-1 commit 843572d0  threads=1
+23:19:35 done rpP15dM_rp13 on amd-1 0.9 min
+23:20:20 done rpP65dM_rp11 on amd-1 13.3 min
+23:20:22 start rpP25dM_rp13 cpu on amd-1 commit 843572d0  threads=1
+23:21:57 start rpP35dM_rp13 cpu on amd-1 commit 843572d0  threads=1
+23:24:16 done rpP25dM_rp12 on amd-1 12.7 min
+23:24:18 start rpP55dM_rp13 cpu on amd-1 commit 843572d0  threads=1
+23:26:48 done rpP35dM_rp12 on amd-1 13.6 min
+23:26:49 start rpP65dM_rp13 cpu on amd-1 commit 843572d0  threads=1
+23:29:18 done rpP55dM_rp12 on amd-1 13.9 min
+23:29:20 start rpP15dM_rp14 cpu on amd-1 commit 843572d0  threads=1
+23:30:04 done rpP25dM_rp13 on amd-1 9.7 min
+23:30:59 done rpP15dM_rp14 on amd-1 1.7 min
+23:31:01 start rpP25dM_rp14 cpu on amd-1 commit 843572d0  threads=1
+23:31:15 done rpP65dM_rp12 on amd-1 14.2 min
+23:32:41 start rpP35dM_rp14 cpu on amd-1 commit 843572d0  threads=1
+23:34:17 start rpP55dM_rp14 cpu on amd-1 commit 843572d0  threads=1
+23:35:22 done rpP35dM_rp13 on amd-1 13.4 min
+23:35:24 done rpP55dM_rp13 on amd-1 11.1 min
+23:35:57 start rpP65dM_rp14 cpu on amd-1 commit 843572d0  threads=1
+23:39:29 done rpP65dM_rp13 on amd-1 12.7 min
+23:44:15 done rpP35dM_rp14 on amd-1 11.6 min
+23:44:28 done rpP25dM_rp14 on amd-1 13.5 min
+23:46:47 done rpP65dM_rp14 on amd-1 10.8 min
+23:47:20 done rpP55dM_rp14 on amd-1 13.1 min
+23:47:30 ACCOUNT submitted 224 | completed 224 {'amd-2': 78, 'amd-1': 146} | failed 0 | missing 0
+## intel-1 scheduler
+14:30:49 start rpHANDdM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:32:20 start rpP15dM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:33:12 done rpP15dM_rp22 on intel-1 0.9 min
+14:33:52 start rpP25dM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:35:23 start rpP35dM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:36:54 start rpTXdM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:39:17 done rpHANDdM_rp22 on intel-1 8.5 min
+14:39:18 start rpP55dM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:43:01 done rpP25dM_rp22 on intel-1 9.2 min
+14:43:02 start rpP65dM_rp22 cpu on intel-1 commit fed822f8  threads=1
+14:45:15 done rpP35dM_rp22 on intel-1 9.9 min
+14:45:16 start rpHANDdM_rp23 cpu on intel-1 commit fed822f8  threads=1
+14:48:49 done rpTXdM_rp22 on intel-1 11.9 min
+14:48:50 start rpP15dM_rp23 cpu on intel-1 commit fed822f8  threads=1
+14:49:32 done rpP15dM_rp23 on intel-1 0.7 min
+14:50:16 done rpP55dM_rp22 on intel-1 11.0 min
+14:50:26 start rpP25dM_rp23 cpu on intel-1 commit fed822f8  threads=1
+14:51:09 done rpP65dM_rp22 on intel-1 8.1 min
+14:51:21 done rpP25dM_rp23 on intel-1 0.9 min
+14:52:02 start rpP35dM_rp23 cpu on intel-1 commit fed822f8  threads=1
+14:53:32 start rpTXdM_rp23 cpu on intel-1 commit fed822f8  threads=1
+14:55:03 start rpP55dM_rp23 cpu on intel-1 commit fed822f8  threads=1
+14:57:26 done rpHANDdM_rp23 on intel-1 12.2 min
+14:57:27 start rpP65dM_rp23 cpu on intel-1 commit fed822f8  threads=1
+15:02:10 done rpP35dM_rp23 on intel-1 10.1 min
+15:02:11 start rpHANDdM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:05:24 done rpTXdM_rp23 on intel-1 11.9 min
+15:05:25 start rpP15dM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:06:17 done rpP15dM_rp24 on intel-1 0.9 min
+15:06:58 start rpP25dM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:07:21 done rpP55dM_rp23 on intel-1 12.3 min
+15:08:24 done rpP65dM_rp23 on intel-1 10.9 min
+15:08:35 start rpP35dM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:10:06 start rpTXdM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:14:09 done rpHANDdM_rp24 on intel-1 12.0 min
+15:14:10 start rpP55dM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:15:44 done rpP25dM_rp24 on intel-1 8.8 min
+15:15:45 start rpP65dM_rp24 cpu on intel-1 commit fed822f8  threads=1
+15:19:48 done rpP35dM_rp24 on intel-1 11.2 min
+15:19:49 start rpHANDdM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:22:53 done rpTXdM_rp24 on intel-1 12.8 min
+15:22:54 start rpP15dM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:26:47 done rpP55dM_rp24 on intel-1 12.6 min
+15:26:48 start rpP25dM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:29:01 done rpP65dM_rp24 on intel-1 13.3 min
+15:29:02 start rpP35dM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:31:54 done rpP15dM_rp25 on intel-1 9.0 min
+15:31:55 start rpTXdM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:32:48 done rpHANDdM_rp25 on intel-1 13.0 min
+15:33:29 start rpP55dM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:37:42 done rpP25dM_rp25 on intel-1 10.9 min
+15:37:43 start rpP65dM_rp25 cpu on intel-1 commit fed822f8  threads=1
+15:40:06 done rpP35dM_rp25 on intel-1 11.1 min
+15:40:07 start rpHANDdM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:43:51 done rpTXdM_rp25 on intel-1 11.9 min
+15:43:51 start rpP15dM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:44:43 done rpP15dM_rp26 on intel-1 0.9 min
+15:45:24 start rpP25dM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:46:47 done rpP55dM_rp25 on intel-1 13.3 min
+15:46:58 start rpP35dM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:48:01 done rpP65dM_rp25 on intel-1 10.3 min
+15:48:32 start rpTXdM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:53:25 done rpHANDdM_rp26 on intel-1 13.3 min
+15:53:26 start rpP55dM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:55:39 done rpP25dM_rp26 on intel-1 10.2 min
+15:55:40 start rpP65dM_rp26 cpu on intel-1 commit fed822f8  threads=1
+15:59:04 done rpP35dM_rp26 on intel-1 12.1 min
+15:59:04 start rpHANDdM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:00:28 done rpTXdM_rp26 on intel-1 11.9 min
+16:00:39 start rpP15dM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:05:32 done rpP55dM_rp26 on intel-1 12.1 min
+16:05:33 start rpP25dM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:07:26 done rpP65dM_rp26 on intel-1 11.8 min
+16:07:27 start rpP35dM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:08:40 done rpP15dM_rp27 on intel-1 8.0 min
+16:09:01 start rpTXdM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:10:44 done rpHANDdM_rp27 on intel-1 11.7 min
+16:10:45 start rpP55dM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:16:18 done rpP25dM_rp27 on intel-1 10.8 min
+16:16:19 start rpP65dM_rp27 cpu on intel-1 commit fed822f8  threads=1
+16:17:52 done rpP35dM_rp27 on intel-1 10.4 min
+16:17:53 start rpHANDdM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:20:57 done rpTXdM_rp27 on intel-1 11.9 min
+16:20:58 start rpP15dM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:21:39 done rpP15dM_rp28 on intel-1 0.7 min
+16:22:30 start rpP25dM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:24:14 done rpP55dM_rp27 on intel-1 13.5 min
+16:24:15 done rpP25dM_rp28 on intel-1 1.7 min
+16:24:16 start rpP35dM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:25:47 start rpTXdM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:27:30 done rpP65dM_rp27 on intel-1 11.2 min
+16:27:31 start rpP55dM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:29:15 done rpHANDdM_rp28 on intel-1 11.4 min
+16:29:16 start rpP65dM_rp28 cpu on intel-1 commit fed822f8  threads=1
+16:34:18 done rpP35dM_rp28 on intel-1 10.0 min
+16:34:19 start rpHANDdM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:37:33 done rpTXdM_rp28 on intel-1 11.8 min
+16:37:34 start rpP15dM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:39:18 done rpP55dM_rp28 on intel-1 11.8 min
+16:39:19 start rpP25dM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:41:32 done rpP65dM_rp28 on intel-1 12.3 min
+16:41:33 start rpP35dM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:46:27 done rpP15dM_rp29 on intel-1 8.9 min
+16:46:28 start rpTXdM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:47:21 done rpHANDdM_rp29 on intel-1 13.0 min
+16:48:02 start rpP55dM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:49:44 done rpP25dM_rp29 on intel-1 10.4 min
+16:49:45 start rpP65dM_rp29 cpu on intel-1 commit fed822f8  threads=1
+16:54:48 done rpP35dM_rp29 on intel-1 13.3 min
+16:54:49 start rpHANDdM_rp30 cpu on intel-1 commit fed822f8  threads=1
+16:59:13 done rpTXdM_rp29 on intel-1 12.7 min
+16:59:14 start rpP15dM_rp30 cpu on intel-1 commit fed822f8  threads=1
+17:00:06 done rpP15dM_rp30 on intel-1 0.9 min
+17:00:47 start rpP25dM_rp30 cpu on intel-1 commit fed822f8  threads=1
+17:01:40 done rpP55dM_rp29 on intel-1 13.6 min
+17:01:53 done rpP65dM_rp29 on intel-1 12.1 min
+17:02:23 start rpP35dM_rp30 cpu on intel-1 commit fed822f8  threads=1
+17:03:54 start rpTXdM_rp30 cpu on intel-1 commit fed822f8  threads=1
+17:06:48 done rpHANDdM_rp30 on intel-1 12.0 min
+17:06:48 start rpP55dM_rp30 cpu on intel-1 commit fed822f8  threads=1
+17:11:32 done rpP25dM_rp30 on intel-1 10.8 min
+17:11:32 start rpP65dM_rp30 cpu on intel-1 commit fed822f8  threads=1
+17:13:26 done rpP35dM_rp30 on intel-1 11.0 min
+17:13:27 start rpHANDdM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:14:41 done rpTXdM_rp30 on intel-1 10.8 min
+17:15:01 start rpP15dM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:15:53 done rpP15dM_rp31 on intel-1 0.9 min
+17:16:34 start rpP25dM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:18:47 done rpP55dM_rp30 on intel-1 12.0 min
+17:18:48 start rpP35dM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:23:51 done rpP65dM_rp30 on intel-1 12.3 min
+17:23:52 start rpTXdM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:26:55 done rpHANDdM_rp31 on intel-1 13.5 min
+17:26:56 start rpP55dM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:27:49 done rpP25dM_rp31 on intel-1 11.2 min
+17:28:30 start rpP65dM_rp31 cpu on intel-1 commit fed822f8  threads=1
+17:29:53 done rpP35dM_rp31 on intel-1 11.1 min
+17:30:04 start rpHANDdM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:34:58 done rpTXdM_rp31 on intel-1 11.1 min
+17:34:59 start rpP15dM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:36:31 done rpP15dM_rp32 on intel-1 1.5 min
+17:36:32 start rpP25dM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:39:25 done rpP55dM_rp31 on intel-1 12.5 min
+17:39:26 start rpP35dM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:39:48 done rpP65dM_rp31 on intel-1 11.3 min
+17:40:32 done rpHANDdM_rp32 on intel-1 10.5 min
+17:41:02 start rpTXdM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:42:33 start rpP55dM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:45:16 done rpP25dM_rp32 on intel-1 8.7 min
+17:45:17 start rpP65dM_rp32 cpu on intel-1 commit fed822f8  threads=1
+17:50:41 done rpP35dM_rp32 on intel-1 11.2 min
+17:50:41 start rpHANDdM_rp33 cpu on intel-1 commit fed822f8  threads=1
+17:52:44 done rpTXdM_rp32 on intel-1 11.7 min
+17:52:45 start rpP15dM_rp33 cpu on intel-1 commit fed822f8  threads=1
+17:53:27 done rpP15dM_rp33 on intel-1 0.7 min
+17:54:10 done rpP55dM_rp32 on intel-1 11.6 min
+17:54:21 start rpP25dM_rp33 cpu on intel-1 commit fed822f8  threads=1
+17:55:05 done rpP65dM_rp32 on intel-1 9.8 min
+17:55:17 done rpP25dM_rp33 on intel-1 0.9 min
+17:55:58 start rpP35dM_rp33 cpu on intel-1 commit fed822f8  threads=1
+17:57:29 start rpTXdM_rp33 cpu on intel-1 commit fed822f8  threads=1
+17:59:00 start rpP55dM_rp33 cpu on intel-1 commit fed822f8  threads=1
+18:03:33 done rpHANDdM_rp33 on intel-1 12.9 min
+18:03:34 start rpP65dM_rp33 cpu on intel-1 commit fed822f8  threads=1
+18:06:37 done rpP35dM_rp33 on intel-1 10.7 min
+18:06:38 start rpHANDdM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:09:01 done rpTXdM_rp33 on intel-1 11.5 min
+18:09:02 start rpP15dM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:12:06 done rpP55dM_rp33 on intel-1 13.1 min
+18:12:06 start rpP25dM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:13:19 done rpP65dM_rp33 on intel-1 9.8 min
+18:13:40 start rpP35dM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:16:03 done rpP15dM_rp34 on intel-1 7.0 min
+18:16:04 start rpTXdM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:20:57 done rpHANDdM_rp34 on intel-1 14.3 min
+18:20:58 start rpP55dM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:24:31 done rpP25dM_rp34 on intel-1 12.4 min
+18:24:32 start rpP65dM_rp34 cpu on intel-1 commit fed822f8  threads=1
+18:26:05 done rpP35dM_rp34 on intel-1 12.4 min
+18:26:06 start rpHANDdM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:28:29 done rpTXdM_rp34 on intel-1 12.4 min
+18:28:30 start rpP15dM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:29:22 done rpP15dM_rp35 on intel-1 0.9 min
+18:30:03 start rpP25dM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:33:56 done rpP55dM_rp34 on intel-1 13.0 min
+18:33:57 start rpP35dM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:35:50 done rpP65dM_rp34 on intel-1 11.3 min
+18:35:51 start rpTXdM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:37:44 done rpHANDdM_rp35 on intel-1 11.6 min
+18:37:45 start rpP55dM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:40:38 done rpP25dM_rp35 on intel-1 10.6 min
+18:40:39 start rpP65dM_rp35 cpu on intel-1 commit fed822f8  threads=1
+18:44:52 done rpP35dM_rp35 on intel-1 10.9 min
+18:44:53 start rpHANDdM_rp36 cpu on intel-1 commit fed822f8  threads=1
+18:46:56 done rpTXdM_rp35 on intel-1 11.1 min
+18:46:57 start rpP15dM_rp36 cpu on intel-1 commit fed822f8  threads=1
+18:47:59 done rpP15dM_rp36 on intel-1 1.0 min
+18:48:30 start rpP25dM_rp36 cpu on intel-1 commit fed822f8  threads=1
+18:51:03 done rpP65dM_rp35 on intel-1 10.4 min
+18:51:04 start rpP35dM_rp36 cpu on intel-1 commit fed822f8  threads=1
+18:51:27 done rpP55dM_rp35 on intel-1 13.7 min
+18:52:38 start rpTXdM_rp36 cpu on intel-1 commit fed822f8  threads=1
+18:58:21 done rpHANDdM_rp36 on intel-1 13.5 min
+18:58:22 start rpP55dM_rp36 cpu on intel-1 commit fed822f8  threads=1
+19:00:45 done rpP25dM_rp36 on intel-1 12.3 min
+19:00:46 start rpP65dM_rp36 cpu on intel-1 commit fed822f8  threads=1
+19:02:59 done rpP35dM_rp36 on intel-1 11.9 min
+19:03:00 start rpHANDdM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:07:04 done rpTXdM_rp36 on intel-1 14.4 min
+19:07:05 start rpP15dM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:12:28 done rpP55dM_rp36 on intel-1 14.1 min
+19:12:29 start rpP25dM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:14:32 done rpP65dM_rp36 on intel-1 13.8 min
+19:14:35 done rpP15dM_rp37 on intel-1 7.5 min
+19:14:36 start rpP35dM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:15:19 done rpHANDdM_rp37 on intel-1 12.3 min
+19:16:10 start rpTXdM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:17:41 start rpP55dM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:19:04 done rpP25dM_rp37 on intel-1 6.6 min
+19:19:15 start rpP65dM_rp37 cpu on intel-1 commit fed822f8  threads=1
+19:24:18 done rpP35dM_rp37 on intel-1 9.7 min
+19:24:19 start rpHANDdM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:27:52 done rpTXdM_rp37 on intel-1 11.7 min
+19:27:53 start rpP15dM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:28:45 done rpP15dM_rp38 on intel-1 0.9 min
+19:29:26 start rpP25dM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:29:39 done rpP55dM_rp37 on intel-1 12.0 min
+19:31:00 start rpP35dM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:33:13 done rpP65dM_rp37 on intel-1 14.0 min
+19:33:14 start rpTXdM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:36:17 done rpHANDdM_rp38 on intel-1 12.0 min
+19:36:18 start rpP55dM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:37:51 done rpP25dM_rp38 on intel-1 8.4 min
+19:37:52 start rpP65dM_rp38 cpu on intel-1 commit fed822f8  threads=1
+19:41:35 done rpP35dM_rp38 on intel-1 10.6 min
+19:41:36 start rpHANDdM_rp39 cpu on intel-1 commit fed822f8  threads=1
+19:45:30 done rpTXdM_rp38 on intel-1 12.3 min
+19:45:30 start rpP15dM_rp39 cpu on intel-1 commit fed822f8  threads=1
+19:47:53 done rpP55dM_rp38 on intel-1 11.6 min
+19:47:54 start rpP25dM_rp39 cpu on intel-1 commit fed822f8  threads=1
+19:48:57 done rpP65dM_rp38 on intel-1 11.1 min
+19:49:28 start rpP35dM_rp39 cpu on intel-1 commit fed822f8  threads=1
+19:52:41 done rpP15dM_rp39 on intel-1 7.2 min
+19:52:42 start rpTXdM_rp39 cpu on intel-1 commit fed822f8  threads=1
+19:54:45 done rpHANDdM_rp39 on intel-1 13.1 min
+19:54:46 start rpP55dM_rp39 cpu on intel-1 commit fed822f8  threads=1
+19:58:49 done rpP25dM_rp39 on intel-1 10.9 min
+19:58:52 start rpP65dM_rp39 cpu on intel-1 commit a92c0806  threads=1
+20:01:26 done rpP35dM_rp39 on intel-1 12.0 min
+20:01:27 start rpHANDdM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:04:50 done rpTXdM_rp39 on intel-1 12.1 min
+20:04:51 start rpP15dM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:07:24 done rpP55dM_rp39 on intel-1 12.6 min
+20:07:25 start rpP25dM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:10:18 done rpP65dM_rp39 on intel-1 11.4 min
+20:10:19 start rpP35dM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:13:02 done rpP15dM_rp40 on intel-1 8.2 min
+20:13:02 start rpTXdM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:17:06 done rpHANDdM_rp40 on intel-1 15.7 min
+20:17:07 start rpP55dM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:18:50 done rpP25dM_rp40 on intel-1 11.4 min
+20:18:51 start rpP65dM_rp40 cpu on intel-1 commit a92c0806  threads=1
+20:22:04 done rpP35dM_rp40 on intel-1 11.8 min
+20:22:05 start rpHANDdM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:27:59 done rpTXdM_rp40 on intel-1 14.9 min
+20:27:59 start rpP15dM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:30:13 done rpP65dM_rp40 on intel-1 11.4 min
+20:30:14 start rpP25dM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:30:38 done rpP55dM_rp40 on intel-1 13.5 min
+20:31:48 start rpP35dM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:33:22 done rpHANDdM_rp41 on intel-1 11.3 min
+20:33:23 start rpTXdM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:36:36 done rpP15dM_rp41 on intel-1 8.6 min
+20:36:37 start rpP55dM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:37:40 done rpP25dM_rp41 on intel-1 7.4 min
+20:38:11 start rpP65dM_rp41 cpu on intel-1 commit a92c0806  threads=1
+20:43:15 done rpP35dM_rp41 on intel-1 11.4 min
+20:45:17 done rpTXdM_rp41 on intel-1 11.9 min
+20:48:10 done rpP65dM_rp41 on intel-1 10.0 min
+20:48:24 done rpP55dM_rp41 on intel-1 11.8 min
+20:48:34 ACCOUNT submitted 140 | completed 140 {'intel-1': 140} | failed 0 | missing 0

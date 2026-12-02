@@ -1,6 +1,7 @@
 {
  "C.sha256_matches_registration.rp_score.py": true,
  "C.sha256_matches_registration.tx_score.py": true,
+ "C.sha256_matches_registration.rpa_score.py": true,
  "P._rpp0": {
   "tox_HAND": 0.09036,
   "tox_WIDE": 0.23274,
@@ -1442,8 +1443,1307 @@
   759.2
  ],
  "X2.n_runs_TX[M]": 20,
+ "A.gate.rpHANDdM_rp2_rparepro": true,
+ "A.gate.rpHANDdS_rp2_rparepro": true,
+ "A.gate.rpTXdM_rp15_rparepro": true,
+ "A.gate.rpEVOdM_rp2_rparepro": true,
+ "A.survivors_HANDo[S]": 20,
+ "A.survivors_EVOo[S]": 20,
+ "A.survivors_TXo[S]": 20,
+ "A.ill_TXo/HANDo[S]": [
+  0.904,
+  0.8811,
+  0.9273
+ ],
+ "A.npairs_TXo/HANDo[S]": 20,
+ "A.sel_TXo/HANDo[S]": [
+  0.9263,
+  0.9031,
+  0.9502
+ ],
+ "A.n_TXo/HANDo[S]": [
+  0.9239,
+  0.9122,
+  0.9351
+ ],
+ "A.enc_tox_TXo/HANDo[S]": [
+  1.0003,
+  0.9962,
+  1.0033
+ ],
+ "A.enc_good_TXo/HANDo[S]": [
+  0.9998,
+  0.9971,
+  1.0033
+ ],
+ "A.tox_share_TXo/HANDo[S]": [
+  0.9347,
+  0.9114,
+  0.958
+ ],
+ "A.bites_TXo/HANDo[S]": [
+  0.9673,
+  0.9651,
+  0.9696
+ ],
+ "A.ill_EVOo/HANDo[S]": [
+  1.0033,
+  0.9816,
+  1.0265
+ ],
+ "A.npairs_EVOo/HANDo[S]": 20,
+ "A.sel_EVOo/HANDo[S]": [
+  1.0233,
+  1.0007,
+  1.0479
+ ],
+ "A.n_EVOo/HANDo[S]": [
+  0.8986,
+  0.8844,
+  0.9136
+ ],
+ "A.enc_tox_EVOo/HANDo[S]": [
+  1.0026,
+  0.9995,
+  1.0057
+ ],
+ "A.enc_good_EVOo/HANDo[S]": [
+  0.9977,
+  0.9952,
+  1.0005
+ ],
+ "A.tox_share_EVOo/HANDo[S]": [
+  1.025,
+  1.0043,
+  1.0467
+ ],
+ "A.bites_EVOo/HANDo[S]": [
+  0.9788,
+  0.976,
+  0.9819
+ ],
+ "A.ill_HANDo/HAND[S]": [
+  1.1953,
+  1.1674,
+  1.2249
+ ],
+ "A.npairs_HANDo/HAND[S]": 20,
+ "A.sel_HANDo/HAND[S]": [
+  1.1833,
+  1.1538,
+  1.214
+ ],
+ "A.n_HANDo/HAND[S]": [
+  1.0692,
+  1.0528,
+  1.0853
+ ],
+ "A.enc_tox_HANDo/HAND[S]": [
+  1.0062,
+  1.0031,
+  1.0093
+ ],
+ "A.enc_good_HANDo/HAND[S]": [
+  0.9947,
+  0.9922,
+  0.9973
+ ],
+ "A.tox_share_HANDo/HAND[S]": [
+  1.1748,
+  1.1489,
+  1.2026
+ ],
+ "A.bites_HANDo/HAND[S]": [
+  1.0175,
+  1.0149,
+  1.0202
+ ],
+ "A.tox_bites_toxbites_TXo/HANDo[S]": [
+  0.9105,
+  0.8887,
+  0.9337
+ ],
+ "A.npairs_toxbites_TXo/HANDo[S]": 20,
+ "A.c_end_EVOo[S]": [
+  0.1167,
+  0.0946,
+  0.1419
+ ],
+ "A.n_c_end_EVOo[S]": 20,
+ "A.survivors_HANDo[M]": 20,
+ "A.survivors_EVOo[M]": 20,
+ "A.survivors_TXo[M]": 20,
+ "A.ill_TXo/HANDo[M]": [
+  0.9089,
+  0.8852,
+  0.9311
+ ],
+ "A.npairs_TXo/HANDo[M]": 20,
+ "A.sel_TXo/HANDo[M]": [
+  0.9381,
+  0.9125,
+  0.962
+ ],
+ "A.n_TXo/HANDo[M]": [
+  0.9413,
+  0.9144,
+  0.9715
+ ],
+ "A.enc_tox_TXo/HANDo[M]": [
+  0.9976,
+  0.9946,
+  1.0008
+ ],
+ "A.enc_good_TXo/HANDo[M]": [
+  1.002,
+  0.9993,
+  1.0046
+ ],
+ "A.tox_share_TXo/HANDo[M]": [
+  0.9479,
+  0.9261,
+  0.9684
+ ],
+ "A.bites_TXo/HANDo[M]": [
+  0.9589,
+  0.9548,
+  0.963
+ ],
+ "A.ill_EVOo/HANDo[M]": [
+  1.0233,
+  0.9939,
+  1.0527
+ ],
+ "A.npairs_EVOo/HANDo[M]": 20,
+ "A.sel_EVOo/HANDo[M]": [
+  1.0491,
+  1.0183,
+  1.0801
+ ],
+ "A.n_EVOo/HANDo[M]": [
+  0.8906,
+  0.8661,
+  0.9177
+ ],
+ "A.enc_tox_EVOo/HANDo[M]": [
+  0.9964,
+  0.9927,
+  1.0003
+ ],
+ "A.enc_good_EVOo/HANDo[M]": [
+  1.0031,
+  0.9997,
+  1.0063
+ ],
+ "A.tox_share_EVOo/HANDo[M]": [
+  1.032,
+  1.0076,
+  1.0562
+ ],
+ "A.bites_EVOo/HANDo[M]": [
+  0.9911,
+  0.9836,
+  0.9979
+ ],
+ "A.ill_HANDo/HAND[M]": [
+  1.591,
+  1.538,
+  1.6465
+ ],
+ "A.npairs_HANDo/HAND[M]": 20,
+ "A.sel_HANDo/HAND[M]": [
+  1.497,
+  1.4469,
+  1.5506
+ ],
+ "A.n_HANDo/HAND[M]": [
+  1.6128,
+  1.5207,
+  1.7141
+ ],
+ "A.enc_tox_HANDo/HAND[M]": [
+  1.059,
+  1.0539,
+  1.0645
+ ],
+ "A.enc_good_HANDo/HAND[M]": [
+  0.9545,
+  0.9507,
+  0.9582
+ ],
+ "A.tox_share_HANDo/HAND[M]": [
+  1.5138,
+  1.4686,
+  1.5599
+ ],
+ "A.bites_HANDo/HAND[M]": [
+  1.0508,
+  1.0447,
+  1.0571
+ ],
+ "A.tox_bites_toxbites_TXo/HANDo[M]": [
+  0.9118,
+  0.8895,
+  0.9334
+ ],
+ "A.npairs_toxbites_TXo/HANDo[M]": 20,
+ "A.c_end_EVOo[M]": [
+  5.3118,
+  5.129,
+  5.4866
+ ],
+ "A.n_c_end_EVOo[M]": 20,
+ "A.c_end_EVOo_M-S": [
+  5.1952,
+  5.0081,
+  5.3749
+ ],
+ "A.n_c_end_EVOo_M-S": 20,
+ "A.c_end_EVOo-EVO[M]": [
+  0.6581,
+  0.4318,
+  0.8803
+ ],
+ "A.n_c_end_EVOo-EVO[M]": 20,
+ "A.ill_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.npairs_P1.5/HAND_AMD": 4,
+ "A.sel_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.n_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_tox_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_good_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.tox_share_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.bites_P1.5/HAND_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.ill_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.npairs_P1.5/TX_AMD": 4,
+ "A.sel_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.n_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_tox_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_good_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.tox_share_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.bites_P1.5/TX_AMD": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.ill_P2.5/HAND_AMD": [
+  0.8673,
+  0.8225,
+  0.919
+ ],
+ "A.npairs_P2.5/HAND_AMD": 18,
+ "A.sel_P2.5/HAND_AMD": [
+  0.8979,
+  0.8515,
+  0.9507
+ ],
+ "A.n_P2.5/HAND_AMD": [
+  0.8641,
+  0.8,
+  0.9323
+ ],
+ "A.enc_tox_P2.5/HAND_AMD": [
+  0.9969,
+  0.9926,
+  1.0015
+ ],
+ "A.enc_good_P2.5/HAND_AMD": [
+  1.0024,
+  0.9988,
+  1.0058
+ ],
+ "A.tox_share_P2.5/HAND_AMD": [
+  0.9068,
+  0.8636,
+  0.9566
+ ],
+ "A.bites_P2.5/HAND_AMD": [
+  0.9563,
+  0.9509,
+  0.962
+ ],
+ "A.ill_P2.5/TX_AMD": [
+  1.0418,
+  0.9897,
+  1.0942
+ ],
+ "A.npairs_P2.5/TX_AMD": 18,
+ "A.sel_P2.5/TX_AMD": [
+  1.0565,
+  1.0019,
+  1.1111
+ ],
+ "A.n_P2.5/TX_AMD": [
+  0.9061,
+  0.8498,
+  0.9642
+ ],
+ "A.enc_tox_P2.5/TX_AMD": [
+  0.9913,
+  0.9862,
+  0.9965
+ ],
+ "A.enc_good_P2.5/TX_AMD": [
+  1.0067,
+  1.0027,
+  1.0108
+ ],
+ "A.tox_share_P2.5/TX_AMD": [
+  1.0353,
+  0.9884,
+  1.0824
+ ],
+ "A.bites_P2.5/TX_AMD": [
+  1.0064,
+  0.9991,
+  1.0136
+ ],
+ "A.ill_P3.5/HAND_AMD": [
+  0.8098,
+  0.7812,
+  0.8383
+ ],
+ "A.npairs_P3.5/HAND_AMD": 20,
+ "A.sel_P3.5/HAND_AMD": [
+  0.8325,
+  0.8034,
+  0.8615
+ ],
+ "A.n_P3.5/HAND_AMD": [
+  0.9386,
+  0.8866,
+  0.9871
+ ],
+ "A.enc_tox_P3.5/HAND_AMD": [
+  1.0015,
+  0.9964,
+  1.0068
+ ],
+ "A.enc_good_P3.5/HAND_AMD": [
+  0.9989,
+  0.9948,
+  1.0028
+ ],
+ "A.tox_share_P3.5/HAND_AMD": [
+  0.8551,
+  0.8276,
+  0.8832
+ ],
+ "A.bites_P3.5/HAND_AMD": [
+  0.9468,
+  0.9411,
+  0.9523
+ ],
+ "A.ill_P3.5/TX_AMD": [
+  0.981,
+  0.9575,
+  1.007
+ ],
+ "A.npairs_P3.5/TX_AMD": 20,
+ "A.sel_P3.5/TX_AMD": [
+  0.987,
+  0.9619,
+  1.0145
+ ],
+ "A.n_P3.5/TX_AMD": [
+  0.9767,
+  0.9298,
+  1.0185
+ ],
+ "A.enc_tox_P3.5/TX_AMD": [
+  0.9969,
+  0.9925,
+  1.0013
+ ],
+ "A.enc_good_P3.5/TX_AMD": [
+  1.0024,
+  0.999,
+  1.0058
+ ],
+ "A.tox_share_P3.5/TX_AMD": [
+  0.9841,
+  0.9639,
+  1.0064
+ ],
+ "A.bites_P3.5/TX_AMD": [
+  0.9968,
+  0.9908,
+  1.0032
+ ],
+ "A.ill_P4.5/HAND_AMD": [
+  0.8256,
+  0.7929,
+  0.8588
+ ],
+ "A.npairs_P4.5/HAND_AMD": 20,
+ "A.sel_P4.5/HAND_AMD": [
+  0.8434,
+  0.8106,
+  0.8768
+ ],
+ "A.n_P4.5/HAND_AMD": [
+  0.961,
+  0.9235,
+  1.0047
+ ],
+ "A.enc_tox_P4.5/HAND_AMD": [
+  1.0046,
+  0.9993,
+  1.0102
+ ],
+ "A.enc_good_P4.5/HAND_AMD": [
+  0.9964,
+  0.9922,
+  1.0006
+ ],
+ "A.tox_share_P4.5/HAND_AMD": [
+  0.8689,
+  0.8381,
+  0.9
+ ],
+ "A.bites_P4.5/HAND_AMD": [
+  0.9498,
+  0.944,
+  0.9558
+ ],
+ "A.ill_P5.5/HAND_AMD": [
+  0.8384,
+  0.8099,
+  0.8685
+ ],
+ "A.npairs_P5.5/HAND_AMD": 20,
+ "A.sel_P5.5/HAND_AMD": [
+  0.8555,
+  0.8257,
+  0.8867
+ ],
+ "A.n_P5.5/HAND_AMD": [
+  1.007,
+  0.9528,
+  1.0571
+ ],
+ "A.enc_tox_P5.5/HAND_AMD": [
+  1.0011,
+  0.995,
+  1.0074
+ ],
+ "A.enc_good_P5.5/HAND_AMD": [
+  0.9992,
+  0.9944,
+  1.0039
+ ],
+ "A.tox_share_P5.5/HAND_AMD": [
+  0.8753,
+  0.8469,
+  0.9051
+ ],
+ "A.bites_P5.5/HAND_AMD": [
+  0.958,
+  0.9524,
+  0.9642
+ ],
+ "A.ill_P5.5/TX_AMD": [
+  1.0156,
+  0.982,
+  1.0492
+ ],
+ "A.npairs_P5.5/TX_AMD": 20,
+ "A.sel_P5.5/TX_AMD": [
+  1.0143,
+  0.9787,
+  1.0506
+ ],
+ "A.n_P5.5/TX_AMD": [
+  1.0479,
+  0.9919,
+  1.1005
+ ],
+ "A.enc_tox_P5.5/TX_AMD": [
+  0.9965,
+  0.9931,
+  1.0
+ ],
+ "A.enc_good_P5.5/TX_AMD": [
+  1.0027,
+  1.0,
+  1.0054
+ ],
+ "A.tox_share_P5.5/TX_AMD": [
+  1.0074,
+  0.9773,
+  1.0375
+ ],
+ "A.bites_P5.5/TX_AMD": [
+  1.0086,
+  1.0022,
+  1.0146
+ ],
+ "A.ill_P6.5/HAND_AMD": [
+  0.9696,
+  0.9391,
+  0.9998
+ ],
+ "A.npairs_P6.5/HAND_AMD": 20,
+ "A.sel_P6.5/HAND_AMD": [
+  0.9852,
+  0.9534,
+  1.0165
+ ],
+ "A.n_P6.5/HAND_AMD": [
+  0.8819,
+  0.8327,
+  0.9377
+ ],
+ "A.enc_tox_P6.5/HAND_AMD": [
+  0.9998,
+  0.9945,
+  1.0055
+ ],
+ "A.enc_good_P6.5/HAND_AMD": [
+  1.0001,
+  0.9958,
+  1.0043
+ ],
+ "A.tox_share_P6.5/HAND_AMD": [
+  0.9867,
+  0.9595,
+  1.0142
+ ],
+ "A.bites_P6.5/HAND_AMD": [
+  0.9825,
+  0.9755,
+  0.9896
+ ],
+ "A.ill_P6.5/TX_AMD": [
+  1.1745,
+  1.123,
+  1.2257
+ ],
+ "A.npairs_P6.5/TX_AMD": 20,
+ "A.sel_P6.5/TX_AMD": [
+  1.168,
+  1.1161,
+  1.2201
+ ],
+ "A.n_P6.5/TX_AMD": [
+  0.9177,
+  0.8784,
+  0.9562
+ ],
+ "A.enc_tox_P6.5/TX_AMD": [
+  0.9952,
+  0.9901,
+  1.0004
+ ],
+ "A.enc_good_P6.5/TX_AMD": [
+  1.0037,
+  0.9997,
+  1.0077
+ ],
+ "A.tox_share_P6.5/TX_AMD": [
+  1.1356,
+  1.0924,
+  1.1786
+ ],
+ "A.bites_P6.5/TX_AMD": [
+  1.0344,
+  1.0259,
+  1.0429
+ ],
+ "A.ill_P7.5/TX_AMD": [
+  1.2113,
+  1.1644,
+  1.2612
+ ],
+ "A.npairs_P7.5/TX_AMD": 20,
+ "A.sel_P7.5/TX_AMD": [
+  1.1856,
+  1.1405,
+  1.2336
+ ],
+ "A.n_P7.5/TX_AMD": [
+  1.0406,
+  0.9953,
+  1.0828
+ ],
+ "A.enc_tox_P7.5/TX_AMD": [
+  0.9954,
+  0.9899,
+  1.0007
+ ],
+ "A.enc_good_P7.5/TX_AMD": [
+  1.0036,
+  0.9994,
+  1.0078
+ ],
+ "A.tox_share_P7.5/TX_AMD": [
+  1.1509,
+  1.1111,
+  1.1932
+ ],
+ "A.bites_P7.5/TX_AMD": [
+  1.0528,
+  1.0462,
+  1.0593
+ ],
+ "A.survivors_AMD": {
+  "1.5": 4,
+  "2.5": 18,
+  "3.5": 20,
+  "4.5": 20,
+  "5.5": 20,
+  "6.5": 20,
+  "7.5": 20
+ },
+ "A.usable_AMD": {
+  "1.5": 4,
+  "2.5": 18,
+  "3.5": 20,
+  "4.5": 20,
+  "5.5": 20,
+  "6.5": 20,
+  "7.5": 20
+ },
+ "A.sweep_positions_AMD": [
+  2.5,
+  3.5,
+  4.5,
+  5.5,
+  6.5,
+  7.5
+ ],
+ "A.sweep_dropped_AMD": [
+  1.5
+ ],
+ "A.sweep_ntags_AMD": 18,
+ "A.ill_mean_AMD": {
+  "2.5": 0.07947,
+  "3.5": 0.0747,
+  "4.5": 0.07628,
+  "5.5": 0.07672,
+  "6.5": 0.08883,
+  "7.5": 0.09163
+ },
+ "A.argmin_ill_AMD": 3.5,
+ "A.argmin_ill_boot_AMD": {
+  "2.5": 0.0049,
+  "3.5": 0.8721,
+  "4.5": 0.0569,
+  "5.5": 0.0661,
+  "6.5": 0.0,
+  "7.5": 0.0
+ },
+ "A.argmin_ill_near_share_AMD": 0.123,
+ "A.sel_mean_AMD": {
+  "2.5": 0.20017,
+  "3.5": 0.18662,
+  "4.5": 0.18946,
+  "5.5": 0.1902,
+  "6.5": 0.21941,
+  "7.5": 0.22294
+ },
+ "A.argmin_sel_AMD": 3.5,
+ "A.argmin_sel_boot_AMD": {
+  "2.5": 0.0019,
+  "3.5": 0.7579,
+  "4.5": 0.1093,
+  "5.5": 0.1309,
+  "6.5": 0.0,
+  "7.5": 0.0
+ },
+ "A.argmin_sel_near_share_AMD": 0.2402,
+ "A.n_mean_AMD": {
+  "2.5": 660.4,
+  "3.5": 713.6,
+  "4.5": 728.8,
+  "5.5": 777.1,
+  "6.5": 671.2,
+  "7.5": 764.3
+ },
+ "A.ill_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.npairs_P1.5/HAND_msi": 8,
+ "A.sel_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.n_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_tox_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_good_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.tox_share_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.bites_P1.5/HAND_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.ill_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.npairs_P1.5/TX_msi": 8,
+ "A.sel_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.n_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_tox_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.enc_good_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.tox_share_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.bites_P1.5/TX_msi": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "A.ill_P2.5/HAND_msi": [
+  0.8304,
+  0.7957,
+  0.8653
+ ],
+ "A.npairs_P2.5/HAND_msi": 17,
+ "A.sel_P2.5/HAND_msi": [
+  0.8605,
+  0.8259,
+  0.8959
+ ],
+ "A.n_P2.5/HAND_msi": [
+  0.9119,
+  0.8556,
+  0.9738
+ ],
+ "A.enc_tox_P2.5/HAND_msi": [
+  0.9923,
+  0.9845,
+  0.9988
+ ],
+ "A.enc_good_P2.5/HAND_msi": [
+  1.006,
+  1.0009,
+  1.0122
+ ],
+ "A.tox_share_P2.5/HAND_msi": [
+  0.8683,
+  0.8329,
+  0.9026
+ ],
+ "A.bites_P2.5/HAND_msi": [
+  0.9559,
+  0.9496,
+  0.9624
+ ],
+ "A.ill_P2.5/TX_msi": [
+  1.0373,
+  0.9948,
+  1.081
+ ],
+ "A.npairs_P2.5/TX_msi": 17,
+ "A.sel_P2.5/TX_msi": [
+  1.052,
+  1.0068,
+  1.0983
+ ],
+ "A.n_P2.5/TX_msi": [
+  0.8992,
+  0.8483,
+  0.9467
+ ],
+ "A.enc_tox_P2.5/TX_msi": [
+  0.9926,
+  0.9873,
+  0.9975
+ ],
+ "A.enc_good_P2.5/TX_msi": [
+  1.0057,
+  1.0019,
+  1.0099
+ ],
+ "A.tox_share_P2.5/TX_msi": [
+  1.0329,
+  0.9944,
+  1.0728
+ ],
+ "A.bites_P2.5/TX_msi": [
+  1.004,
+  0.9967,
+  1.0109
+ ],
+ "A.ill_P3.5/HAND_msi": [
+  0.7702,
+  0.7371,
+  0.8059
+ ],
+ "A.npairs_P3.5/HAND_msi": 20,
+ "A.sel_P3.5/HAND_msi": [
+  0.7906,
+  0.7563,
+  0.8277
+ ],
+ "A.n_P3.5/HAND_msi": [
+  1.0172,
+  0.9596,
+  1.0801
+ ],
+ "A.enc_tox_P3.5/HAND_msi": [
+  0.9968,
+  0.99,
+  1.0034
+ ],
+ "A.enc_good_P3.5/HAND_msi": [
+  1.0025,
+  0.9974,
+  1.0079
+ ],
+ "A.tox_share_P3.5/HAND_msi": [
+  0.8126,
+  0.7796,
+  0.8471
+ ],
+ "A.bites_P3.5/HAND_msi": [
+  0.9479,
+  0.9419,
+  0.954
+ ],
+ "A.ill_P3.5/TX_msi": [
+  0.9668,
+  0.9414,
+  0.9947
+ ],
+ "A.npairs_P3.5/TX_msi": 20,
+ "A.sel_P3.5/TX_msi": [
+  0.9686,
+  0.9432,
+  0.9968
+ ],
+ "A.n_P3.5/TX_msi": [
+  1.0017,
+  0.9589,
+  1.0468
+ ],
+ "A.enc_tox_P3.5/TX_msi": [
+  0.9991,
+  0.9947,
+  1.0035
+ ],
+ "A.enc_good_P3.5/TX_msi": [
+  1.0007,
+  0.9973,
+  1.0041
+ ],
+ "A.tox_share_P3.5/TX_msi": [
+  0.9713,
+  0.9461,
+  0.9979
+ ],
+ "A.bites_P3.5/TX_msi": [
+  0.9955,
+  0.9905,
+  1.0002
+ ],
+ "A.ill_P4.5/HAND_msi": [
+  0.7967,
+  0.7572,
+  0.8353
+ ],
+ "A.npairs_P4.5/HAND_msi": 20,
+ "A.sel_P4.5/HAND_msi": [
+  0.8162,
+  0.7749,
+  0.8574
+ ],
+ "A.n_P4.5/HAND_msi": [
+  1.0154,
+  0.9635,
+  1.0842
+ ],
+ "A.enc_tox_P4.5/HAND_msi": [
+  0.9977,
+  0.9894,
+  1.0053
+ ],
+ "A.enc_good_P4.5/HAND_msi": [
+  1.0018,
+  0.9959,
+  1.0083
+ ],
+ "A.tox_share_P4.5/HAND_msi": [
+  0.8366,
+  0.7959,
+  0.873
+ ],
+ "A.bites_P4.5/HAND_msi": [
+  0.9522,
+  0.944,
+  0.9604
+ ],
+ "A.ill_P5.5/HAND_msi": [
+  0.8215,
+  0.7872,
+  0.8564
+ ],
+ "A.npairs_P5.5/HAND_msi": 20,
+ "A.sel_P5.5/HAND_msi": [
+  0.8372,
+  0.8001,
+  0.8753
+ ],
+ "A.n_P5.5/HAND_msi": [
+  1.0392,
+  0.9735,
+  1.1101
+ ],
+ "A.enc_tox_P5.5/HAND_msi": [
+  1.0,
+  0.9938,
+  1.0056
+ ],
+ "A.enc_good_P5.5/HAND_msi": [
+  1.0,
+  0.9956,
+  1.0049
+ ],
+ "A.tox_share_P5.5/HAND_msi": [
+  0.8583,
+  0.8233,
+  0.8936
+ ],
+ "A.bites_P5.5/HAND_msi": [
+  0.9573,
+  0.9497,
+  0.9648
+ ],
+ "A.ill_P5.5/TX_msi": [
+  1.0312,
+  0.9921,
+  1.072
+ ],
+ "A.npairs_P5.5/TX_msi": 20,
+ "A.sel_P5.5/TX_msi": [
+  1.0257,
+  0.9847,
+  1.0688
+ ],
+ "A.n_P5.5/TX_msi": [
+  1.0234,
+  0.9615,
+  1.0843
+ ],
+ "A.enc_tox_P5.5/TX_msi": [
+  1.0023,
+  0.9972,
+  1.0073
+ ],
+ "A.enc_good_P5.5/TX_msi": [
+  0.9982,
+  0.9944,
+  1.0022
+ ],
+ "A.tox_share_P5.5/TX_msi": [
+  1.0259,
+  0.9871,
+  1.0669
+ ],
+ "A.bites_P5.5/TX_msi": [
+  1.0053,
+  0.9997,
+  1.0111
+ ],
+ "A.ill_P6.5/HAND_msi": [
+  0.8885,
+  0.8483,
+  0.9311
+ ],
+ "A.npairs_P6.5/HAND_msi": 20,
+ "A.sel_P6.5/HAND_msi": [
+  0.9078,
+  0.8665,
+  0.9526
+ ],
+ "A.n_P6.5/HAND_msi": [
+  0.945,
+  0.8777,
+  1.012
+ ],
+ "A.enc_tox_P6.5/HAND_msi": [
+  0.996,
+  0.9898,
+  1.0014
+ ],
+ "A.enc_good_P6.5/HAND_msi": [
+  1.0031,
+  0.9989,
+  1.008
+ ],
+ "A.tox_share_P6.5/HAND_msi": [
+  0.9147,
+  0.8768,
+  0.9545
+ ],
+ "A.bites_P6.5/HAND_msi": [
+  0.9712,
+  0.9628,
+  0.9804
+ ],
+ "A.ill_P6.5/TX_msi": [
+  1.1153,
+  1.0766,
+  1.155
+ ],
+ "A.npairs_P6.5/TX_msi": 20,
+ "A.sel_P6.5/TX_msi": [
+  1.1122,
+  1.0703,
+  1.1553
+ ],
+ "A.n_P6.5/TX_msi": [
+  0.9307,
+  0.8711,
+  0.9884
+ ],
+ "A.enc_tox_P6.5/TX_msi": [
+  0.9984,
+  0.9948,
+  1.0021
+ ],
+ "A.enc_good_P6.5/TX_msi": [
+  1.0012,
+  0.9984,
+  1.0041
+ ],
+ "A.tox_share_P6.5/TX_msi": [
+  1.0934,
+  1.0579,
+  1.1297
+ ],
+ "A.bites_P6.5/TX_msi": [
+  1.02,
+  1.0151,
+  1.0252
+ ],
+ "A.ill_P7.5/TX_msi": [
+  1.2552,
+  1.1972,
+  1.3207
+ ],
+ "A.npairs_P7.5/TX_msi": 20,
+ "A.sel_P7.5/TX_msi": [
+  1.2252,
+  1.1663,
+  1.2905
+ ],
+ "A.n_P7.5/TX_msi": [
+  0.9848,
+  0.9223,
+  1.0379
+ ],
+ "A.enc_tox_P7.5/TX_msi": [
+  1.0024,
+  0.9947,
+  1.0107
+ ],
+ "A.enc_good_P7.5/TX_msi": [
+  0.9982,
+  0.9917,
+  1.0041
+ ],
+ "A.tox_share_P7.5/TX_msi": [
+  1.1953,
+  1.1455,
+  1.2564
+ ],
+ "A.bites_P7.5/TX_msi": [
+  1.0502,
+  1.0412,
+  1.0593
+ ],
+ "A.survivors_msi": {
+  "1.5": 8,
+  "2.5": 17,
+  "3.5": 20,
+  "4.5": 20,
+  "5.5": 20,
+  "6.5": 20,
+  "7.5": 20
+ },
+ "A.usable_msi": {
+  "1.5": 8,
+  "2.5": 17,
+  "3.5": 20,
+  "4.5": 20,
+  "5.5": 20,
+  "6.5": 20,
+  "7.5": 20
+ },
+ "A.sweep_positions_msi": [
+  2.5,
+  3.5,
+  4.5,
+  5.5,
+  6.5,
+  7.5
+ ],
+ "A.sweep_dropped_msi": [
+  1.5
+ ],
+ "A.sweep_ntags_msi": 17,
+ "A.ill_mean_msi": {
+  "2.5": 0.07927,
+  "3.5": 0.07383,
+  "4.5": 0.07642,
+  "5.5": 0.07783,
+  "6.5": 0.08533,
+  "7.5": 0.09546
+ },
+ "A.argmin_ill_msi": 3.5,
+ "A.argmin_ill_boot_msi": {
+  "2.5": 0.0003,
+  "3.5": 0.9731,
+  "4.5": 0.0188,
+  "5.5": 0.0078,
+  "6.5": 0.0,
+  "7.5": 0.0
+ },
+ "A.argmin_ill_near_share_msi": 0.0266,
+ "A.sel_mean_msi": {
+  "2.5": 0.19935,
+  "3.5": 0.18367,
+  "4.5": 0.18951,
+  "5.5": 0.19213,
+  "6.5": 0.21142,
+  "7.5": 0.23167
+ },
+ "A.argmin_sel_msi": 3.5,
+ "A.argmin_sel_boot_msi": {
+  "2.5": 0.0001,
+  "3.5": 0.9528,
+  "4.5": 0.0266,
+  "5.5": 0.0205,
+  "6.5": 0.0,
+  "7.5": 0.0
+ },
+ "A.argmin_sel_near_share_msi": 0.0471,
+ "A.n_mean_msi": {
+  "2.5": 667.7,
+  "3.5": 735.4,
+  "4.5": 742.5,
+  "5.5": 775.6,
+  "6.5": 681.4,
+  "7.5": 732.2
+ },
+ "A.readings.A-1": "reduction",
+ "A.readings.A-2": "reduction",
+ "A.verdicts.A-G": true,
+ "A.verdicts.A-0": true,
+ "A.verdicts.A-1": true,
+ "A.verdicts.A-2": true,
+ "A.verdicts.A-3": true,
+ "A.verdicts.A-4": true,
+ "A.verdicts.A-5": true,
+ "A.verdicts.A-6": false,
+ "A.verdicts.A-7": false,
+ "A.verdicts.A-1x": true,
+ "A.verdicts.B-0": true,
+ "A.verdicts.B-0b": true,
+ "A.verdicts.B-0c": false,
+ "A.verdicts.B-1": false,
+ "A.verdicts.B-1s": false,
+ "A.verdicts.B-2": false,
+ "A.verdicts.B-3": false,
+ "A.verdicts.B-R1": true,
+ "A.verdicts.B-R2": false,
  "C.runs_main_block": 200,
  "C.runs_TX": 40,
+ "C.runs_addendum_A": 120,
+ "C.runs_addendum_B_amd": 100,
+ "C.runs_addendum_B_intel": 140,
+ "C.runs_addendum_gate": 4,
  "C.runs_gate": 3,
  "C.runs_pilot": 4
 }
